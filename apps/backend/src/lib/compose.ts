@@ -113,9 +113,11 @@ export async function composeBanner(opts: {
     outPath: string;
     height: number;
 }): Promise<void> {
+    // Slot images are 28 wide; each logical slot is 30 wide. Place at +1 of each
+    // logical slot so the icon centre lands on the logical slot centre (14.5).
     const args: string[] = ["-size", `120x${opts.height}`, "xc:none"];
     for (let i = 0; i < 4; i++) {
-        args.push(opts.slotIconPaths[i] as string, "-geometry", `+${3 + i * 30}+1`, "-composite");
+        args.push(opts.slotIconPaths[i] as string, "-geometry", `+${1 + i * 30}+1`, "-composite");
     }
     args.push(`PNG32:${opts.outPath}`);
     const result = await runMagick(args);
