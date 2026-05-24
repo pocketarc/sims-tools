@@ -1,0 +1,1341 @@
+{
+  "0x6CC1394A": {
+    "label": "Business L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysloppysuit_brown",
+    "gmdc_name": "amBodySloppySuit_tslocator_gmdc",
+    "txtr_name": "umbodysloppysuit-brown_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2180
+  },
+  "0x8CCFA130": {
+    "label": "Medicine L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodylabcoat_bluetiegrey",
+    "gmdc_name": "amBodyLabcoat_tslocator_gmdc",
+    "txtr_name": "uubodylabcoat-bluetiegrey_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1900
+  },
+  "0x0DCC7C4D": {
+    "label": "Business L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyslicksuit_red",
+    "gmdc_name": "afBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "afbodyslicksuit-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0xCCE5E90F": {
+    "label": "Athletic L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodylooseopencoatpants_blackleather",
+    "gmdc_name": "amBodyLooseOpenCoatPants_tslocator_gmdc",
+    "txtr_name": "umbodylooseopencoatpants-blackleather_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2064
+  },
+  "0xCCC8FA1E": {
+    "label": "Military L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysoldier_greencamoextra",
+    "gmdc_name": "afBodySoldier_tslocator_gmdc",
+    "txtr_name": "uubodysoldier-greencamoextra_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2424
+  },
+  "0xB420F1FF": {
+    "label": "Architecture L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhathardhat_heltmetyellow_black",
+    "gmdc_name": "afHairHatHardHat_tslocator_gmdc",
+    "txtr_name": "auhairhathardhat-fblue_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 478
+  },
+  "0x7422411E": {
+    "label": "Dance L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodytrackdancer_white",
+    "gmdc_name": "amBodyTrackDancer_tslocator_gmdc",
+    "txtr_name": "ambodytrackdance-white_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2400
+  },
+  "0xB4214544": {
+    "label": "Intelligence L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodylooseopencoatpants_brownleather",
+    "gmdc_name": "amBodyLooseOpenCoatPants_tslocator_gmdc",
+    "txtr_name": "umbodylooseopencoatpants-brownleather_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2064
+  },
+  "0xACCFB61B": {
+    "label": "Culinary L2",
+    "ok": false,
+    "has_thumbnail": false,
+    "gzps_name": "",
+    "gmdc_name": "",
+    "txtr_name": "",
+    "txtr_size": [
+      0,
+      0
+    ],
+    "triangle_count": 0
+  },
+  "0x2DC106EF": {
+    "label": "Law Enforcement L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodycop_police",
+    "gmdc_name": "afBodyCop_tslocator_gmdc",
+    "txtr_name": "aubodycop-police_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2586
+  },
+  "0x8CCFA223": {
+    "label": "Medicine L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodylabcoat_redtiekhaki",
+    "gmdc_name": "amBodyLabcoat_tslocator_gmdc",
+    "txtr_name": "uubodylabcoat-redtiekhaki_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1900
+  },
+  "0xB25F60C2": {
+    "label": "Journalism L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyjournalist_cream",
+    "gmdc_name": "afBodyJournalist_tslocator_gmdc",
+    "txtr_name": "ufbodyjournalist-cream_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0x926475B2": {
+    "label": "Law L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyshirtuntuckedsaddle_blue",
+    "gmdc_name": "amBodyShirtUntuckedSaddle_tslocator_gmdc",
+    "txtr_name": "ambodyshirtuntuckedsaddle-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2118
+  },
+  "0x0CCFA643": {
+    "label": "Athletic L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysweats_blacksprint",
+    "gmdc_name": "amBodySweats_tslocator_gmdc",
+    "txtr_name": "uubodysweats-blacksprint_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1992
+  },
+  "0xECCFA694": {
+    "label": "Athletic L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodytracksuit_black",
+    "gmdc_name": "amBodyTrackSuit_tslocator_gmdc",
+    "txtr_name": "umbodytracksuit-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2062
+  },
+  "0x14213218": {
+    "label": "Entertainment L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyovershirtpantsshoes_maroon",
+    "gmdc_name": "amBodyOverShirtPantsShoes_tslocator_gmdc",
+    "txtr_name": "umbodyovershirtpantsshoes-maroon_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2156
+  },
+  "0xD462FA32": {
+    "label": "Oceanography L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodywetsuit_red",
+    "gmdc_name": "afBodyWetsuit_tslocator_gmdc",
+    "txtr_name": "afbodywetsuit-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2044
+  },
+  "0xACCFBA59": {
+    "label": "Criminal L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairbeanie",
+    "gmdc_name": "afHairBeanie_tslocator_gmdc",
+    "txtr_name": "uuhairbeanie-blackbeanie_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 284
+  },
+  "0x6CDB4D89": {
+    "label": "Culinary L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodychef_whitekhaki",
+    "gmdc_name": "afBodyChef_tslocator_gmdc",
+    "txtr_name": "uubodychef-whitekhaki_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2146
+  },
+  "0x8CC8D510": {
+    "label": "Medicine L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyambulancedriver_blue",
+    "gmdc_name": "afBodyAmbulanceDriver_tslocator_gmdc",
+    "txtr_name": "uubodyambulancedriver-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2244
+  },
+  "0xACC8EE11": {
+    "label": "Medicine L3",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyorderly_aqua",
+    "gmdc_name": "amBodyOrderly_tslocator_gmdc",
+    "txtr_name": "uubodyorderly-aqua_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2078
+  },
+  "0x8CCFA318": {
+    "label": "Military L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodygenerals_lowRank",
+    "gmdc_name": "amBodyGenerals_tslocator_gmdc",
+    "txtr_name": "umbodygenerals-lowrank_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0x54212A13": {
+    "label": "Architecture L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amtopcowboyshirt_patternblue",
+    "gmdc_name": "amTopCowboyShirt_tslocator_gmdc",
+    "txtr_name": "amtopcowboyshirt-patternblue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1268
+  },
+  "0xB423AD59": {
+    "label": "Entertainment L3",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairhatberet_dkblue_black",
+    "gmdc_name": "amHairHatBeret_tslocator_gmdc",
+    "txtr_name": "uuhairhatberet-black_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 66
+  },
+  "0x7463142E": {
+    "label": "Oceanography L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodywetsuit_red",
+    "gmdc_name": "afBodyWetsuit_tslocator_gmdc",
+    "txtr_name": "afbodywetsuit-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2044
+  },
+  "0xB2647B72": {
+    "label": "Education L3",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "CASIE_afbodyshirtuntuckedoxford_red",
+    "gmdc_name": "afBodyShirtUntuckedOxford_tslocator_gmdc",
+    "txtr_name": "afbodyshirtuntuckedoxford-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2090
+  },
+  "0x526A0B4A": {
+    "label": "Gamer L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodytechie_circuit",
+    "gmdc_name": "afBodyTechie_tslocator_gmdc",
+    "txtr_name": "uubodytechie-circuitfemale_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2568
+  },
+  "0x6ED49951": {
+    "label": "Artist L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyturtleneckslacks_black",
+    "gmdc_name": "afBodyTurtleNeckSlacks_tslocator_gmdc",
+    "txtr_name": "ufbodyturtleneckslacks-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2045
+  },
+  "0x8CE5EA26": {
+    "label": "Athletic L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhatllama_straight_black",
+    "gmdc_name": "afHairHatLlama_tslocator_gmdc",
+    "txtr_name": "umhairhat-straight-black_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 78
+  },
+  "0x6CE5E896": {
+    "label": "Athletic L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodycoach_bluered",
+    "gmdc_name": "afBodyCoach_tslocator_gmdc",
+    "txtr_name": "ufbodycoach-bluered_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2270
+  },
+  "0x6CC13C27": {
+    "label": "Business L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypowersuit_dkblueredtie",
+    "gmdc_name": "amBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "umbodypowersuit-dkblueredtie_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2332
+  },
+  "0xACD4EEE6": {
+    "label": "Culinary L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyserver_uniform",
+    "gmdc_name": "afBodyServer_tslocator_gmdc",
+    "txtr_name": "ufbodyserver-uniform_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2244
+  },
+  "0x6CC8CFBD": {
+    "label": "Law Enforcement L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodycop_security",
+    "gmdc_name": "afBodyCop_tslocator_gmdc",
+    "txtr_name": "aubodycop-police_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2586
+  },
+  "0x8CCFA387": {
+    "label": "Military L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodygenerals_midRank",
+    "gmdc_name": "amBodyGenerals_tslocator_gmdc",
+    "txtr_name": "umbodygenerals-midrank_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0x0CCFB4F4": {
+    "label": "Slacker L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodymechanic_dkblue",
+    "gmdc_name": "amBodyMechanic_tslocator_gmdc",
+    "txtr_name": "uubodymechanic-dkblue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2094
+  },
+  "0xF4212B90": {
+    "label": "Architecture L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyslicksuit_brown",
+    "gmdc_name": "afBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "afbodyslicksuit-brown_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0x74224047": {
+    "label": "Dance L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysporty_greyorange",
+    "gmdc_name": "afBodySporty_tslocator_gmdc",
+    "txtr_name": "afbodysporty-greyorange_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2314
+  },
+  "0x5423ABB9": {
+    "label": "Dance L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairhatmagician_black",
+    "gmdc_name": "amHairHatMagician_tslocator_gmdc",
+    "txtr_name": "amhairhatmagician-black_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 366
+  },
+  "0xD4631C0C": {
+    "label": "Dance L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydresslonghug_purple",
+    "gmdc_name": "afBodyDressLongHug_tslocator_gmdc",
+    "txtr_name": "afbodydresslonghug-purple_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0xD4631857": {
+    "label": "Entertainment L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhatclown_clown",
+    "gmdc_name": "afHairHatClown_tslocator_gmdc",
+    "txtr_name": "auhairhatclown-clown_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 516
+  },
+  "0xB4214669": {
+    "label": "Intelligence L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydressabovekneesuit_blue",
+    "gmdc_name": "afBodyDressAboveKneeSuit_tslocator_gmdc",
+    "txtr_name": "ufbodydressabovekneesuit-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2146
+  },
+  "0x92647B25": {
+    "label": "Education L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodycoach_bluered",
+    "gmdc_name": "amBodyCoach_tslocator_gmdc",
+    "txtr_name": "umbodycoach-bluered_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2166
+  },
+  "0x52647657": {
+    "label": "Law L3",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodytweedjacket_blue",
+    "gmdc_name": "afBodyTweedJacket_tslocator_gmdc",
+    "txtr_name": "ufbodytweedjacket-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2436
+  },
+  "0x52647796": {
+    "label": "Law L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyslicksuit_grey",
+    "gmdc_name": "afBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "afbodyslicksuit-grey_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0x3260F41C": {
+    "label": "Music L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypunk_plain",
+    "gmdc_name": "amBodyPunk_tslocator_gmdc",
+    "txtr_name": "ambodypunk-plain_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2348
+  },
+  "0xCCCF9FA7": {
+    "label": "Criminal L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysupervillain_man",
+    "gmdc_name": "amBodySuperVillain_tslocator_gmdc",
+    "txtr_name": "umbodysupervillain-man_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1240
+  },
+  "0xACCFB97C": {
+    "label": "Culinary L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysuperchef_chinapurple",
+    "gmdc_name": "afBodySuperChef_tslocator_gmdc",
+    "txtr_name": "uubodysuperchef-chinapurple_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 1900
+  },
+  "0xACE5EB8C": {
+    "label": "Law Enforcement L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyswat_blue",
+    "gmdc_name": "afBodySwat_tslocator_gmdc",
+    "txtr_name": "uubodyswat-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2400
+  },
+  "0x4CC8D355": {
+    "label": "Law Enforcement L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysuperhero_man",
+    "gmdc_name": "amBodySuperHero_tslocator_gmdc",
+    "txtr_name": "uubodysuperhero-man_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2070
+  },
+  "0x0CC8FB0A": {
+    "label": "Military L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "aubodyastronaut_white",
+    "gmdc_name": "auBodyAstronaut_tslocator_gmdc",
+    "txtr_name": "aubodyastronaut-white_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2662
+  },
+  "0x8CCFA3D8": {
+    "label": "Military L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodymilitaryofficer_highrank",
+    "gmdc_name": "afBodyMilitaryOfficer_tslocator_gmdc",
+    "txtr_name": "afbodymilitaryofficer-highrank_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2154
+  },
+  "0xECE5EB2F": {
+    "label": "Politics L10",
+    "ok": true,
+    "has_thumbnail": false,
+    "gzps_name": "afbodymayor_blue",
+    "gmdc_name": "afBodyMayor_tslocator_gmdc",
+    "txtr_name": "",
+    "txtr_size": [
+      0,
+      0
+    ],
+    "triangle_count": 2180
+  },
+  "0xECCFB386": {
+    "label": "Science L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodytweedjacket_brown",
+    "gmdc_name": "amBodyTweedJacket_tslocator_gmdc",
+    "txtr_name": "umbodytweedjacket-brown_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2262
+  },
+  "0x2CD4EE5D": {
+    "label": "Science L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodymadscientist_classicwhite",
+    "gmdc_name": "afBodyMadScientist_tslocator_gmdc",
+    "txtr_name": "uubodymadscientist-classicwhite_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 797
+  },
+  "0xACCFB5BA": {
+    "label": "Slacker L3",
+    "ok": false,
+    "has_thumbnail": false,
+    "gzps_name": "",
+    "gmdc_name": "",
+    "txtr_name": "",
+    "txtr_size": [
+      0,
+      0
+    ],
+    "triangle_count": 0
+  },
+  "0x34212825": {
+    "label": "Architecture L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhathardhat_heltmetyellow_black",
+    "gmdc_name": "afHairHatHardHat_tslocator_gmdc",
+    "txtr_name": "auhairhathardhat-fblue_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 478
+  },
+  "0x74212CD2": {
+    "label": "Architecture L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypowersuit_dkblueltbluetie",
+    "gmdc_name": "amBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "umbodypowersuit-dkblueltbluetie_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2332
+  },
+  "0x5422417F": {
+    "label": "Dance L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyunitard_pink",
+    "gmdc_name": "afBodyUnitard_tslocator_gmdc",
+    "txtr_name": "afbodyunitard-pink_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2572
+  },
+  "0xD42242AB": {
+    "label": "Dance L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyflamencodress_red",
+    "gmdc_name": "afBodyFlamencoDress_tslocator_gmdc",
+    "txtr_name": "afbodyflamencodress-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2738
+  },
+  "0x342242F4": {
+    "label": "Dance L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyballettights_gold",
+    "gmdc_name": "amBodyBalletTights_tslocator_gmdc",
+    "txtr_name": "ambodyballettights-gold_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2162
+  },
+  "0x94215101": {
+    "label": "Entertainment L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydresslonghug_black",
+    "gmdc_name": "afBodyDressLongHug_tslocator_gmdc",
+    "txtr_name": "afbodydresslonghug-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0xF46C40B1": {
+    "label": "Entertainment L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyslicksuit_black",
+    "gmdc_name": "amBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "umbodyslicksuit-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2048
+  },
+  "0x74291547": {
+    "label": "Entertainment L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairhatmascotknightclose_EP7_mask_whiteplate",
+    "gmdc_name": "auHairHatMascotKnightClose_tslocator_gmdc",
+    "txtr_name": "auhairhatmascotknight-whiteplate_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 422
+  },
+  "0xF46C3CDD": {
+    "label": "Entertainment L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydressscarfgloves_EP7_blackvelvet",
+    "gmdc_name": "afBodyDressScarfGloves_tslocator_gmdc",
+    "txtr_name": "afbodydressscarfgloves-blackvelvet_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2606
+  },
+  "0xF42149C7": {
+    "label": "Intelligence L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypowersuit_tan",
+    "gmdc_name": "amBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "umbodypowersuit-tan_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2332
+  },
+  "0x94214B24": {
+    "label": "Intelligence L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyleatherjacket_black",
+    "gmdc_name": "afBodyLeatherJacket_tslocator_gmdc",
+    "txtr_name": "ufbodyleatherjacket-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2370
+  },
+  "0xF4214C7B": {
+    "label": "Intelligence L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyshortdressboots_black",
+    "gmdc_name": "afBodyShortDressBoots_tslocator_gmdc",
+    "txtr_name": "ufbodyshortdressboots-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2076
+  },
+  "0x946C3EB4": {
+    "label": "Intelligence L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypowersuit_black",
+    "gmdc_name": "amBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "umbodypowersuit-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2332
+  },
+  "0x14214E8E": {
+    "label": "Intelligence L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodymilitaryofficer_highrank",
+    "gmdc_name": "afBodyMilitaryOfficer_tslocator_gmdc",
+    "txtr_name": "afbodymilitaryofficer-highrank_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2154
+  },
+  "0x346C3F64": {
+    "label": "Oceanography L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyseacaptain_blue",
+    "gmdc_name": "afBodySeaCaptain_tslocator_gmdc",
+    "txtr_name": "afbodyseacaptain-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2834
+  },
+  "0xF46C3FC6": {
+    "label": "Oceanography L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairhatseacaptain_black",
+    "gmdc_name": "amHairHatSeaCaptain_tslocator_gmdc",
+    "txtr_name": "auhairhatseacaptain-mblack_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 444
+  },
+  "0xB46C4409": {
+    "label": "Oceanography L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhatfronds_EP7_black",
+    "gmdc_name": "afHairHatFronds_tslocator_gmdc",
+    "txtr_name": "afhairhatfronds-black_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 247
+  },
+  "0x942913B0": {
+    "label": "Oceanography L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodymascotdiver_EP7_body_tan",
+    "gmdc_name": "auBodyMascotDiver_tslocator_gmdc",
+    "txtr_name": "aubodymascotdiver-tan_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2844
+  },
+  "0x325F70DC": {
+    "label": "Adventurer L1",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydressabovekneesuit_blue",
+    "gmdc_name": "afBodyDressAboveKneeSuit_tslocator_gmdc",
+    "txtr_name": "ufbodydressabovekneesuit-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2146
+  },
+  "0x525F71A7": {
+    "label": "Adventurer L2",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairbeanie",
+    "gmdc_name": "amHairBeanie_tslocator_gmdc",
+    "txtr_name": "uuhairbeanie-blackbeanie_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 278
+  },
+  "0x925F75C9": {
+    "label": "Adventurer L3",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyopencoatjeans_blueblack",
+    "gmdc_name": "amBodyOpenCoatJeans_tslocator_gmdc",
+    "txtr_name": "ambodyopencoatjeans-blueblack_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2152
+  },
+  "0x926A15C0": {
+    "label": "Adventurer L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "auhairhatdeepseadiver_tan",
+    "gmdc_name": "auHairHatMascotDiver_tslocator_gmdc",
+    "txtr_name": "auhairhatmascotdiver-tan_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 1766
+  },
+  "0x526A1BC5": {
+    "label": "Adventurer L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhatsafari_red",
+    "gmdc_name": "afHairHatSafari_tslocator_gmdc",
+    "txtr_name": "afhairhatsafari-red_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 532
+  },
+  "0x325B8C8C": {
+    "label": "Adventurer L6",
+    "ok": true,
+    "has_thumbnail": false,
+    "gzps_name": "auhairnull_null",
+    "gmdc_name": "auHairNull_neck_gmdc",
+    "txtr_name": "",
+    "txtr_size": [
+      0,
+      0
+    ],
+    "triangle_count": 1
+  },
+  "0x125F7704": {
+    "label": "Adventurer L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairbeanie",
+    "gmdc_name": "amHairBeanie_tslocator_gmdc",
+    "txtr_name": "uuhairbeanie-blackbeanie_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 278
+  },
+  "0xF25F7774": {
+    "label": "Adventurer L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairhatballcapup_meshgreyblack_blond",
+    "gmdc_name": "amHairHatBallcapUp_tslocator_gmdc",
+    "txtr_name": "uuhairhatballcapup-mblond_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 340
+  },
+  "0x925F7806": {
+    "label": "Adventurer L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyslicksuit_white",
+    "gmdc_name": "amBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "umbodyslicksuit-white_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2048
+  },
+  "0x126A202D": {
+    "label": "Adventurer L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afhairhatpirate_red",
+    "gmdc_name": "afHairHatPirate_tslocator_gmdc",
+    "txtr_name": "afhairhatpirate-red_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 696
+  },
+  "0xD264817E": {
+    "label": "Education L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysuit_tartenskirtbeigecoat",
+    "gmdc_name": "afBodySuit_tslocator_gmdc",
+    "txtr_name": "afbodysuit-tartenskirtbeigecoat_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2020
+  },
+  "0x526481A6": {
+    "label": "Education L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysloppysuit_brownwhite",
+    "gmdc_name": "amBodySloppySuit_tslocator_gmdc",
+    "txtr_name": "umbodysloppysuit-brownwhite_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2180
+  },
+  "0x12648223": {
+    "label": "Education L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodypowersuit_dkblueltbluetie",
+    "gmdc_name": "amBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "umbodypowersuit-dkblueltbluetie_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2332
+  },
+  "0xD2648300": {
+    "label": "Education L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyslicksuit_cream",
+    "gmdc_name": "afBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "afbodyslicksuit-cream_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0xB2648347": {
+    "label": "Education L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodytweedjacket_brown",
+    "gmdc_name": "amBodyTweedJacket_tslocator_gmdc",
+    "txtr_name": "umbodytweedjacket-brown_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2262
+  },
+  "0x726483E4": {
+    "label": "Education L10",
+    "ok": true,
+    "has_thumbnail": false,
+    "gzps_name": "afbodymayor_blue",
+    "gmdc_name": "afBodyMayor_tslocator_gmdc",
+    "txtr_name": "",
+    "txtr_size": [
+      0,
+      0
+    ],
+    "triangle_count": 2180
+  },
+  "0xB25F6141": {
+    "label": "Journalism L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyopencoatlongpants_greypinstripe",
+    "gmdc_name": "amBodyOpenCoatLongPants_tslocator_gmdc",
+    "txtr_name": "umbodyopencoatlongpants-formalgreypinstripe_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2180
+  },
+  "0x72647706": {
+    "label": "Law L5",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodypowersuit_blue",
+    "gmdc_name": "afBodyPowerSuit_tslocator_gmdc",
+    "txtr_name": "ufbodypowersuit-bluepinstripe_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2180
+  },
+  "0x92647699": {
+    "label": "Law L6",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodysloppysuit_blue",
+    "gmdc_name": "amBodySloppySuit_tslocator_gmdc",
+    "txtr_name": "umbodysloppysuit-blue_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2180
+  },
+  "0xD26477D7": {
+    "label": "Law L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "ambodyslicksuit_white",
+    "gmdc_name": "amBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "umbodyslicksuit-white_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2048
+  },
+  "0x52647818": {
+    "label": "Law L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyslicksuit_black",
+    "gmdc_name": "afBodySlickSuit_tslocator_gmdc",
+    "txtr_name": "afbodyslicksuit-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2008
+  },
+  "0x7260F460": {
+    "label": "Music L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysuit_tartenskirtbeigecoat",
+    "gmdc_name": "afBodySuit_tslocator_gmdc",
+    "txtr_name": "afbodysuit-tartenskirtbeigecoat_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2020
+  },
+  "0xD260F3D9": {
+    "label": "Music L7",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodysuspenderstights_winterwear",
+    "gmdc_name": "afBodySuspendersTights_tslocator_gmdc",
+    "txtr_name": "afbodysuspenderstights-winterwear_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2468
+  },
+  "0x7260F377": {
+    "label": "Music L8",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydresslonghug_red",
+    "gmdc_name": "afBodyDressLongHug_tslocator_gmdc",
+    "txtr_name": "afbodydresslonghug-red_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0x5260F2CD": {
+    "label": "Music L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodydresslonghug_black",
+    "gmdc_name": "afBodyDressLongHug_tslocator_gmdc",
+    "txtr_name": "afbodydresslonghug-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2100
+  },
+  "0x7260F192": {
+    "label": "Music L10",
+    "ok": true,
+    "has_thumbnail": false,
+    "gzps_name": "afbodyrockstar_black",
+    "gmdc_name": "afBodyRockstar_tslocator_gmdc",
+    "txtr_name": "afbodyrockstar-black_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 37
+  },
+  "0x8EBE06F7": {
+    "label": "Natural Scientist L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyfig_leaf",
+    "gmdc_name": "afBodyFig_tslocator_gmdc",
+    "txtr_name": "afbodyfig-leaf_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2398
+  },
+  "0xEEBE33C6": {
+    "label": "Paranormal L9",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "amhairbald_bare_shaman",
+    "gmdc_name": "amHairBald_tslocator_gmdc",
+    "txtr_name": "umhairbald-bare_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 244
+  },
+  "0x2ED4954E": {
+    "label": "Paranormal L10",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "afbodyturtleneckslacks_white",
+    "gmdc_name": "afBodyTurtleNeckSlacks_tslocator_gmdc",
+    "txtr_name": "ufbodyturtleneckslacks-white_txtr",
+    "txtr_size": [
+      256,
+      256
+    ],
+    "triangle_count": 2045
+  },
+  "0x6EBE0635": {
+    "label": "Show Business L4",
+    "ok": true,
+    "has_thumbnail": true,
+    "gzps_name": "auhaircommercialmascot_fries",
+    "gmdc_name": "auHairCommercialMascot_tslocator_gmdc",
+    "txtr_name": "auhaircommercialmascot-fries_txtr",
+    "txtr_size": [
+      128,
+      128
+    ],
+    "triangle_count": 742
+  }
+}
