@@ -1,0 +1,188 @@
+{
+  "name": "Military",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xCCA07B66",
+  "upgrades_to_guid": "0x6C9EBD32",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Paintball Attendant",
+      "description": "An aspiring military mind has to get its start somewhere, and what better place is there than a paintball arena? Guns, ammo, camouflage, squeegees . . . Well, at least you don't have to clean the latrines, because at the paintball arena they're still just called restrooms!",
+      "pay": 57,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -168,
+        "hygiene": -360,
+        "bladder": -144,
+        "energy": -144,
+        "fun": -120,
+        "social_public": 72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "It'll be fun to watch them sweat a little—so $Me goes ahead and issues the group a set of \"defective\" paintball guns from the back room. They look just like regular paintball guns, but they sure don't act like them. It's like watching a silent movie, seeing the players out on the field: hilarity ensues as capsules explode too early or completely blindside players. The group returns to base a few hours later—clearly exhausted and humbled by their apparent \"lack of skill.\" Embarrassed, they quietly pay their bill and leave without a word. $Me earns one Logic point for resolving the situation peacefully."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "With a glint in his eye, $Me hands a set of defective guns to the group and sends them on their way. At first, it's fun watching them make fools of themselves. But $Me didn't count on one of the guns firing projectiles FASTER than normal! One of the paintballs hits a player in the head with a great deal of force and knocks him unconscious. The player is taken to a doctor and is diagnosed with severe bruising, but even that is grounds for $Me's immediate termination. $Me is fired!"
+          },
+          "b_good": {
+            "money": 150,
+            "text": "$Me silently hands the group their equipment and waits for them to enter the arena. Once they're gone, he goes into the back room and watches the action carefully on the closed-circuit monitors. Things are pretty uneventful . . . that is, until $Me notices a small contingent break away from the main group and break into a hidden maintenance shed! The group tries to make off with hundreds of dollars of ammo and equipment, but $Me notifies security and catches them red-handed. $Me's boss gives him a §150 bonus for stopping the theft in its tracks."
+          },
+          "b_bad": {
+            "money": -100,
+            "text": "$Me hands the group their equipment and then stealthily sneaks into the back room to watch them on the security monitors. He really wants to catch them doing something wrong! But $Me is so enthralled by the monitors that he doesn't notice a few players breaking away to the front desk, which is now unmanned. They make off with several unattended paintball guns, and $Me is charged §100 to replace them."
+          }
+        },
+        "choice_a": "Defective Merchandise",
+        "choice_b": "Video Surveillance",
+        "prompt": "$Me loves to watch the many varied groups compete at the paintball arena—most people don't know how painful a paintball can really be! Yet one day, an old enemy comes in with a group of her friends and treats $Me quite rudely while attempting to rent equipment. He's tempted to give this group the \"defective\" paintball guns—but that's risky. Maybe he should just turn on video monitoring, so that he can catch them in the act if they cause trouble."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Recruit Training Corps",
+      "description": "Well, paintball had its ups and downs, but it was never quite what you expected when you signed up for the military. So, here's where it all begins: The ranks of the Recruit Training Corps. Learn to follow the rules, eat your meals, and lace up your boots, and you'll be a full-fledged recruit in no time.",
+      "pay": 77,
+      "start_hour": 18,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -120,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -240,
+        "fun": -120,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me has always been fascinated by the intellectual prowess of elk, and he is more than happy to ramble on for pages about these beautiful creatures. But his teacher and \"squad leader\" find something much more interesting in $Me's articulate description about the demands of leadership. $Me comes across as both understanding and remarkably firm: fine qualities in a future officer. $Me gets an 'A' on his final exam, and he is offered a promotion to Recruit thanks to his intelligent answers."
+          },
+          "a_bad": {
+            "money": -385,
+            "text": "$Me wasn't very interested in the Elk Leadership topic, but he slept through the classes covering the Llama Altercation, so he doesn't have much of a choice. He has a hard time coming up with something, and he's scribbling hasty sentences right up until the bell. $Me's poorly informed answers fail to make a good impression on his teacher, and $Me fails the exam. $Me loses a week's pay as he studies for his re-examination."
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$Me is out to impress, and he knows that many students don't understand the delicate social underpinnings of the Llama Altercation. He writes a thought-provoking analysis of the Llama motivation from a new perspective that simply blows away the teaching staff. To his delight, $Me passes with flying colors—but he is also awarded a §500 \"Llama Appreciation Scholarship\" by the Corps for his groundbreaking essay."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me begins to write about the Llama Altercation, finding himself at a loss for anything interesting to say about elk. After pondering for precious minutes, $Me begins to panic: he can't remember anything about the Llama Altercation either! In a moment of weakness, $Me sidles over closer to one of the class's star students and begins reading her answers from the paper. It's only a few moments before the teacher's keen eyes pick up on the cheating. $Me is summarily dismissed from the Corps, and is demoted to Paintball Attendant."
+          }
+        },
+        "choice_a": "Elk Leadership",
+        "choice_b": "Llama Altercation",
+        "prompt": "$Me is sitting in Training Corps Classroom 202, where he is working on his final exam in \"Buffalo and You: Wild Animals in Historic Sim Military Campaigns.\" It's one of his last course requirements before he can become a fully realized member of the Corps. Should he write his essay on Elite Leadership with Elk, or should he concentrate on the Great Llama Altercation of '56?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Recruit",
+      "description": "Buzz cuts and boot camp. I don't know but I've been told, scrubbing latrines gets mighty old. Better maintain prime physical shape to advance from the trenches. Not only will you be stronger but your uniform will look even better on you than it does now.",
+      "pay": 100,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "thirst": -240
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "cooking": 1
+            },
+            "text": "Glad for any relief from the heat, $Me enters the Drill Sergeant's quarters and stands at attention, awaiting permission to speak. The Drill Sergeant looks up from his desk and asks $Me if he's made the right decision. Knowing there'd be no point to over-thinking the matter,  $Me stands his ground and declares that the guilty recruit should be placed on Kitchen Duty until such a time as he can take control of his hunger and his weight. The Drill Sergeant pauses and informs $Me that he agrees with him, but that he thinks this struggling recruit would also benefit from some \"direct\" management. $Me is assigned to Kitchen Duty as well, and though it isn't the best time he's had, he does manage to earn a Cooking skill point in the process."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$Me makes up his mind and wanders over to the Drill Sergeant's private quarters. He steels himself to all the possibilities that could arise from making the wrong choice and launches into his decision, as well as his long justification for why Kitchen Duty is the correct method of discipline for the errant recruit. The drill sergeant is not only not impressed with $Me's reasoning, but he is equally disturbed by his lack of protocol in not waiting for permission to speak. He places $Me on financial \"rationing\" and $Me loses a day's pay."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "Glad for any relief from the heat, $Me enters the Drill Sergeant's quarters and stands at attention, awaiting permission to speak. The Drill Sergeant looks up from his desk and asks $Me if he's made the right decision. Knowing there'd be no point to over-thinking the matter, and that the Sergeant would no doubt choose his response regardless of $Me's decision, $Me stands his ground and declares that the guilty recruit should be placed on strict rations until such a time as he can take control of his hunger and his weight. The Drill Sergeant is impressed with $Me's decisiveness, and $Me earns 1 Charisma skill point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "As $Me is crossing behind the Shrapnel Resistance Training Facility, on his way to see the Drill Sergeant, an announcement comes on over the loudspeakers. \"Mass rioting has broken out between SimCity and RedCity sports fans over which team's hospitality services make a better hot dog . . . and that the Mayor of SimCity is currently reviewing a bill which would declare war upon the Reds.\" Not wishing to be involved in any skirmish where he could possibly ever find himself beginning a story with \"Well kids, back at the beginning of the Wiener Wars,\" $Me decides it's time to make his exit: he quickly goes AWOL. The war begins, and although it only lasts for 7 hours, the toll on the processed meat industry is staggering. $Me is, of course, fired—but it was worth it to avoid months of picking wieners out of his hair."
+          }
+        },
+        "choice_a": "Kitchen Duty",
+        "choice_b": "Rations",
+        "prompt": "The sun has been relentless, and earlier in the day $Me's drill sergeant forced the squad to run ten miles in the sweltering heat without any laces in their standard issue swamp boots, because one of the recruits had been unable to do up his laces in the amount of time mandated by the field manual. Now $Me has been asked to choose the proper method of discipline for a recruit who has been caught sneaking donuts into his footlocker. $Me must decide between placing the soldier on kitchen duty, or restricting the soldier's rations to water and vitamin supplements."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

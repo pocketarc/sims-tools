@@ -1,0 +1,639 @@
+{
+  "name": "Law Enforcement",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xAC9EBCE3",
+  "career_reward_guid": "0xD1CD15C8",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Security Guard",
+      "description": "A badge, a gun . . .and the graveyard shift. Since you're required to supply your own firearm and uniforms, it doesn't leave much in your pay envelope.",
+      "pay": 336,
+      "start_hour": 20,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -48,
+        "thirst": -240,
+        "comfort": -24,
+        "hygiene": -24,
+        "bladder": -240,
+        "energy": -192,
+        "fun": -24,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me calls the police and continues to monitor the suspicious activities. The police arrive just as the woman carrying the computer is leaving the building. There has been a string of business robberies lately, and the police believe that this woman is the culprit. $Me receives a §500 reward for aiding in the apprehension of the \"Big Building Bandit\"."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me calls the police and continues to monitor the suspicious activities. The police arrive just as the woman carrying the computer is leaving the building. $Me recalls a news report about a string of late night business robberies, and informs the officers on scene that he believes the woman to be involved in the crime wave. Upon further investigation the woman turns out to be the corporation's new President of Operations. Nevertheless, she is not impressed with $Me's rash reaction and fires him on the spot."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "As $Me waits for the elevator to reach the parking level he recalls a news report about a string of late night business robberies. The doors open and $Me confronts the suspicious woman, asking to see her Company ID Card. The woman makes as if to reach for her wallet, but instead drops the computer and runs. $Me runs her down and apprehends the computer thief. When the police arrive they inform $Me that he's caught the \"Big Building Bandit\" and recommend that he join the Police Force. $Me is promoted to Cadet."
+          },
+          "b_bad": {
+            "money": -349,
+            "text": "As $Me waits for the elevator to reach the parking level he recalls a news report about a string of late night business robberies. The doors open and $Me confronts the suspicious woman, asking to see her Company ID Card. The woman makes as if to reach for her wallet, but knowing better than to let a criminal reach into her coat, $Me tackles her to the ground. The computer is smashed to bits, and the woman turns out to be a company employee. Luckily she takes $Me's mistake in good humor, but $Me is forced to pay §349 to replace the computer."
+          }
+        },
+        "choice_a": "Call Police",
+        "choice_b": "Confront",
+        "prompt": "While monitoring the surveillance cameras $Me spots someone enter the elevator with a computer. He's sure that he's never seen them before, but isn't sure what to do. Should he call the police or confront the suspicious character?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x6CC8CFBD",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Cadet",
+      "description": "You're going to the Police Academy, with a starting salary from the city burning a hole in your blues. Like a combination of boot camp and college, the experience can be physically and mentally draining. Improve your body skill so you can graduate and get a real job.",
+      "pay": 448,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "While $Me and the cadets are out enjoying a rousing round of miniature golf, $Me hears an \"officer in need of assistance\" call over his police scanner, and the location is close by. He grabs the rest of the cadets, and they all agree to check it out. They're the first on the scene and run headlong into a pack of ruffians with pipes and chains. The cadets are out-numbered, but $Me makes a lot of noises like a helicopter and pretends to be in a badly dubbed kung-fu movie, scaring the thugs away and saving the day. $Me proves his merit to the police force and is promoted to Patrol Officer."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "As the cadets head downtown, they spot a group of thugs clearly up to no good. $Me and the cadets decide to stop and question the ruffians, but things take a turn for the worse, and $Me readies himself for a fight. One of the cadets does nothing but make helicopter sounds, another pretends to be in a dubbed over kung-fu movie, while a third charges in on a motorcycle, but succeeds only in driving the bike up a conveniently placed loading ramp and lands in some crates of forgotten lettuce. The real cops arrive on the scene and save the day, but $Me is still pretty roughed up and loses 1 Body skill point."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Later in the day, the cadets are called together for performance review, but the Academy's Captain springs a pop quiz on them instead. Most of the cadets rise to the challenge of the inquisition, but when the captain asks what a one-six-four-two stands for, no one seems to know anything about it. The Captain asks $Me, and due to his recent studying he answers that a one-six-four-two is the radio call for regicide. The Captain is impressed and $Me earns 1 Logic skill point."
+          },
+          "b_bad": {
+            "money": -500,
+            "text": "While most of the academy is out blowing off steam before performance reviews, the stupidest criminal on the face of the planet climbs the academy's ivy wall and sneaks in through $Me's window, in broad daylight, and right in front of $Me. $Me leaps up to confront the thief, but in his rush, trips over his practice baton, and stumbles out into the hallway, where he falls into a laundry bin and rolls down the hall into the women's locker room. Embarrassed and defeated, $Me heads back to his room and finds that his computer has been stolen. $Me is forced to pay §500 for its replacement."
+          }
+        },
+        "choice_a": "Go Out",
+        "choice_b": "Study",
+        "prompt": "Some of the cadets have decided to take the afternoon off and head downtown for some fun. They've invited $Me along, but he's worried about performance reviews scheduled later in the day. He could stay and study up on the police handbook, or head out and try to get to know the rest of the cadets."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x2DC106EF",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Patrol Officer",
+      "description": "You're riding the mean streets of SimCity in a squad car—dangerous work without a lot of pay. Keep yourself in top physical condition and study up on your logic skills so you can be considered for a shield.",
+      "pay": 552,
+      "start_hour": 15,
+      "hours_per_day": 8,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "energy": -192,
+        "fun": 24,
+        "social_public": 240,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me puts in an \"officer in need of assistance\" call to his dispatcher and proceeds to secure the area. He watches the store and waits for his backup to arrive. When it does, $Me takes charge and runs a text-book convenience store hostage situation scenario. All goes well, and $Me earns 1 Charisma skill point for demonstrating his leadership ability in apprehending the thieves."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$Me walks casually back into the store and steps up to the counter. The clerk looks worried, and $Me observes the suspicious looking couple still milling about by the dairy cooler. He heads their way, but before he knows what's happened, a third perp tackles him from behind. Now all three are on top of him, and things don't look good. Remembering his training, he gets a hold of his night stick. $Me knocks one of them off of him, places the other in a choke hold, and brings a shelf of dog food down on top of the third. The clerk calls 911, and backup arrives to cart the criminals away, but $Me earns 1 Body skill point for his physical prowess."
+          },
+          "b_bad": {
+            "money": -900,
+            "text": "$Me takes out his night stick and charges back into the convenience store. He pivots around the magazine rack and dives towards the suspicious couple, who both scream out in surprise as $Me delivers a flying tackle, knocking them through the store's display window and onto the sidewalk. When the smoke settles, $Me quickly discovers that the couple are foreign travelers unfamiliar with the language and were simply looking through their travel dictionary for a suitable translation of \"We'd like to buy some vegetables and cheese.\" Luckily the pair doesn't press charges, but $Me is forced to pay §900 to replace the plate glass window."
+          },
+          "a_bad": {
+            "text": "$Me puts in an \"officer in need of assistance\" call to his dispatcher and proceeds to secure the area. He watches the store and waits for his backup to arrive. It does and the first officer on the scene handles things from there. $Me sits on the sidelines and watches the experienced squad do its thing. They catch the criminals in the act and drag them out of the store to the cheers of the gathering crowd . . . but at least $Me managed to stay out of harm's way. After all, he didn't join the force to risk his life, right?"
+          }
+        },
+        "choice_a": "Wait",
+        "choice_b": "Save the Day",
+        "prompt": "While walking his beat, $Me steps into his regular convenience store for a donut and a cup of coffee. The clerk gives $Me the coffee and donut free of charge, which in itself is quite out of the ordinary, and as $Me is leaving he notices a suspicious pair hanging out by the dairy cooler. Something doesn't feel right, and $Me suspects that the pair may be holding up the store. Police protocol would require $Me to inform dispatch and wait for backup, but $Me is up for promotion soon, and personally saving the day would look pretty good on his record."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x2DC106EF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Desk Sergeant",
+      "description": "A break from the mean streets, and a promotion with pay hike . . . but tons of paperwork. However, you're on regular hours with a reduction in physical demands. If you get tired of this desk job, improve those body and logic skills and you may be out on the street in a much more interesting job. . .",
+      "pay": 616,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -144,
+        "energy": -120,
+        "fun": 120,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1000,
+            "text": "$Me tightens his belt and finishes off the overwhelming amount of paperwork in record time. He takes off early and decides to make a trip to the corner store for some sustenance before he heads home. $Me picks up a deep fried bearclaw and a couple of lottery tickets, and low and behold, one of the scratchers is a winner! $Me downs the bearclaw and cashes in the ticket for a tidy §1000."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me tightens his belt and dives back into his paperwork, but without the sweet sustenance of delectable donuts his mind begins to wander towards his stomach, and before he knows it hours have passed, and he hasn't processed a single piece of paperwork. The lieutenant is not pleased, and $Me is demoted back to his old beat as a Patrol Officer."
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 1,
+              "logic": 1
+            },
+            "text": "$Me heads off to the local house of double fried donuts and cleans the place out of everything they've got left. He walks the twenty blocks back to the precinct and returns to standing applause. Even the lieutenant, who normally does nothing but yell at her 'reckless' sergeants, seems pleased with $Me's \"stomach first\" thinking. $Me earns 1 Logic and 1 Cooking skill point for his charitable ploy."
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$Me heads off to the local house of double fried donuts and cleans the place out of everything they've got left. He walks the twenty blocks back to the precinct, but by the time he makes it back, he's eaten over half of the 4 dozen donuts he'd set out with. The other officers are still thankful for the two dozen he's brought back, but $Me loses 1 Body skill point due to his lack of self control."
+          }
+        },
+        "choice_a": "Finish Work",
+        "choice_b": "Get Donuts",
+        "prompt": "The precinct's kitchen is out of donuts, and the grumblings, both vocal and otherwise, are growing to a fevered pitch. $Me himself is starving, but he also has a stack of important paperwork he needs to get done by the end of the day. The other officers would surely be grateful if he walked downtown and picked up a few dozen of the precinct's favorites, but the paperwork is also looming pretty large."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x2DC106EF",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Vice Squad",
+      "description": "You're attached to your first plainclothes job. Vice duty can be exciting, but your squad operates mostly at night. It's important to shine here, so you can be considered for detective training. Well-rounded skills, especially logic, will hasten that next promotion.",
+      "pay": 686,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me heads to the door, stops just outside of it, back against the wall, before wheeling and kicking in the badly weathered entrance. The warehouse is silent, filled with forklifts and stacks of crates and oil drums. It appears as though each of the squad members are biding their time, unsure of their environs. $Me spots the three criminals, but instead of putting himself in the line of fire, decides to take a forklift and let a top-heavy stack of Pleistocene cylinders do his job for him. The perps are caught under the avalanche of drums, and SWAT heads in to secure the area. Job well done, $Me earns 2 Logic skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -2
+            },
+            "text": "$Me heads to the door, stops just outside of it, back against the wall, before wheeling and kicking in the badly weathered entrance. The warehouse is silent, filled with forklifts and stacks of crates and oil drums. It appears as though all of the squad members are biding their time, unsure of their environs. $Me spots the three criminals, but instead of putting himself in the line of fire, decides to take a forklift and let a top-heavy stack of Pleistocene cylinders do his job for him. However, $Me miscalculates the force to weight ratio and ends up bringing the tower down on top of himself. The suspects are apprehended, but $Me loses 2 Body skill points."
+          },
+          "b_good": {
+            "skills": {
+              "body": 2
+            },
+            "text": "$Me makes for the staircase and takes them three at a time as he heads for the rooftop. Two members of the SWAT team are already there, but there doesn't appear to be an entrance from the roof like $Me had hoped. Seeing no other way, $Me has one of the SWAT team harness him with rappelling equipment, and the three of them head for the giant industrial skylights. Before the perps even know what's hit them, they're blinded by a flashbang grenade, and $Me has crashed through the skylight virtually on top of them. The crooks are taken into custody, and $Me earns 2 Body skill points for his little high wire stunt."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me makes for the staircase and takes them three at a time as he heads for the rooftop. Two members of the SWAT team are already there, but there doesn't appear to be an entrance from the roof like $Me had hoped. Seeing no other way, $Me has one of the SWAT team harness him with rappelling equipment, and the three of them head for the giant industrial skylights. Before the perps even know what's hit them, $Me has crashed through the skylight virtually on top of them, but in the process, a SWAT team member has pulled the pin on a smoke grenade, and $Me doesn't have a gas mask. In the ensuing confusion, $Me injures one of his fellow officers and is demoted to Desk Sergeant."
+          }
+        },
+        "choice_a": "Door",
+        "choice_b": "Stairs",
+        "prompt": "While on surveillance, $Me notices a display window advertising vibrantly colored polyester sports coats. He debates how he'd look in one with the sleeves rolled up, involved in some sort of dangerous speed-boat chase. Mid day-dream, $Me sees his perps head into the staked-out warehouse. He goes into action and gives the signal for the raid to begin. From his vantage point, $Me sees two access points to the building's interior: he could head in the back door, following the perps, or head up the rickety external staircase towards the roof."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x2DC106EF",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Detective",
+      "description": "You get your shield and continue plainclothes work. Logic needs to be sharp and friends are very important. Cleaning also comes into play here, if you want to step up the departmental ladder.",
+      "pay": 756,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "logic": 4,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -96,
+        "hygiene": -96,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "The alley behind the club is quiet, almost too quiet. Not even the wind seems able to find its way through the maze of tin cans and discarded newspaper. From somewhere inside comes the telltale sounds of 'backroom' business—the draw of expensive cigars, the slow rap of knuckles on wooden tables, conversation in hushed but serious tones. $Me kicks in the back door, weapon drawn, knocks a few guys around, and puts a call into the precinct to come pick up the thieves of the Maltese Llama. Llama in hand, $Me earns 2 Logic skill points and heads back to his office. Case closed."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -2
+            },
+            "text": "The alley behind the club is quiet, almost too quiet. Not even the wind seems able to find its way through the maze of tin cans and discarded newspaper. From somewhere inside comes the telltale sounds of 'backroom' business--the draw of expensive cigars, the slow rap of knuckles on wooden tables, conversation in hushed but serious tones. $Me kicks in the back door, but is met by three of the largest men he's ever seen. Luckily, $Me's in plain clothes, and the dim-witted henchmen are unable to make the connection that he's there for the Maltese Llama, but unluckily they still work him over pretty good, assuming he's just some two-bit thief off the street. $Me hobbles back to his office having lost 2 Body skill points."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "Up the fire escape the air is cold, and the wind whistles through cracks in the drain pipes. Inside the window is dark, lit only by the slowly smoldering embers of a forgotten cigar. $Me surveys the room, filled with anonymous boxes and furniture, and spots the unmistakable outline of the Maltese Llama carefully concealed beneath a heap of curtains. Within seconds $Me is back down the fire escape, Llama in hand, and back out to the safety of the public streets. $Me earns 2 Logic skill points and heads back to his office. Case closed."
+          },
+          "b_bad": {
+            "money": -1750,
+            "skills": {
+              "body": -1
+            },
+            "text": "Up the fire escape the air is cold, and the wind whistles through cracks in the drain pipes. Inside the window is dark, lit only by the slowly smoldering embers of a forgotten cigar. $Me surveys the room, filled with anonymous boxes and furniture, and spots the unmistakable outline of the Maltese Llama carefully concealed beneath a heap of curtains. Within seconds $Me is back down the fire escape, Llama in hand, but seconds after that he's standing in the alley face to face with three of the largest men he's ever seen. After all is said and done, $Me hobbles back to his office without the Llama, losing 1 Body skill point and two day's pay."
+          }
+        },
+        "choice_a": "Back Door",
+        "choice_b": "Fire Escape",
+        "prompt": "$Me stood in the shadows behind the 444 Club, his breath hanging in the air. He'd been on the case of the Maltese Llama for days without a single lead. It'd been as though someone was acting against him, predicting his every move, his every thought. That is, until he'd run into Sally. Sally was the type of dame who knew things . . . the undercurrents of the city, the word on the street—and that some 'big deal' package had been delivered to the doorman at the 444 Club only a few hours earlier. So it was that $Me found himself, downtown on a cold and blustery afternoon, debating whether to sneak in through the club's back door or up the fire escape to a dimly lit window, left open despite the cold."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Lieutenant",
+      "description": "Cases have a higher profile, and your experience has advanced you to a better pay rate. As a Lieutenant, you are a Detective Squad Leader, and you need to keep those skills sharpened. The stress of dealing with that thick unsolved folder of SimCity crimes can do damage to your home life. Try to emphasize \"family time\" and recreation when at home to achieve a proper balance.",
+      "pay": 826,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "body": 4,
+        "logic": 5,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -96,
+        "hygiene": -96,
+        "bladder": -120,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1,
+              "cleaning": 1
+            },
+            "text": "$Me yells loudly. His guys don't seem too shaken, and they know it's his job to yell, but also that deep down $Me really cares. They both play along and promise not to blow anything else up, unless it’s the bad guys themselves. $Me sends them on their way and takes the rest of the afternoon to clean up his office and hit the gym, earning him 1 Body and 1 Cleaning skill point."
+          },
+          "a_bad": {
+            "job_level": -3,
+            "skills": {
+              "logic": -1
+            },
+            "text": "$Me yells loudly and goes through the same speech he does every time, but the sergeants have heard it all before. They head back out to the streets and within an hour have crashed a stolen army helicopter into the SimCity Museum of Metropolitan Art. $Me loses 1 Logic skill point and is demoted to Desk Sergeant, where he no longer has to manage anyone."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me rants and raves, threatening to take away the \"reckless\" sergeant's badges. They are visibly surprised. $Me's never resorted to such severe threats before. So, not wanting to lose their jobs, they settle down, pick up a side kick who used to work for the criminal mastermind, and proceed to risk life and limb to stop the crime wave that's been plaguing SimCity. With the criminal brought to justice, the chief congratulates $Me on a job well done and promotes him to SWAT Team Leader."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me stands up from his chair and begins the tirade to end all tirades, finally threatening to take away the sergeants' badges if they don't shape up and start following protocol. The two dedicated officers have had enough of the lack of appreciation they've been getting, and both turn in their badges willingly. Without the two men on the case, the crime wave goes on unchecked. The chief is not happy and decides to put $Me on the case himself, demoting him to detective."
+          }
+        },
+        "choice_a": "Yell Loudly",
+        "choice_b": "Really Loudly",
+        "prompt": "$Me's called two of his best sergeants into his office. One of them is nearing retirement, the other is a rogue who never follows his instructions and always seems to destroy huge sections of public property while apprehending the bad guys. They always get their man, but this time they've gone too far, wiping out nearly an entire city block, and failing to place the criminal mastermind in custody. The chief is going to have $Me's hide for this one unless the mastermind is caught, and caught quickly. $Me has two choices: to yell loudly or yell really loudly and threaten to take away the sergeants' badges."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "SWAT Team Leader",
+      "description": "An elite job with a good bonus in the form of \"danger pay.\"  But you've got to be very smart to be successful. Make sure you're making friends in high places.",
+      "pay": 875,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "body": 5,
+        "logic": 6,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -168,
+        "hygiene": -168,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 144,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 5,
+            "skills": {
+              "body": 1,
+              "logic": 2
+            },
+            "text": "$Me pulls the pin of the Flashbang grenade, tosses it down through the skylight, orders his team to move in, and jumps in after the grenade. The suspects are completely disoriented and are taken down without incident. $Me earns 1 Body and 2 Logic skill points, as well as a hazard pay bonus worth §5000."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1,
+              "cleaning": -2
+            },
+            "text": "$Me pulls the pin of the Flashbang grenade, tosses it down through the skylight, orders his team to move in, and jumps in after the grenade. He's missed his mark and only succeeded in alerting the suspects to his team's presence. A number of the criminals manage to make an escape in a waiting speedboat, and members of $Me's team are injured in the shoot-out. $Me loses 1 Logic and 2 Cleaning skill points for the mess he's caused."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me pulls the pin on the smoke grenade, tosses it down through the skylight and dives in after it. The vice officer has been unable to follow, as $Me neglected to give her a gas mask, but with all the high tech equipment $Me's packing, and with the suspects lost in the thickening black smoke, $Me is able to incapacitate the entire lot single handedly. His team, as well as the vice squad, is impressed and $Me is promoted to Police Chief."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1,
+              "cleaning": -2
+            },
+            "text": "$Me pulls the pin on the smoke grenade, tosses it down through the skylight and dives in after it. The vice officer has been unable to follow, as $Me neglected to give her a gas mask. $Me drops through the thickening fog, which has become so thick that he is unable to locate the suspects, but the large cloud of black smoke has clearly alerted them to HIS presence. A number of the criminals manage to make an escape in a waiting speedboat, and members of $Me's team are injured in the shoot out. $Me loses 1 Logic and 2 Cleaning skill points for the mess he's caused."
+          }
+        },
+        "choice_a": "Flashbang",
+        "choice_b": "Smokescreen",
+        "prompt": "$Me's team has been asked to aid the Vice Squad in a raid they're planning on an abandoned warehouse down by the docks, where a large trafficking ring has set up headquarters. $Me has taken position on the roof, and is planning to rappel down through the warehouse's skylights in a direct assault. A vice officer has decided to go in with $Me and his captain, so $Me fits the officer with rappelling gear, and his only remaining decision is whether to go in under cover of a Flashbang grenade or a smokescreen grenade."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0xACE5EB8C",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Police Chief",
+      "description": "You're finally \"Top Cop\". You can afford a substantial house on the hill and are one of the most influential people in SimCity. What more can you possibly do to protect the citizens of SimCity?",
+      "pay": 910,
+      "start_hour": 8,
+      "hours_per_day": 8,
+      "family_friends": 8,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "body": 7,
+        "logic": 9,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -168,
+        "energy": -96,
+        "fun": 168,
+        "social_public": 168,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 40,
+            "text": "$Me rationalizes to himself that although the money had been obtained illegally, it's not like anyone is really getting hurt, and this way he and his fellow peace officers can go on serving the public without having to worry about their own futures. $Me takes the money, and he feels bad, but the money feels better, and after all, guilt's only temporary . . . 40,000 Simoleons, on the other hand, are forever."
+          },
+          "a_bad": {
+            "job_level": -9,
+            "text": "$Me rationalizes to himself that although the money had been obtained illegally, it's not like anyone is really getting hurt, and this way he and his fellow peace officers can go on serving the public without having to worry about their own futures. $Me takes the money, and he feels bad, but the money feels better, and after all, guilt's only temporary . . . unfortunately, the laws relating to embezzlement seem to be far more permanent. Within hours of the funds being transferred to $Me's account, the whole operation is taken down by Internal Affairs. $Me is forced to return the money and is relieved of his command."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "There is no doubt in $Me's mind that not only are the officers participating in a completely illegal operation, but that there is also no way it can go on undiscovered for much longer. $Me informs Internal Affairs, and an investigation into the officer's inflated pension funds begins. $Me has finally cleaned up the police force, but some cops he once considered peers now won't even talk to him in the halls. $Me decides that the time has come to follow his heart and become the crime fighter that he's always known he should be . . . Captain Hero, savior of SimCity!"
+          },
+          "b_bad": {
+            "money": -50,
+            "text": "There is no doubt in $Me's mind that not only are the officers participating in a completely illegal operation, but that there is also no way it can go on undiscovered for much longer. $Me informs Internal Affairs, and an investigation into the officer's inflated pension funds begins. The officers implicated turn the tables and each implicate $Me as the mastermind behind the retirement fund scandal. In order to clear his name, $Me hires the City's most prominent defense attorney, but is forced to place her on a §50,000 retainer."
+          }
+        },
+        "choice_a": "Take Part",
+        "choice_b": "Blow Whistle",
+        "prompt": "While looking over some regulation paperwork from his department's pension fund, $Me notices some drastic discrepancies. It becomes clear to him that some of the more veteran officers are funneling some \"questionable\" amounts of cash through their retirement funds. $Me confronts the officers, and they have no choice but to explain the source of the illegal funds. However, they offer $Me a large piece of the action if he agrees not to blow the whistle on the operation. $Me knows the right thing to do, but something makes him pause before making a decision."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x2DC106EF",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Captain Hero",
+      "description": "Crime peoples beware! A new day has dawned on our most wonderful community. A day of righteous justice for all, for Captain Hero is here at last! With massive superpowers at hand Captain Hero fights crime on a daily basis, to the fullest extent of the law.",
+      "pay": 1225,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "body": 10,
+        "logic": 9,
+        "cleaning": 8
+      },
+      "motives": {
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -48,
+        "energy": -96,
+        "fun": 216,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "$Me hopes that the special forces' high-tech artillery will be able to handle the rampaging robot, and he takes to the sky to handle the power plant himself. Once inside he is soon face to face with the Llama Queen and a band of her most maniacal minions. She explains her plans to drain the nuclear facility's power in order to build a doomsday device, and $Me goes into action, taking out the minions near the main reactor panel, safely shutting down the power plant, and using his enhanced night vision to put the rest of the band out of commission. The Llama Queen has underestimated $Me and is now caught in her own trap. $Me takes her into custody and receives the §100,000 reward for her capture. He donates half the money to charity, but keeps §50,000 to spruce up the Captain Cave."
+          },
+          "a_bad": {
+            "job_level": -10,
+            "text": "$Me hopes that the special forces' high-tech artillery will be able to handle the rampaging robot, and he takes to the sky to handle the power plant himself. Once there, he finds only a couple of lowly minions, and comes to the realization that he knows absolutely nothing about Nuclear Power Plants, and therefore has no idea how to prevent the imminent meltdown. Pulling levers and pressing buttons does no good, and $Me is forced to abandon the plant and evacuate the nearby rural areas. The special forces are able to stop the rampaging robot, but not before it's destroyed nearly the entire financial district. To the citizens of SimCity it appears as though $Me has done nothing to aid them in their time of need, and he is forced to return to his mild-mannered life. $Me has lost his job."
+          },
+          "b_good": {
+            "money": 50,
+            "text": "$Me decides to let the experts handle the power plant and takes to the sky heading towards the financial district. Still a mile away he spots the giant robot. It towers over even the tallest buildings, smashing them with reckless abandon. It looks as though even Captain Hero's super-human strength may have met its match. $Me flies into action and heads for the nearest electrical tower. Ripping it from the ground, he heads along the street. High voltage lasso in hand, $Me leaps to the top of a nearby skyscraper and fastens the electrical tower to the rooftop. He strips off the rubber insulation and runs the line accross the street forming a crude high voltage trip wire. In a blaze of blue electricity, the robot comes in contact with the lines and grinds to a halt. The city sells the robot off for parts, and $Me is given §50,000 of the profits."
+          },
+          "b_bad": {
+            "money": -25,
+            "text": "$Me decides to let the experts handle the power plant, and takes to the sky heading towards the financial district. Still a mile away he spots the giant robot. It towers over even the tallest buildings, smashing them with reckless abandon. After struggling with the mechanical juggernaut for close to an hour, $Me strikes a critical blow and sends the behemoth crashing to the ground, but the damage has been done. Meanwhile, at the Power Plant, the special forces team has run headlong into the Llama Queen and her band of minions. The team suffers heavy losses before $Me arrives on the scene. He manages to turn the tide, but the Llama Queen escapes, and the plant's core reactor has been severely damaged. Feeling responsible for much of the destruction, $Me's alter ego donates §25,000 to the reconstruction efforts."
+          }
+        },
+        "choice_a": "Power Plant",
+        "choice_b": "Giant Robot",
+        "prompt": "SimCity's own notorious criminal mastermind, The Llama Queen, is at it again, and this time it's personal. $Me recently apprehended one of her top men, foiling a plan to poison the City's water supply. Now The Llama Queen is focusing all of her efforts on $Me, while unleashing her entire band of minions onto SimCity. Within minutes of one another, there are reports of explosions at the SimCity Nuclear Power Facility, and sightings of a giant robot smashing its way through the financial district. Even Captain Hero can't be at two places at once. $Me will have to handle one situation himself and dispatch the special forces units to the other, but which disaster should he handle personally?"
+      },
+      "vehicle_guid": "0xAD0AB49C",
+      "outfit_guid": "0x4CC8D355",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

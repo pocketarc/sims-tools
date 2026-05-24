@@ -1,0 +1,191 @@
+{
+  "name": "Gamer",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x1240C962",
+  "upgrades_to_guid": "0xF240C306",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Noob",
+      "description": "You've been accepted into one of the most elite gaming circles on the net. You'll need to think fast, be creative, and always up for a challenge if you intend to win.",
+      "pay": 45,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -120,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -120,
+        "fun": 48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me steadies his hands and enters \"Let's go\" in the chat channel. Blue blocks begin filling the screen and $me clicks furiously to destroy them with other blue blocks. Things aren't looking too good, until $me completes a Super Blue combo, awarding him the Omega Blue Block. $me hurls the block at CrzyPzl3r's screen which causes an instant Game Over. CrzyPzl3r quickly logs off before she can be teased -- $me is promoted to Button Masher!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me is better at Red Circle Madness, but he is pretty sure he can beat CrzyPzl3r. The game begins with a furious avalanche of blocks. Neither player makes any mistakes and the outcome is in the air. Just before finishing a huge game winning combo, $me is distracted by the words \"Watch out!\" in the chat channel. One of CrzyPzl3r's lackey's, BluBl0k3r, is spamming the chat window and it distracts $me enough to give CrzyPzl3r enough time to win. CrzyPzl3r enters the words \"Game Over\" into the chat channel -- $me has been fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me is honored that CrzyPzl3r would challenge him, but he isn't stupid. \"Maybe later, LOL!\" he enters into the chat channel. CrzyPzl3r does not like to be refused and she demands $me accept the challenge. $me agrees, but only if they can play a game of his choosing - Red Circle Madness. CrzyPzl3r agrees without remembering $me is the club's de facto Red Circle Madness guru. The match is no contest and CrzyPzl3r flees the server in shame. The rest of the club emails a flood of compliments to $me, but one message in particular is the best -- $me is promoted to Button Masher!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me is terrified of facing CrzyPzl3r, but luckily, emoticons can hide his fear. With a smiley face, he messages CrzyPzl3r that he has to log off for dinner - a lie. CrzyPzl3r is no fool -- she logs on with another screen name and asks $me to a game. $me, believing it is someone else, accepts. CrzyPzl3r then announces herself, her quarry caught. $me doesn't have an excuse and he is subsequently ejected from the Club -- $me has been fired!"
+          }
+        },
+        "choice_a": "Challenge CrzyPzl3r",
+        "choice_b": "More Practice ",
+        "prompt": "$me is the newest member of the Online Puzzle Gamers Club, the fastest growing casual gamer community. He is enjoying a game of Destroy Blue Blocks with More Blue Blocks! when CrzyPzl3r, the Club's chairwoman, challenges him. Challenge is the way of the club, as guideline #1 dictates \"Strength Decides Leadership\". Is $me ready to challenge the best, or should he spend more time in practice mode?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Button Masher",
+      "description": "The controller naturally fits in your hand and your fingers fly over the buttons, but you'll need to be a little more creative with your strategies if you plan to move up.",
+      "pay": 74,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -48,
+        "thirst": -120,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me always preferred the long reach of Bobby Kitaki's bamboo weapon and it seems to be paying off. Grigor Mason can't get close enough to pull off any of his devastating combos and the game is getting close - both players know desperation brings about brilliance and spontaneity. $me, hoping to pre-empt Grigor Mason, begins mashing buttons furiously, unleashing a stream of deadly combos he didn't even know existed. Grigor Mason throws his hands up in defeat just as the video game announcer says \"Unscathed Victory!\" $me feels something he has never felt before - the urge to talk trash! $me is promoted to Trash Talker!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me knows Grigor Mason can control his character to a finer degree than he could ever hope, so he opts for the long range superiority of Bobby Kitaki and his bamboo weapon. Unfortunately, Grigor Mason's onslaught is relentless and without mercy, his hand movements faster than all of $me's fingers mashing the keypad at once. Grigor Mason showcases every move possible, belittling $me's very existence. The end of the second round arrives with $me not landing a single hit. Grigor Mason begins talking trash, but it's the last phrase - you're fired - that stings the most."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Johnny O'Shea has a few wickedly simple moves, most notably the Understudy Crunch and the Take Two Jab, so $me's decision is pretty simple. $me begins mashing furiously once the match begins and he lands so many combos that the game announces he is in Super Star mode. $me takes full advantage and begins spamming the simple two button combo that deals Grigor Mason  more Take Two Jabs than he can stand. The judge's panel is quite impressed with $me's simple elegance behind the keypad! $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has never lost with Johnny O'Shea, plus, he has always liked the story that comes at the end of the game when you beat it with Johnny. Grigor Mason takes an early lead, but is quickly beaten back with a few of Johnny's classic moves, such as the Blockbuster Roundhouse and the Rodeo Chop. The final seconds are ticking down and Grigor Mason orders his character to perform a devastating uppercut. $me reacts, but his clumsy fingers accidentally mash the jump button instead of block and Johnny takes a fist to the face. It's all over, as is $me's short career as a Button Masher. He is demoted to Noob."
+          }
+        },
+        "choice_a": "Bobby Kitaki",
+        "choice_b": "Johnny O'Shea",
+        "prompt": "$me is about to enter the final round of the Martial Arts Fighting 2 Tournament and he is worried. His opponent, Grigor Mason, is a cold, calculating, combo mashing video game ninja, whereas $me worries he is merely a button masher. There are two fighter characters that suit $me's unique style of keypad flailing: Bobby Kitaki, the bamboo wielding sushi chef, or Johnny O'Shea, the charismatic musical theatre star turned fighter out for revenge. $me button mashes with both characters equally well - who should he bring into the fight?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Trash Talker",
+      "description": "You have a favorite server and everyone knows your name, probably because you let everyone know who's best. Keep winning at the game and you'll go far.",
+      "pay": 107,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -192,
+        "fun": 96,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me picks his lucky green laser suit and starts the round of Interstellar Cyborg Marine Tag. Dem0Gurl is definitely quick, but $me is far quicker. He tags Dem0nGurl then runs past the waterfall entrance to find the invisibility shield. Dem0nGurl never sees him again and he quickly racks up the tags, with the round culminating in the announcer yelling \"Obliterating!\" The server administrators are extremely impressed with $me's usage of the map's enhancements and upgrades. $me earns a Mechanical Skill Point."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Interstellar Cyborg Marine Tag is the hottest game on the net right now and $me wants to be the best of the best. The match begins at a normal pace with $me and Dem0nGurl racking up a few tags each, but the real damage begins when Dem0nGurl gets the speed boost - a hidden suit enhancement only known to the most elite online players. She starts moving too quickly for even $me and she soon has more than enough tags to end the match. Dem0nGurl cuts $me off before he can ask for a rematch and everyone knows it's over - $me is demoted to Button Masher."
+          },
+          "b_good": {
+            "money": 200,
+            "text": "$me likes the head to head competition of Interstellar Cyborg Marine Tag, but he truly excels when it comes to stomping aliens. Early in the match, $me runs to his favorite spawn point and squishes a few aliens instantly, knocking Dem0nGurl down to second place. Dem0nGurl starts to comfort herself by talking a little trash, but $me turns his trash talking on full and Dem0nGurl never recovers. The match ends with $me the clear victor and before the server closes down, the administrator asks $me to join his online guild and sends $me $200 as a signing bonus."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Stomp the Alien seems like the obvious choice, as it's a crowd favorite and a mode $me is extremely good at. Things are going well and the two competitors are neck and neck, when suddenly $me's frame rate begins to drop -- drastically. With such terrible lag, $me is unable to stomp a single alien and Dem0nGurl quickly pulls ahead. When all is said and done, $me announces his new gamer tag is Loser, but the server administrator tells him to not even bother -- $me has been fired!"
+          }
+        },
+        "choice_a": "IC Marine Tag",
+        "choice_b": "Stomp the Alien",
+        "prompt": "$me puts down his headset after finishing another round of his favorite game, Interstellar Cyborg Marine - but not before talking trash to the defeated. One opponent, Dem0nGurl, isn't so quick to accept defeat and she issues a challenge: if $me can beat her 1 vs. 1, he can have server bragging rights for a month. If not, $me must change his gamer tag to \"Loser\". Should $me play Dem0ngurl in a round of the net's hottest game, IC Marine Tag, or Stomp the Alien - a game at which $me excels?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

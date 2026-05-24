@@ -1,0 +1,616 @@
+{
+  "name": "Education",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x72428B30",
+  "career_reward_guid": "0x4E106600",
+  "career_top_memory_guid": "0x725781B8",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Playground Monitor",
+      "description": "Before you rule the classroom, you'll have to rule the playground. Nosebleeds and ouchies are par for the course. Enthusiasm and care will win the day.",
+      "pay": 215,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -96,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -240,
+        "fun": -48,
+        "social_public": 48,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1,
+              "creativity": 1
+            },
+            "text": "$me steps up to The Big Kids with a tray full of oranges, and not a moment too soon, as their eyes have just begun to wander the playground for peers to pummel. With the choice between the instant satisfaction of ripe, delicately sliced fruit, and the laborious toil of playground bullying, The Big Kids form a line with outstretched hands eager for oranges. The rest of the children immediately spot their opportunity and rush back to the safety of the classrooms. $me earns a Charisma Skill Point."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me cautiously approaches The Big Kids with the fruit tray held warily before the seething throng of bullies. Sensing weakness, the leader of The Big Kids, Mikey McMicken, grabs a handful of oranges with one hand and tips the tray over with the other. \"Wedgies for all, boys!\" he yells to The Big Kids. Helpless to stop the scene before him, and sticky from the orange pieces scattered on his outfit, $me flees to the teacher's lounge in search of help. For failure to stop The Great Wedgification (as it grew to be known), $me is Fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me notices the silence that has befallen the playground and sees the look of utter dread on the younger children's faces - he knows the time for action is now. $me reaches into his fanny pack and grabs a thick wad of detention slips, more than enough for every Big Kid to spend the next month in detention. $me and the leader of The Big Kids stare each other down until $me wiggles his fingers and pulls forth a pen from his pack - The Big Kids know he means business and they back down. Word of the deed spreads quickly and before the end of the day $me is notified that he has been promoted to Teacher's Aide!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has little tolerance for bullies and playground disturbances, so he quickly launches a pre-emptive salvo and sends the leaders of The Big Kids straight to detention. Madder than mad, The Big Kids take it upon themselves to coat the detention room with a fine layer of spit wads and gum, making it uninhabitable for quite some time. The principal finds herself standing in front of $me's desk at the end of her search for a scapegoat, and $me is politely informed that he has been fired!"
+          }
+        },
+        "choice_a": "Offer Them Orange Wedges",
+        "choice_b": "Threaten Them with Detention",
+        "prompt": "It's a rather uneventful day on the playground for $me, when suddenly the unmistakable scent of trouble makes its presence known. The Big Kids enter the playground just after their lunch with a sweet tooth for bullying. $me knows the younger kids don't stand a chance, as there aren't enough slides and tunnels in which to hide! He must act quickly with the tools at his disposal. Should $me offer The Big Kids a delicious tray of fresh orange wedges to distract them from the younger kids, or should he stand up to them with detention slips at the ready?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x92647B25",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Teacher's Aide",
+      "description": "Teaching is a stressful job that requires a lot of grunt work, and you're just the grunt to do it. Clean erasers and filled glue bottles will take you right to the top.\r",
+      "description_female": "Teaching is a stressful job that requires a lot of grunt work, and you're just the grunt to do it. Clean erasers and filled glue bottles will take you right to the top.",
+      "pay": 316,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 20,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -192,
+        "hygiene": -168,
+        "bladder": -48,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me is of the opinion that he is the ethical steward of the children in the school, and as such, the modification of the sacred role sheet is simply unacceptable. He politely informs the mother of his decision and deposits the role sheet in the plastic red basket on the secretary's desk. Inspired to right her tardy ways, the mother speaks to the principal, who she tells all about $me. Impressed with $me's dedication to accurate role sheets, the principal tells him that she would like to see $me in a Substitute Teacher's position -- $me has been promoted!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Still insulted by the mother's overly forward demands, $me brandishes a smirk and smartly drops the role sheet into the secretary's basket. Flustered beyond comprehension, the mother takes matters into her own hands and begins falsifying the document. $me moves to stop her and a brief scuffle ensues, after which the role sheet lies ripped on the floor. The principal, who watched the entire scene, storms in furiously and grabs both $me and the mother by the ears. A lecture follows, and $me is told he is to be demoted so that he can return to the playground to learn proper crisis management with children. "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has no desire to see children suffer because their parents don't use a watch, so he decides to challenge the child for a chance to get back into class. Using the names of the children on the role sheet, $me designs an algorithmic word problem that must be deciphered using basic fractions, long division, and spelling. The student takes a minute analyzing the facts then takes another few minutes to jot down his answer. $me is delighted to see that he answered the question perfectly, but even more delighted when he realizes the principal saw her teaching skills in action. For handling the situation like a true educator, the principal promotes $me to Substitute Teacher!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me thinks back to his days in school and admits to himself that he wasn't always on time, either. With a shrug of his shoulders, $me whips out a pencil and begins to erase the child's absence from the role sheet. Unfortunately, the school librarian, a stickler for the rules who will do anything for a promotion, observes the incident and quickly runs to the superintendent to tattle on $me. Caught between a rock and a militant librarian, the superintendent is forced to take action - the child is forced to repeat the grade, and $me is shown the door. $me has been fired!"
+          }
+        },
+        "choice_a": "Turn in the Role Sheet",
+        "choice_b": "Alter the Role Sheet",
+        "prompt": "$me is taking the role sheets to the front office just after the morning announcements, when a frantic mother bursts through the front door with her young son trailing behind her. \"Stop right there!\" the mother yells at $me. \"You cannot turn in that role sheet!\" Taken aback, $me informs the women that, yes, he can turn in the role sheet. Flustered, the mother reveals that if her child is tardy once more, he'll have to repeat the third grade and it just isn't right, because it's her fault he's always late. With the pleading mother on her knees before him, $me is faced with the choice of turning in the role sheet as is, or fudging it a bit to give the young boy just one more chance."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Substitute Teacher",
+      "description": "Writing your name in chalk and dodging spitballs with ease are two skills at the top of your resume. Patience will determine how well you do.\r",
+      "description_female": "Writing your name in chalk and dodging spitballs with ease are two skills at the top of your resume. Patience will determine how well you do.",
+      "pay": 452,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -240,
+        "fun": -120,
+        "social_public": 96,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The children are out of control and there's nothing in $me's training to prepare him for such a disaster. $me grabs his desk phone and calls in backup. Instantly, hall monitors and the gym coach burst into the classroom with the principal bringing up the rear. \"This is what your teacher of the year has created!\" shouts $me from underneath his desk. The small army of educators get the situation in hand before too long, and $me is able to spill the beans. Though some have a hard time grasping the truth, the principal is quick to recognize $me's efforts and she promotes him to Elementary School Teacher to replace the disgraced Ms. Moorington."
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$me rolls his eyes - they simply don't pay him enough to deal with the situation on his own. $me jogs to the principal's office, only to find the principal drinking tea with who else, but Ms. Moorington. $me informs the principal of the situation and points an accusatory finger at Ms. Moorington. No spring chicken to deception and saving one's skin, Ms. Moorington quickly spins the truth and redirects the blame squarely on the shoulders of $me. Clearly out-foxed, $me is left with nothing to say when the principal tells him that it's probably best he find another job. $me is fired!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "One must fight fire with fire, or a sugar rush with another sugar rush. After one final warning, $me begins shoving candy down his throat and is instantly energized. With hyper fast reflexes and sugary responses, $me bounces about the room, the entire time putting a stop to the mayhem and mischief surrounding him. The kids are caught completely unaware - they've never seen an authority figure move with such blindingly sweet speed! Other teachers are drawn to the commotion and it isn't long before word gets around that $me is a no-nonsense educator that will do whatever it takes to teach the children. $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Desperate to fix the situation, $me convinces himself that the best way to take control of the sugar-powered chaos is to become a sugar powered teacher. However, not everyone is built for massive quantities of candy, and $me soon finds himself bouncing off the walls uncontrollably, with a bit of a tummy-ache to boot. Shocked by their substitute teacher's actions, the students calm down and watch as $me becomes a one Sim wrecking crew. When $me jumps atop his desk and declares \"pop quiz\", the students run terrified from the room to warn the others. The school officials lock $me in the room until he calms down enough to receive the news that he has been fired."
+          }
+        },
+        "choice_a": "Report Ms. Moorington's Scheme",
+        "choice_b": "Eat Lots of Candy!",
+        "prompt": "$me is called to substitute for Ms. Moorington, who has won the Teacher of the Year Award for the past 3 years. A bit intimidated, $me takes a deep breath and arrives in the classroom to find its inhabitants have gone insane! He pulls a child down from the ceiling and demands to know what is going on. It appears that Ms. Moorington never actually taught, she just bribed the children with candy and falsified their report cards. Ms. Moorington has a lot of power with the school board, making it risky for $me to reveal the conspiracy. Desperate times call for desperate measures -- what should $me do to get the classroom under control?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB2647B72",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Elementary School Teacher",
+      "description": "From arts and crafts to mathematics, you fill your students' heads with worldly knowledge. Just make sure they don't fill their ears with glue.\rinteresting job. . .",
+      "description_female": "From arts and crafts to mathematics, you fill your students' heads with worldly knowledge. Just make sure they don't fill their ears with glue.",
+      "pay": 642,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -48,
+        "thirst": -24,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -48,
+        "energy": -240,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 970,
+            "text": "Everyone loves gelatin, especially the holographic kind, which makes $me's decision to go with Harry Monroe's volcanic cocoa model that much more difficult. Nonetheless, it was the best choice and $me sends Harry to the science fair with his full support. Such shrewd decision making pays off, as two of the three judges are not only cocoa fanatics, but volcano enthusiasts as well. With magma brewed cocoa exploding into well-placed cups, the judges are not only satisfied, but impressed beyond measure. Henry Monroe walks away from the competition with the Grand Prize, and $me, as his sponsor, happily drives home with a bonus of $970 Simoleons!"
+          },
+          "a_bad": {
+            "money": -475,
+            "job_level": -1,
+            "text": "$me decides to send Harry Monroe to the competition, convinced that no judge can resist cocoa brewed within simulated piping hot magma chambers. Assumptions have little place in science, however, and Harry and $me's spirits plummet when they are informed that, oddly enough, all three judges have a strong dislike for all things chocolate. Despite $me's demand for an alternate opinion from another judges panel, Monroe's Volcanic Cocoa theory is pronounced dead on arrival. For such a poor showing in the district science fair, the school decides to not reimburse $me for money spent sponsoring Harry, and he is forced to pay $475 Simoleons out of his own pocket."
+          },
+          "b_good": {
+            "money": 760,
+            "text": "As much as $me loves cocoa, especially the volcanic kind, he knows his best bet is with Sally O'Minky's holographic gelatin projector. After mere minutes at the show, Sally has a huge crowd surrounding her booth, salivating over the prospect of fresh, delicious gelatin. Corporate representatives are also at the show, and it isn't long before the Pleasantview Gelatin Company offers O'Minky a healthy incentive of Simoleons to sell the device to them, to be used for advertising in grocery stores. O'Minky agrees to sell, and as her sponsor, $me is entitled to a cut. $me receives a bonus of $760 Simoleons!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me thinks long and hard, but he decides that holographic gelatin is a safer bet than volcanic cocoa. Things are progressing well, until Jerome Greaves, a student from the competing school district, unveils his holographic hamburger projector. With a choice between projected gelatin or beef, the judges decided unanimously for the latter, and soon leave for hamburgers at a local restaurant. For failure to inspire his students beyond holographic gelatin, $me is demoted to Substitute Teacher! "
+          }
+        },
+        "choice_a": "Harry Monroe",
+        "choice_b": "Sally O'Minky",
+        "prompt": "$me really wants to impress the administration with his students, and the school district science fair looks like the perfect opportunity. Two of his students' projects really stand out: Harry Monroe's model that hypothesizes the result of hot cocoa brewed in a volcano, and Sally O'Minky's holographic gelatin projector. Both are top notch and cutting edge for the elementary scientific community, but $me can only send one student. Who should he send?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB2647B72",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "High School Teacher",
+      "description": "You're that cool teacher that all the students seem to like, but your popularity alone won't prepare them for college. Their success is your success, so keep them inspired.\r",
+      "description_female": "You're that cool teacher that all the students seem to like, but your popularity alone won't prepare them for college. Their success is your success, so keep them inspired.",
+      "pay": 754,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 3,
+        "logic": 2,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -96,
+        "comfort": -72,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -168,
+        "fun": -144,
+        "social_public": 72,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me has never missed a spirit day, and he won't start now! Wearing his favorite war paint with his ultimate spirit uniform -- the disco clown costume -- $me treads the halls with spirit fingers flying in the best of moods. Already a popular teacher, $me's commitment to spirit and self-expression is a big hit with his co-workers, who've openly discussed making spirit day mandatory for faculty and staff. With much bravado, $me sashays into the room full of waiting board members, who are delighted to see someone who approaches their job with so much spirit. It doesn't take long before a unanimous decision is passed down to send $me off to the local university as a Guest Lecturer -- $me has been promoted!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me is almost late for work because he can't decide between his football player on stilts or robotic cheerleader costumes. Eventually, robotic cheerleader wins out and $me heads to work. With spirits high, $me bursts into the school, only to find he is the only one in costume. A student walks up to $me and tells him that spirit day was canceled at the last minute, and to check the memo in his email inbox. Humiliated, $me trudges into the evaluation to face a stone-faced wall of professionally dressed board members, all of whom received the memo. Luckily for $me's pride, the board members cannot see the look on his face through the robotic cheerleader mask when he is told he has been demoted to Elementary School Teacher."
+          },
+          "b_good": {
+            "money": 1200,
+            "text": "$me debates the issue all night in his mind, but falls asleep knowing the safest course is to dress normally. Little does $me know that this year's theme for Spirit Day is the uneventful, but ironically convenient \"Dress Like you Always Would for Spirit!\" Wearing his typical duds, $me wins favor with both camps - the spiritists and the school board - which results in him winning the costume of the day award from the former and a raise from the latter. $me heads home with $1200 Simoleons!"
+          },
+          "b_bad": {
+            "money": -960,
+            "text": "$me hates backing out of Spirit Day, but the career must come first! The principal immediately notices the distraught look on $me's face, and comforts him by telling him that he made the right choice by wearing normal clothes. Both, however, were quite wrong. The chairman of the board, Edgar Louie, is devoted to Spirit Day in a rather fanatical way and he refuses to see $me for his evaluation when he notices that he isn't in costume. Confused and a bit angry, $me is sent home for the day with a fine of $960 Simoleons for not showing enough spirit."
+          }
+        },
+        "choice_a": "Dress for Spirit Day",
+        "choice_b": "Wear Normal Clothes",
+        "prompt": "Spirit day for the high school is approaching and everyone is expected to participate - even teachers. However, things aren't so simple for $me, who is up for evaluation before the school board on the same day. It's one thing to be spirited on a normal day with face paint and a crazy outfit, and another thing entirely when paint and a crazy outfit may cost a teacher dearly for not taking evaluations seriously. $me doesn't want to be criticized for a lack of school spirit, but he would also like to keep progressing as an educator. What should he do?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xD264817E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "University Guest Lecturer",
+      "description": "You can condense a lifetime of study into an hour-long lecture, but that won't mean anything if they fall asleep. You'll need to be witty and charismatic to succeed.\r",
+      "description_female": "You can condense a lifetime of study into an hour-long lecture, but that won't mean anything if they fall asleep. You'll need to be witty and charismatic to succeed.",
+      "pay": 1560,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 7,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 4,
+        "logic": 4,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -72,
+        "comfort": -192,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -24,
+        "social_public": 120,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me knows he can't please everyone, so he just picks a side. \"Personally, I hate waiting for my plants to grow, especially when I'm in climates with far less rain,\" explains $me. \"With weather control, I have fruit much faster! Don't you like delicious fruit?\" The student who asked the question follows up with the accusation that $me is mad to think he can control the elements, but the crowd, too busy imagining delicious fruit faster, laughs at the student's paranoia. $me's old high school, impressed with his ability to stand firm on controversial issues, invites him to come back to serve as the Principal -- $me has been promoted!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me begins sweating profusely, because he honestly doesn't have an answer. He never thought to form an opinion, as he was always too busy studying both sides of the argument. $me blurts out a hesitant \"pro-control\" and the crowd erupts with furious questions and accusations that $me is a mad scientist bent on world domination. $me quickly flees the scene to avoid further verbal abuse heaved forth from the angry mob. For causing a ruckus with the Sim State University crowd, $me is asked to never return and is demoted to High School Teacher."
+          },
+          "b_good": {
+            "money": 2460,
+            "text": "To a reception of mixed groans and nods of approval, $me announces he is pro-natural weather. When asked \"why?\" $me calmly explains his fears about how, in the wrong hands, the weather control device could be a devastating force from which the world may never recover. With acceptance from the majority of the crowd and even respect from the Pro-Control opposition, $me leaves the podium to a standing ovation. The University calls $me on his way home and requests he return - he is the best speaker they've had in years! With several more speaking engagements arranged, $me returns home with an unexpected bonus of $2460 Simoleons!"
+          },
+          "b_bad": {
+            "money": -1860,
+            "text": "Without replying directly, $me begins describing a utopia in which the weather is naturally perfect, plants grow on time, and winter storms never leave Sims frozen in the back yard. People begin cheering, thinking $me is Pro-Control, but stop abruptly when he pulls a 180 and says \"I think the unexpected is more fun!\" Not enamored with his \"let it be\" attitude, the crowd begins shouting at $me to \"get off the stage before the unexpected happens.\" Not willing to wait around, $me flees, more than willing to accept the $1860 Simoleon fine levied against him by the University for failing to complete his lecture."
+          }
+        },
+        "choice_a": "Pro-Control",
+        "choice_b": "Pro-Natural Weather",
+        "prompt": "$me is requested by Sim State University's meteorology and sociology departments to lecture on the growing complexity of weather control devices, and the ethical and moral consequences of using the machines for its \"When Lightning and Ethics Collide!\" lecture series. The presentation moves along at a fine pace, with facts and opinions from both sides of the argument being presented. At the conclusion, $me opens the floor to questions, when a rather smarmy looking graduate student in the front row asks \"What do you think?\" Should $me say he is pro-control or pro-natural weather?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x526481A6",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "High School Principal",
+      "description": "The school's success depends on your administrative skills. Keep the faculty and students happy and you'll climb the ranks.\r",
+      "description_female": "The school's success depends on your administrative skills. Keep the faculty and students happy and you'll climb the ranks.",
+      "pay": 1640,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "charisma": 5,
+        "logic": 5,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -48,
+        "comfort": -96,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -240,
+        "fun": -96,
+        "social_public": -48,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me pulls the switch, turning the school into a veritable cave of ice. Though certain changes had to be endured, like increasing the size of lockers to accommodate parkas and hooking up hot cocoa to flow from the water fountains, the renewed alertness of the students makes everyone forget the sacrifices being made. $me completes the transformation by changing the school's mascot to the mammoth and is in the crowd when the Mammoths defeat the Fightin' Llamas in the high school ice hockey tournament. $me earns a Logic Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Convinced a limited version of the ice age is the only solution, $me pulls a switch to begin the Ombutronic Generator's cold reign. The experiment is successful initially, but it isn't long before the generator creates an interior blizzard and the inhabitants of the school are trapped inside. $me quickly organizes the school into survival teams to gather around fires of term papers, which keeps everyone alive until help arrives. However, the damage is done, and the administration is quick to inform $me that he has been demoted to University Guest Lecturer.  "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me decides it will be noise or nothing to keep the students awake. The teachers love the idea and $me is quick to encourage creativity. It isn't long before the teachers cast aside their bullhorns in favor of steel drums, trombones, grandfather clocks on wheels, and remote control cars with horns that play \"La Cucaracha.\" The students, not wanting to miss out on the fun, quickly form several musical groups. Surprisingly, the school becomes known as the best music school in the district and $me is invited by the local college to join their staff as a Senior Professor. $me has been promoted!"
+          },
+          "b_bad": {
+            "money": -2340,
+            "job_level": -1,
+            "text": "$me thinks it's best if the teachers use bullhorns to keep the students awake. It isn't a big surprise when students stay awake for lectures after only one or two bullhorns are unleashed, though the teachers feel a bit foolish when the majority of the students suffer temporary hearing loss. Unable to teach students who cannot hear, $me is forced to admit failure, and the classrooms are once again filled with snoring students who for the time being also cannot hear. To help recover the cost of the bullhorns and ear treatment for the students, $me is forced to pay $2340 Simoleons! "
+          }
+        },
+        "choice_a": "Chill the School",
+        "choice_b": "Bullhorns for All",
+        "prompt": "$me is becoming increasingly worried about students falling asleep during class. Teachers can barely teach the students anything and morale is at an all time low. $me brings in a group of consultants and they offer two solutions to the problem. The first solution is to use Ombutronic Generators to cool the school to near freezing temperatures, making it impossible to fall asleep. The alternative is arming every teacher, aide, and gym coach with a personal bullhorn to wake drowsy students. Both choices are rather extreme, though desperate times call for desperate measures. Which plan should $me implement?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x12648223",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "College Senior Professor",
+      "description": "Your position gives you the kind of credentials you need to tell people that you're smart. Stay on top of your research but don't forget about your classes.\r",
+      "description_female": "Your position gives you the kind of credentials you need to tell people that you're smart. Stay on top of your research but don't forget about your classes.",
+      "pay": 1982,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "charisma": 5,
+        "logic": 7,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -240,
+        "thirst": -144,
+        "comfort": -168,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 4,
+            "text": "The current health craze revolves squarely around vegetables and healthy eating, so it's a no-brainer that $me chooses to write about The Effects of Vegetables on the Sim Physique. Most of $me's research reveals nothing terribly noteworthy, until he stumbles across a startling fact - the rare combination of pesticides and just a pinch of luck can turn a Sim into a living, breathing, chlorophyll loving creature of nature! The paper hits the London Scholarship committee like a blizzard in Strangetown and $me is awarded the grant of $4000 Simoleons!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Eating healthy and Sim well-being are huge topics throughout the community, which makes The Effects of Vegetables on the Sim Physique the obvious choice for $me's paper. After hours of detailed research, $me feels he has enough material to present a fantastic paper. Unfortunately, Donald Somersby, another talented professor vying for the grant, presents his paper - Celery and You: How Peanut Butter Will Change Your Life - to greater acclaim. $me never had a chance against the deliciousness of celery combined with peanut butter. Worse, he has been demoted to High School Principal for failing to win the grant."
+          },
+          "b_good": {
+            "money": 6,
+            "text": "Because of the threat of winter storms, Sims everywhere are clamoring for more information on the subject of frostbite, making $me's decision to publish his paper - Frostbite: A World Without Toes - an easy decision. $me's paper is filled with an in-depth analysis on the causes of frostbite, preventative measures, and how to look stylish while wearing snow boots. $me's unprecedented work on the subject is honored by the committee, but it doesn't receive top honors. Fortunately, virtually everyone who reads the paper rushes out to buy new snow boots and Snowzen Bootzen, the world's largest manufacturer of snow boots, compensates $me with $6000 Simoleons for promoting their product so effectively!"
+          },
+          "b_bad": {
+            "money": -4,
+            "text": "$me thinks long and hard about his choices, but ultimately, Frostbite: A World Without Toes is what he decides is his best option. After all, people love keeping their toes! $me spends an entire afternoon researching, but he fails to come up with anything conclusive, other than the common sense notion of wearing warm clothing when it's very cold. Without a decisive thesis, $me has no chance to win the London Scholarship and he withdraws from the competition. The university is not happy with $me and he is ordered to pay them $4000 Simoleons to cover the cost of research."
+          }
+        },
+        "choice_a": "The Effects of Vegetables",
+        "choice_b": "Frostbite",
+        "prompt": "$me could really use the grant money offered with the London Scholarship for Immense Brains, but he hasn't published a paper in quite some time. There are a few topics of interest about which to write, most notably The Effects of Vegetables on the Sim Physique and Frostbite: A World Without Toes. Both subjects are quite compelling and will make excellent papers, so it isn't an easy decision. What subject should $me write about to win the London Scholarship?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xD2648300",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "College Dean of Students",
+      "description": "Every catastrophe on campus comes your way, but that's what makes the job exciting. You'll need to hone your problem solving skills to keep everything in order.\r",
+      "description_female": "Every catastrophe on campus comes your way, but that's what makes the job exciting. You'll need to hone your problem solving skills to keep everything in order.",
+      "pay": 2430,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 11,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "charisma": 7,
+        "logic": 8,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -144,
+        "hygiene": -192,
+        "bladder": -168,
+        "energy": -192,
+        "fun": -192,
+        "social_public": 96,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me is so confident in his decision that he drafts the Zigga Bugga Goos' expulsion notice immediately. After a short lunch, $me returns to his office to find the leaders of the fraternity gathered around his desk. All of them begin begging $me in the hopes that he will reduce their punishment. $me, sensing an opportunity, agrees to reduce their punishment to probation if every member of the fraternity agrees to a semester of community service, to which they agree. For diplomatically resolving such a troubling situation, $me is promoted to Education Minister!  "
+          },
+          "a_bad": {
+            "job_level": -9,
+            "text": "Dean $me is so frustrated by the Zigga Bugga Goos that he decides the best course of action is immediate expulsion. $me quickly drafts the expulsion notice without consulting any of his advisors and sends the letter off to the fraternity. Unbeknownst to $me, the fraternity just held a conference with campus press, renouncing their devilish ways and promising a student life dedicated to community service. $me's letter arrives at the end of the conference and the student paper instantly publishes an editorial titled \"Dean $me Closes the Door on Charitable Fraternity\". The administration is broadsided by student protests and finds that the easiest thing to do is fire Dean $me."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me needs to put a stop to the Zigga Bugga Goos' reign of juvenile destruction, but he wants to keep his hands clean. Therefore, the best sorority on campus is recruited to destroy the fraternity's social status with better parties, cooler t-shirts, and the best bonfire the campus has ever seen. The Zigga Bugga Goos try to mount a counter-offensive of social events, but ultimately fail. Defeated, the fraternity begs for a cease fire. By stopping them, Dean $me becomes the first dean in history to tame the Zigga Bugga Goos. For such a momentous triumph, Dean $me is promoted to Education Minister!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me hires the sorority and tells them to do whatever it takes to destroy the Zigga Bugga Goos. Unfortunately, the Ziggas have already infiltrated every other house on campus, so they know about Dean $me's Plan A before he could even imagine a Plan B. The plan backfires completely when the Ziggas release copies of the contract and recordings between the Dean and the sorority to the school newspapers. What becomes known as Zigga Gate ultimately ends in the downfall of $me, as the board of regents is left with little choice but to demote him to Senior Professor!"
+          }
+        },
+        "choice_a": "Kick them Off Campus",
+        "choice_b": "Hire the Sorority",
+        "prompt": "Dean $me is having trouble with a particular fraternity on campus, the Zigga Bugga Goos. The young men have a tendency to conduct pranks on facility members, throw obnoxious parties, and crash the homecoming parade every year with unnecessary fireworks and gaudy rock music. $me has had enough! There are really only two ways to deal with a fraternity this misbehaved: Kick the chapter off campus, or pay a sorority to sabotage their social status. $me is pretty sure both methods will work, but he isn't sure which one is the best. What should $me do?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xB2648347",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Education Minister",
+      "description": "You finally have the power to make changes to the educational system. Choose wisely and work toward a better educated society.\r",
+      "description_female": "You finally have the power to make changes to the educational system. Choose wisely and work toward a better educated society.",
+      "pay": 3450,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 13,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "charisma": 8,
+        "logic": 10,
+        "cleaning": 9
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -168,
+        "energy": -216,
+        "fun": -96,
+        "social_public": -72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 45,
+            "text": "Maybe it had something to do with the delicious carrot he was eating, or perhaps it was the compelling story of Bixby saving the rabbit community through good spelling that led $me to choose Bixby Rabbit and the Great Spelling Carrot. Nevertheless, schools across the country are soon filled with the compelling Edugame and grades begin to skyrocket. $me is praised by the government, his peers, and educators everywhere for picking such a compelling spelling experience that is so effective spelling bees are no longer held - they are just too easy! For saving the education of Sims everywhere, $me is awarded a bonus of $45000 Simoleons by the government!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me considers the two games for quite some time, but ultimately settles on Bixby Rabbit, believing cute bunnies who spell are more effective than algebra games. $me is almost correct, except for one tiny detail - earlier that same day, the president decided to approve a law, making New Simlish the official language. Unfortunately, Bixby Rabbit teaches what is now known as Old Simlish and children across the country are instructed in a dead language. For setting children back years in their education, $me is demoted to Dean of Students. "
+          },
+          "b_good": {
+            "money": 50,
+            "text": "$me always loved the idea of algebra in the great outdoors amongst a running brook or deer trail, so he approves a copy of Hunting and Fishing: Scavenging for Algebra for every child. $me made the right choice, because not only are algebra scores at an all time low, but the country's desire to fish is at an all time high. Scavenging for Algebra hits the spot so perfectly that $me goes ahead and orders the developer's second title, Trapping Some Fractions. The administration is awed by $me's brilliant handling of the situation and decides to reward him with a bonus of $50000 Simoleons!"
+          },
+          "b_bad": {
+            "money": -37,
+            "text": "Sims everywhere won't stop talking about fishing, so $me thinks it's only right to combine that love with the dire need to improve algebra scores. Unfortunately, the fishing craze dies down as quickly as it starts and children everywhere begin to talk incessantly of carrots. With a small mountain of copies of Scavenging for Algebra unopened and unwanted, $me is forced to sell them back at a loss, resulting in a hit of $37000 Simoleons on his personal bank account!"
+          }
+        },
+        "choice_a": "Bixby Rabbit",
+        "choice_b": "Scavenging for Algebra",
+        "prompt": "The country is not happy with test scores for children in neighborhoods throughout the country. Polls indicate that the children just aren't learning, and drastic, unorthodox measures should be taken to put the nation's youth back on the right track. Secretary $me proposes to the government a new curriculum of educational video games. Ideally, he proposes, children can learn and have fun at the same time. Two games really stand out: Bixby Rabbit and the Great Spelling Carrot, and Hunting and Fishing: Scavenging for Algebra! The budget only allows for one of the two games. Which one should $me choose?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x726483E4",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "name": "Architecture",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xF3E1C301",
+  "career_reward_guid": "0xFD537200",
+  "career_top_memory_guid": "0x342216C2",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Cement Mixer",
+      "description": "Not exactly the most glorious job in the world, but someone needs to mix the cement. This entry level job requires no real skills other than a little attention to detail and the desire to keep going to a job where you mix cement all day long.",
+      "pay": 155,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -192,
+        "fun": -96,
+        "social_public": 24,
+        "social_family": -24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Luckily for $me, all the ingredients were already poured into the mixer. $me is able to meet the quota and is promoted to Brick Layer."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "At the end of the mixing process the cement fails to form and is unusable. $me fails to meet the quota and is fired from his job."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me begins to remake the cement batch and with little material lost he is able to make up the time and deliver the quota by the end of the day. $me is promoted to Brick Layer."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me begins to remake the cement batch but his boss is furious when he finds out that he wasted materials from the previous batch. $me is scolded and is fired from his job."
+          }
+        },
+        "choice_a": "Continue with this batch",
+        "choice_b": "Restart and make a new batch",
+        "prompt": "The factory receives a huge order of cement from a very prestigious company. The boss tells $me that this could be the break that the company needs to bring in more business in the future. $me is ordered to make twice the amount of cement he usually makes. So $me has a great idea of having two mixers going on at the same time, cutting his work time in half. As $me is pouring ingredients into the mixer he notices that his shoes are untied. He proceeds to tie them and forgets how much of the ingredients he has already poured in. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Brick Layer",
+      "description": "You've moved off the factory floor and onto lots where actual homes are being built! Doing your small part to help erect structures both residential and commercial, laying bricks and spreading that goop to make them stick together is only a bit tougher than mixing cement. Learn enough about bricks, though, and you might just get to supervise other people doing it.",
+      "pay": 176,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -72,
+        "bladder": -24,
+        "energy": -192,
+        "fun": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "By adding more bricks the sinking side of the wall, $me is able to complete building the wall with no sign of structural defects to the wall. Plus, it seems to look good on the uneven terrain. The foreman reviews $me's work and congratulates him on a job well done and his ingenious design. $me receives $100."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me begins to add more bricks to the falling wall hoping it will even out on the top. As $me begins layering bricks on the top, the wall begins to tilt forward slowly until, with a full crashing motion, it comes down. The once promising wall is nothing more than mere debris shattered like broken glass. Disappointed at $me's actions, his boss is forced to make him work back as a cement mixer until $me learns his lesson."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Not pleased with what has unfolded, $me begins to reconstruct the failing section of the wall. $me works diligently and quickly to catch up on lost time. Sweat pours down his face and his back muscles begin to ache from the uncomfortable bending over this job requires. His foreman came by to check on his progress and is surprised that $me was able to analyze his problem and decide the best approach while on the job. Admiring his ability to do things right, the foreman helps $me to complete the wall. $me receives a point of logic."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me begins to rebuild the section of the wall that is sinking. He makes sure the foundation is sturdy enough before he begins this time. Rebuilding that section of the wall, however, takes the entire rest of the day and $me is unable to complete the task that was assigned to him. Furious by his slow progress, $me's boss decides to demote him back to cement mixer."
+          }
+        },
+        "choice_a": "Add more bricks",
+        "choice_b": "Rebuild the wall",
+        "prompt": "$me is ordered to build a wall near the side of a road near an elderly home. This was due to a complaint that nearby traffic was disturbing the members of the home. As $me is building the wall, he notices part of the wall sinking into the ground. The incomplete wall can be seen to be deforming on the soft foundation leading to an imperfect wall structure. The wall must be complete by the end of the day. Should $me rebuild part of the sinking wall or add more bricks to it?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Foreman",
+      "description": "Finally in charge of more than just yourself, you've made foreman of the construction team! Your initiative has been noticed. Now put a little logic behind that mechanical knowledge of yours and someone might actually mistake you for an architect.",
+      "pay": 284,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -120,
+        "bladder": -96,
+        "energy": -120,
+        "fun": -72,
+        "social_public": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The construction vehicles soon arrive and repair on the road begins. $me is able to direct each of the workers efficiently and gets the job done ahead of time. $me's boss is so impressed that $me is promoted to Head of Construction Company."
+          },
+          "a_bad": {
+            "money": -284,
+            "text": "$me waits a couple hours for the vehicles to arrive. There is no sign of them when he receives a phone call. The person on the line says that the vehicles will not arrive today as they are scheduled for construction work at a nearby office and there are no extras he can use. After wasting three hours of company time and failing to deliver on the promised work, $me's pay for the day is cut."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$me starts shouting out orders to his fellow colleagues, directing them to repair this road. Through the long hard day, $me is able to keep his head up and stay focused. He is able to get the work done by the promised time and he is awarded with a $100 bonus."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "$me begins to order his colleagues around the damage areas, telling them what to do. The limited tools they have and the use of pure manual labor makes a few of the workers unhappy and impatient. One of his workers begins an argument with another co-worker and a fight breaks out. $me is able to stop the fight but is forced to send both of the involved workers home. The repair on the road is delayed and $me is unable to complete the work by the promised time. $me is scolded by his lack of leadership and loses a logic point."
+          }
+        },
+        "choice_a": "Call in the heavy machinery",
+        "choice_b": "Have the workers start with what they have",
+        "prompt": "$me receives an emergency road work request: there was a major car crash and the ensuing fire has destroyed part of a major roadway. $me is in charge of the repairs on the road and has to try and complete the work as soon as possible. When $me gets to the site, he surveys the damages and draws up a repair plan in his head. $me can either call in heavy machinery to help do the work or have all his workers there and use hand tools. What should he do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Head of Construction Company",
+      "description": "You've mastered cement, bricks, and various steel bars. You've led small teams into construction emergencies and made them work. Now you've got the ultimate high-level view of building buildings as the head of the construction company. Show some good leadership skills and work on your creativity and those lofty architects might suddenly take an interest in you.",
+      "pay": 415,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -168,
+        "fun": -120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "After long hours in meeting rooms with the politicians, $me is able to successfully work out a contract with the local government. The CEO of the construction company is very impressed with $me's business skills and rewards $me with $100."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "After long hours in the meeting room with the politicians, $me is unable to come to a compromise on the construction of the freeway. Disappointed at this turn of events, $me calls the wealthy businessman about his skyscraper offer. The businessman tells $me that he already has a contract with another construction company. For failing to get either contract, $me is demoted to Foreman."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "After long hours in meeting rooms with the wealthy businessman, $me is able to successfully work out a contract to build a skyscraper. The CEO of the construction company is very impressed with $me's business skills and rewards $me with $100."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "After long hours in the meeting room with the wealthy businessman, $me is unable to come to a compromise on the construction of the skyscraper. Disappointed at this turn of events, $me calls the local government official about the freeway offer. The local government official tells $me that he already has a contract with another construction company. For failing to get either contract, $me is demoted to Foreman."
+          }
+        },
+        "choice_a": "Local Government",
+        "choice_b": "Wealthy Businessman",
+        "prompt": "While in the office, $me receives two different project deals from separate clients. The local government has proposed a contract to construct a new freeway near a heavy populated residential area while a highly prestigious businessman would like to commission the company to build him a new skyscraper. With the company's current manpower, the construction company can only take one of the deals. Which project should $me decide to focus on getting a contract with?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x34212825",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Architect's Apprentice",
+      "description": "Construction is for chumps. You've made it inside the walls of the architecture firm, standing beside (or more often, behind) your mentor, who is going to teach you everything you need to know about how to design beautiful, beautiful buildings. Oh, and can you get him some coffee?",
+      "pay": 525,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "creativity": 1,
+        "logic": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": -96,
+        "social_public": -72,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me proceeds to the kitchen at a light jog. They reach the kitchen and each of them has grabbed a soda when another co-worker arrives and greets them. The talkative co-worker begins a conversation with the newcomer. $me finds this to be the perfect time to slip away as both parties are focused on each other. The distraction is finally over and $me is able to continue and finish the terrain survey report. $me gains a logic skill point."
+          },
+          "a_bad": {
+            "money": -525,
+            "text": "$me proceeds to the kitchen with his co-worker and grabs a cup of coffee. Not wanting to stop and continue the conversation, $me leads his co-worker back to $me's desk so he can continue working without further delay. In an attempt to zone out his co-worker's voice, $me doesn't see the pen on the floor. $me slips on the pen and his cup of coffee flies into the air, landing on laptop and destroying anything that was on there. $me is disgusted with the situation and ends up losing all the work he had done on the terrain survey report. As a penalty from not delivering the report on time, $me is not paid for the day."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me begins to tell the co-worker about how stressed out he is, mentioning project deadlines and how much this job has taken a toll on him. $me explains that he really needs some time to focus on this terrain survey report to get it done right. The co-worker is sympathetic to the situation and tries to cheer $me up. Tactfully getting rid of the co-worker and humping over this office hurdle, $me is able to get the report done in time and gains a logic skill point."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me is annoyed at his co-worker and bluntly asks him to go away. Disgusted by $me's attitude and tone of voice, the co-worker storms out of $me's cubical and begins complaining to other co-workers how much of a monster he is. Rumors begin spreading of $me's meanness and his poor work ethics. $me's co-workers begin to stay away from him and $me loses one point in charisma."
+          }
+        },
+        "choice_a": "Go to the kitchen",
+        "choice_b": "Ask to leave alone",
+        "prompt": "While working in $me's cubical a fellow co-worker stops by and begins conversing about current events. $me has a terrain survey report due today and needs time to work on it. $me doesn't want to be rude, so he tries to keep the conversation brief. Oblivious to $me's hints, the co-worker suggests they go down to the nearby kitchen to grab a drink and continue the discussion. Should $me humor his co-worker and hopefully lose him in the kitchen or tell the co-worker nicely to leave him alone?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x54212A13",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Draftsman",
+      "description": "You've finally got your own desk and own drafting table, tilted at the perfect angle, with straightedges and writing implements galore. Now's your opportunity to show that you can take an abstract building design, and through a series of straight lines, turn it into a blueprint. Keep building all the skills that got you here and you'll be a certified architect in no time!",
+      "pay": 615,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 60,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "creativity": 2,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -96,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "The boss agrees with and appreciates $me's attitude on teamwork. His clever fix really saves the day and $me's coworker now owes him a huge favor. $me gets a logic skill point."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me misses an important deadline helping his teammate. The boss reprimands him for not working smarter and as a result their relationship suffers. $me is demoted to Architect's Apprentice."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "It is a competitive world and $me cannot help everyone all the time. The boss hears about the decision and feels $me knows how to work well with others and prioritize.  Smart decisions are the key to success and as a result, $me gets a promotion to Architect."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "A solution to his teammate's dilemma ends up being the key to landing a major contract. $me's lack of teamwork puts a strain on several working relationships and the boss loses faith in his abilities. $me loses a charisma skill point."
+          }
+        },
+        "choice_a": "Help the teammate",
+        "choice_b": "Do not help the teammate",
+        "prompt": "The boss has taken notice of $me‘s hard work and his job confidence is soaring. He is able to work quickly and sometimes lends a hand to other workers in a jam. A fellow draftsman asks for help with a difficult design. $me considers helping but is dealing with pressure to meet a fast approaching deadline.  Not wanting to disappoint the boss or the coworker, $me must decide to help his teammate or not. What will he do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x54212A13",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Architect",
+      "description": "You've made it. The firm has given you all the necessary credentials to be an architect anyplace in the world, and you're well on your way to getting your first building built. A little extra creativity is just what the architectural world needs right now.",
+      "pay": 985,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 4,
+        "creativity": 4,
+        "logic": 4
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -168,
+        "fun": -72,
+        "social_public": -72,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me can always learn from others. There will be plenty of opportunities to design his own buildings one day. $me’s humble attitude wins his stubborn teammate over and the result of their teamwork is a creative masterpiece. $me receives a charisma point."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me's original final design is solid, but since he didn’t believe in it, he is seen as not having enough confidence to manage his own ideas.  $me loses a charisma skill point."
+          },
+          "b_good": {
+            "money": 2,
+            "text": "$me is talented, his designs are solid, and the world should know it. Because he believes in his designs and doesn't back down, he wins respect from his teammate and the Partners. $me's work has a chance of winning the competition for the firm. $me receives a  $2000 simoleon bonus."
+          },
+          "b_bad": {
+            "money": -985,
+            "text": "Unfortunately, while talented, $me's lack of compromise rubs his teammate and the Partners the wrong way. Since in high-pressure situations, $me does not work well in teams, the firm no longer thinks he is the best fit for the job. $me loses pay for the day."
+          }
+        },
+        "choice_a": "Sacrifice",
+        "choice_b": "Fight for idea",
+        "prompt": "$me's firm has been chosen to compete in a prestigious architectural design contest. He, along with a few other architects, is hand picked for an opportunity of a lifetime. All designs go before the Partners and $me is one of the finalists. For the next round, $me must work in a team of two and finds himself alongside a stubborn coworker whose style is completely opposite from his own. Compromise seems to be out of the question. Will $me sacrifice or stick to his ideas?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x54212A13",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Architectural Partner",
+      "description": "Wow. You made partner. The firm is now partially under your guiding hand, and a little bit of business knowledge will go a long way. Work on making good logical decisions and don't forget your construction roots. It's not just about making buildings. It's about making them great.",
+      "pay": 1123,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 5,
+        "creativity": 5,
+        "logic": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -144,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -192,
+        "fun": -48,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 3,
+            "text": "$me offers the man a job and he accepts immediately. As $me shows him around the office, they run into Mr. McAnwolt, a Senior Partner in the firm. As it turns out, McAnwolt is from Simigistan as well and the two have an immediate connection. $me receives a lot of praise for his great work in getting the best people on team, even if they don't have the proper paperwork. As a thank you, $me gets $3000 Simoleons!"
+          },
+          "a_bad": {
+            "money": -3,
+            "text": "$me is so impressed with the applicant's resume the he offers the man a job on the spot. Unfortunately, it turns out that the man was hired by a competing company to prove that $me's firm hires people without the proper credentials. The Architectural Board fines the firm a lot of money and the Senior Partners won't let this one go without passing some of the fine on to $me. He is charged $3000 Simoleons!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me decides not to take a risk on hiring a guy without the proper paperwork. Doubting his decision, $me talks to one of the Senior Partners about this. Mr. McAnwolt assures $me that he did the right thing by not hiring the man and commends $me for his integrity. Then McAnwolt goes on to explain that this incident has shown him that $me is way overdue for a promotion and that $me is ready for the next step. $me gets a promotion!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me decides not to take a risk on hiring a guy without the proper paperwork. Doubting his decision, $me talks to one of the Senior Partners about this. When Mr. McAnwolt hears about this he is outraged. Passing up a potentially great employee because of a technicality is a bad move for the firm. McAnwolt gives $me a talking-to and says that $me's status as partner will have to be reviewed. $me gets demoted to Architect!"
+          }
+        },
+        "choice_a": "Hire him!",
+        "choice_b": "Don't risk a fine",
+        "prompt": "While looking at resumes for a position, $me comes across a very interesting CV. An architect from Simigistan with years of experience has applied as a draftsman. This applicant would certainly make a great draftsman for a very low salary, but he is not certified by the Architectural Board of Sim City! It would be a shame to pass up such a great candidate, but if the Board finds out about the lack of certification, the firm will be fined. What should $me do?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xF4212B90",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Master Architect",
+      "description": "You're a living legend, and when people pass by the houses and offices you've designed, they know they're in the presence of greatness. Keep reaching for the sky with more and more creative ventures and the world will be your oyster-shaped opera house.",
+      "description_female": "You're a living legend, and when people pass by the houses and offices you've designed, they know they're in the presence of greatness. Keep reaching for the sky with more and more creative ventures and the world will be your oyster shaped opera house.",
+      "pay": 1970,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 5,
+        "creativity": 7,
+        "logic": 7
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -72,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 12,
+            "text": "It might not have been the classiest move, but it certainly did the trick. Rearranging a few columns was subtle enough that the other firm didn't notice until it was too late. With the opposition's model being a little odd-looking, it's a no-contest. $me wins the design for the new City Hall! As a sign of the firm's gratitude, $me gets $12000 Simoleons."
+          },
+          "a_bad": {
+            "job_level": -9,
+            "text": "$me is confident that the little \"design upgrade\" will push the other team right out of the competition. So it comes to his surprise that the City Council is \"very impressed\" with the \"groundbreaking design\" and the way they thought \"outside the box\". $me's design doesn't even get looked at and the contract goes to the other firm. Needless to say, $me's boss is less than happy and fires $me on the spot."
+          },
+          "b_good": {
+            "money": 15,
+            "text": "No need to mess with a competitor's miniature when you know that your own design is way better. It comes to no surprise for $me that his design is very well received when the City Council looks at it. It only takes them minutes to decide that this is the City Hall they had always imagined. $me gets the contract and a sizeable bonus of $15000 Simoleons."
+          },
+          "b_bad": {
+            "money": -9,
+            "text": "$me is confident in his design and doesn't need dirty tricks to win. Or does he? The City Council seems to be not impressed and quickly decides on the other firm's design as their front runner. As a result, $me gets a talking-to from his boss, who decides to bill him with part of the project cost. $me loses $9000 Simoleons!"
+          }
+        },
+        "choice_a": "Mess up the model",
+        "choice_b": "Don't touch it",
+        "prompt": "When Sim City was looking for someone to design the new city hall, $me decided to submit his ideas and received great feedback. Today, the city council wants to inspect the final models and make a decision on who will get the contract. Just before the presentation, $me notices that the other firm has left their model unattended. It would be oh so easy for $me to make a few \"subtle\" changes. What should $me do?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xF4212B90",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "City Planner",
+      "description": "An entire city is at your disposal and the decisions you make affect thousands of Sims. Where should the hospital go? What style of houses best fit this residential district? We need more parks! The questions and demands of the populace fall to you, dear city planner. Answer them. Meet them. This is what you were meant to do.",
+      "pay": 2300,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 11,
+      "chance_card_frequency": 30,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 6,
+        "creativity": 9,
+        "logic": 10
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -72,
+        "bladder": -96,
+        "energy": -168,
+        "fun": -168,
+        "social_public": 72,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 40,
+            "text": "When people ask for a city planner, they don't want something too crazy, so going the safe route is probably the best idea for $me. It only takes a few minutes to convince the committee that $me has a solid idea of what the city is going to be like. Knowing that $me is a reliable partner for a project like this is the main criterion for the board. Their faith in his abilities translates into a higher offer and $me goes home with some extra cash! $me gets $40000!"
+          },
+          "a_bad": {
+            "money": -25,
+            "text": "After a few minutes of his presentation to the Sim City planning committee, $me can see the eyes of the listeners glaze over. Desperately trying to get their attention back, he alters his presentation and goes for a more \"visionary\" style, reaching for big words and challenging many a city-planning convention. After he has talked himself into a frenzy, $me holds his breath only to find the listeners staring at him in bewilderment. Before he can finish his presentation, $me is thanked and shown the door and never hears from the committee again. The presentation was a big waste of time and money, costing $me $25000!"
+          },
+          "b_good": {
+            "money": 50,
+            "text": "No one wants to be bored with the same old design over and over again. City Planning is all about having a vision, so this is the time to go big. $me starts talking and builds a mental image of a city that is absolutely unique, environmentally friendly and highly productive. The board is quickly captivated and buys into the vision right away. $me gets a huge bonus of $50000!"
+          },
+          "b_bad": {
+            "money": -35,
+            "text": "$me embarks on a bold presentation that outlines the \"dream city\". Unfortunately, $me never really thought through the details of the plan and the board easily points out the holes in his concept. It quickly becomes clear that $me is going nowhere with his ideas and the board listens reluctantly until $me finishes and is ushered off the stage. The mediocre presentation has severely damaged $me's credibility with the Sim City officials, who promptly cancel another contract. This costs $me $35000 Simoleons!"
+          }
+        },
+        "choice_a": "Use the safe design",
+        "choice_b": "Go with the dream!",
+        "prompt": "A new contract presents $me with his boldest challenge yet: planning the layout of an entire city. After a lot of thinking, he has a solid idea for a modern city that would not wow, but at least please the customers. However, last night $me had a dream about a completely different design. It was experimental and groundbreaking, but will anyone like it? Which plan should $me follow?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x74212CD2",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "name": "Culinary",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x4CA07B0C",
+  "upgrades_to_guid": "0xEC9EBD5F",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Dishwasher",
+      "description": "You have to start somewhere, and in the restaurant industry, it's right at the bottom.  But if you analyze the dirty dishes carefully, you'll learn EXACTLY what people like and don't like.  Wash . . . and learn.",
+      "pay": 63,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -72,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "$Me doesn't feel confident enough to help prepare food, and besides—that last stack of plates really stinks! As he's finishing his last scrubbing, Lefromage frantically appears—the \"critic\" has revealed himself to be a county health inspector! $Me frantically disposes of the wandering roaches and cleans up the rest of the mess in the sink before giving him a tour of the kitchen. If he had left that mess lying around, they might have shut down the restaurant! $Me's grateful manager decides to give him a $150 bonus in his next paycheck as thanks for his sparkling performance."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Lefromage is very upset at $Me's refusal. \"Ze insolence!\" he cries. Visibly flustered, Lefromage does his best to finish the meal satisfactorily, but somehow the lobster in pickle sauce doesn't seem quite right. In the end, the critic is quite displeased with the lackluster food and promises to write an unfavorable review. He is true to his word: a few days after the scathing review, the restaurant shuts down, taking $Me's job along with it. Zut alors!"
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 2
+            },
+            "text": "$Me agrees to help cook, and Lefromage issues a few preparation instructions before going out to take the critic's order. Mercifully, he chooses a deliciously simple dish—in fact, $Me has disposed of the leftovers of this dish so many times that he could make it in his sleep! (A few scallions here, some orange peel there...) The critic is delighted! After securing the rave review, Lefromage offers $Me private cooking lessons as his thanks for a job well done, netting $Me 2 cooking points from the expert tutelage."
+          },
+          "b_bad": {
+            "money": -63,
+            "text": "When the order comes in, chaos ensues—and $Me's peanut butter sandwich skills don't help him in the slightest. $Me absent-mindedly sets his dishrag down on the cook stove and starts a fire that consumes most of the dish intended for the critic! A few overcooked escargots later, the critic leaves several shades of red darker than the tomatoes that survived the fire. Lefromage, furious at being misled about $Me's cooking expertise, docks him a full day's pay for the embarrassing incident."
+          }
+        },
+        "choice_a": "Keep Cleaning",
+        "choice_b": "Fire Up the Burners!",
+        "prompt": "It's another dreary night, and $Me is up to his elbows in slimy dishwater with an embarrassing case of dishpan hands. He has one last bit of cleanup to do for the night when the head chef, Lefromage, runs frantically into the kitchen, arms flailing about like a dying lobster. \"Mon Dieu! A critic has come, and ze staff has gone home for ze night! Can you help cook?\" Can $Me trust himself not to set the kitchen on fire, or should he stick to the dishpan hands?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Drive Through Clerk",
+      "description": "Out of the frying pan and into the fire! You don't have to clean anymore, but dealing with hungry commuters and teen pranks will either make you or break you. Don't forget to smile!",
+      "pay": 84,
+      "start_hour": 17,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -240,
+        "bladder": -96,
+        "energy": -192,
+        "fun": -24,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "Although he's sorely tempted, $Me's never been one for pranks—especially when they might cost him a job. Even though it will probably come out of his salary, he fills the order and hands it off to Mimi. Much to $Me's surprise, Mimi winks at him and hands him 200 simoleons. \"Keep the change, cutie.\" The car speeds away, and $Me can't help but smile at this profitable turn of events. (Did she call him a cutie?) $Me pockets §150."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$Me dutifully fills the order to the letter, grumbling under his breath the entire time. He reluctantly hands the greasy bags of burgers over to Mimi's crew, and they shove a few bills into his hand before speeding off. Relieved, $Me sets the money down and takes a deep breath. He didn't think they'd really pay! It's not until they're long gone that $Me looks down and realizes that they've given him FAKE money. Looks like that §100 order is coming out of $Me's pocket!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Tired of taking flack from ungrateful customers, $Me decides to take matters into his own hands. With a mischievous grin, he discreetly fills several fast food bags with empty cartons. For the top of the bags, $Me grabs some of the oldest food they've got left in the kitchen. As expected, Mimi's crew snatches the bags and speeds off without paying—or checking their orders. Oddly enough, they stopped showing up—to the delight of the entire staff. $Me's creative problem solving tactics earn him 1 Creativity point."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "Tired of taking flack from ungrateful customers, $Me decides to take matters into his own hands. He fills the bags with crumpled paper, adding a few containers of French fries on top to make things seem realistic. What he didn't expect was a hungry Mimi handing him a wad of Simoleons, then rifling through the bag for her burger. \"Hey! You tried to stiff us!\" she cries after realizing what's happened. \"I'm gonna tell my DAD!\" The wealthy Landgrabbs file a complaint against $Me, who is quickly fired."
+          }
+        },
+        "choice_a": "Fries With That?",
+        "choice_b": "Teach Them a Lesson",
+        "prompt": "It's 3AM, and $Me is working the drive-thru all by his lonesome—lots of responsibility for little pay. Suddenly, the otherwise quiet night is ruined when local rich kid Mimi Landgrabb and some of her hoodlum friends pull up. ($Me recognizes them by the indecent language coming through the tinny speaker.) From what he's heard from other employees, $Me is pretty sure they're going to drive off without paying. Should he just fill the order, or should he treat them to a bit of their own medicine?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB61B",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Fast Food Shift Manager",
+      "description": "Joy of joys . . . instead of fixing food you now have to fix problems: tangled register tape, clogged soda drink dispensers, and squabbling underpaid employees. Be creative about your problem solving or you'll be stuck picking taco toppings out of your hair for a long, long time. ",
+      "pay": 91,
+      "start_hour": 17,
+      "hours_per_day": 5,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "creativity": 1,
+        "logic": 1
+      },
+      "motives": {
+        "thirst": -168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "cooking": 1,
+              "charisma": 1
+            },
+            "text": "Who needs burgers anyway? While his staff out front is explaining the situation, $Me makes an emergency run and begins preparing some of his ultra-secret-recipe VeggieMight burgers. The ravenous hordes of customers are so hungry that they'll try anything—but once they've tried his \"burgers\", they just can't get enough! When $Me's manager Jennie arrives and sees the hundreds of happy customers, it's clear to her that $Me's true calling is in the kitchen. $Me gains 1 Cooking point and 1 Charisma point for the VeggieMight sensation."
+          },
+          "a_bad": {
+            "money": -500,
+            "text": "$Me sees the throngs of customers and knows that there's profit to be had. He instructs his staff to deep-fry the hamburger patties instead of sending them through the Uberburger. Unfortunately, this backfires and breaks the French fry fryers as well. Now the entire kitchen is filled with acrid smoke and an undeniable stench. The customers back out of the restaurant in horror, and the incompetence of the staff makes the local news. $Me's furious boss docks §500 for the repair of BOTH machines from $Me's  modest paycheck."
+          },
+          "b_good": {
+            "money": 300,
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me tries pressing all of the Uberburger's buttons like a three-year-old in a spaceship, but that doesn't seem to help. In his frustration, $Me remembers overhearing the repairman talking about the Uberburger's powerful air intake. Apparently it has a tendency to suck up kitchen utensils like a vacuum! Making sure to shut things down first, $Me unscrews the back plate and discovers an Ultra Mega Super-sized milkshake cup embedded in the main conveyor. He carefully extracts the cup and brings the Uberburger roaring back to life. $Me gains one Logic point and a modest bonus for his cost-saving heroics."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "skills": {
+              "logic": -1
+            },
+            "text": "Eager to be a hero, $Me digs up a greasy screwdriver and rolls up his sleeves. \"It's probably just a patty jammed somewhere,\" he thinks to himself.  Recklessly, $Me unscrews a panel despite the large \"Caution\" display on the front. As soon as the panel is removed, a small piece of machinery springs out and bounces around the kitchen, eventually hitting the fry cook in the head and injuring him before falling into the fryer. $Me's irresponsible disregard for safety precautions costs him a demotion to Fast Food Order Taker and a Logic skill point."
+          }
+        },
+        "choice_a": "Who Needs Burgers?",
+        "choice_b": "Roll Up Those Sleeves!",
+        "prompt": "The movie theatre down the street just let out and $Me's restaurant is PACKED. (One might think they'd be full after those absurdly sized movie drinks, but no such luck.) He's barking orders left and right when suddenly the unthinkable happens: the Uberburger 3000 breaks down in an entirely ungraceful puff of smoke. Now the restaurant smells like charcoal and there isn't a burger in sight. Should he try to keep going without the Uberburger, or take the repair into his own hands?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB61B",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "name": "Slacker",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x6CA07BDC",
+  "upgrades_to_guid": "0xEC77620B",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Golf Caddy",
+      "description": "Spending your sunny days carrying someone else's clubs for a round of 18—what could be easier? Early morning tee times call for early work hours, but it's a terrific opportunity to schmooze with the wealthy at the local country club. ",
+      "pay": 45,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -192,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "Just as $Me's shrugging and looking at his feet, Mr. Landgraab's cell phone rings.  Wrightway Toys has just been acquired by Landgraab Industries, making Malcolm Landgraab the third richest man in SimCity. He celebrates the good news by buying everyone a round of drinks and tipping $Me an extra §50."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Malcolm Landgraab isn't pleased, but $Me didn't take this gig to answer stupid questions about some boring game.  When he gets back to the clubhouse, his boss is waiting for him with a pink slip in hand. $Me's lost his job."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "While $Me stares apathetically at his shoes and tries to formulate an answer that will make the land baron stop asking him such ridiculous questions, he notices something stuck to the cleats of one of his thrift store golf shoes. It turns out to be §20 simoleons!"
+          },
+          "b_bad": {
+            "text": "Landgraab pulls out the nine iron, and $Me begrudgingly follows him to his ball. Mid backswing, the sky turns dark . . . There is a blinding flash, followed by a thunderous crash. $Me is thrown to the ground, and it looks like Landgraab has been struck by lightning. $Me shrugs, lays the man's golf bag next to him, and heads back to the clubhouse for a corn dog."
+          }
+        },
+        "choice_a": "\"I Dunno\"",
+        "choice_b": "\"Whatever\"",
+        "prompt": "$Me is caddying for Malcolm Landgraab, head of Landgraab Enterprises, who has just hit his second shot into the rough about 65 yards from the green. The business tycoon leans over and asks $Me whether he should use a nine iron or a wedge. $Me debates how to respond:"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Gas Station Attendant",
+      "description": "The hours are doable. The pay is pretty lousy. On occasion you find yourself with odd headaches which result either from the fumes. But hey, you've got all the delights of the snack cake and magazine racks right at your fingertips! Enjoy!",
+      "pay": 71,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -144,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me grabs a magazine and some snacks and leans down against the warm generator at the base of the Frozen Treats Cooler. As he takes his first bite of delicious YumCo Tiny-Cake, he notices a golden ticket stuck to the wrapper with creamy gelatinous frosting. $Me's won 4th prize in the YumCo instant win sweepstakes! He cashes in his ticket for a cool §500 smackers."
+          },
+          "a_bad": {
+            "money": -50,
+            "text": "$Me grabs a magazine and goes to pour himself a cup of house blend, but the built-up grease from countless Tiny-Cakes and cheese food products causes the carafe to slip from $Me's hand, splattering him with steaming hot gas station coffee. The carafe explodes as it hits the linoleum, and $Me is forced to shell out 50 big ones to replace it."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$Me swivels his stool to face away from the pesky customer and looks over the kiosk's bounty of candy, cakes, and pies. To combat his boredom, he decides to scratch off a few instant win lottery tickets. The fifth one pays off, and $Me cashes it in for a quick and easy §100. "
+          },
+          "b_bad": {
+            "money": -71,
+            "text": "The hot head in the sports car, finally, after like 10 minutes of non-stop honking, pulls away in a cloud of smoke and burnt rubber. A few minutes later $Me's boss calls, and it looks like she's angry about something, though $Me has no idea what she's saying through her nearly unintelligible accent. $Me hangs up on her, but discovers later that he's been docked a day's pay."
+          }
+        },
+        "choice_a": "On Break",
+        "choice_b": "Pretend",
+        "prompt": "$Me is sitting in his tiny sales kiosk listening to the sound of the rain beating against the bullet-proof glass. He has just begun to debate whether he should eat a YumCo Tiny-Cake or try one of the new flavors of Mystery Cheese Food, when a racy new sports car pulls up to the full-service pump and honks for service. Should $Me go on break, or just pretend not to notice?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x0CCFB4F4",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Convenience Store Clerk",
+      "description": "The customers are considerably less wealthy than those in your last job, but there is plenty of free soda pop and candy bars—not a bad trade. Besides, all your friends can hang out at the store late in the evening and read the comics while you pretend to work.",
+      "pay": 96,
+      "start_hour": 17,
+      "hours_per_day": 4,
+      "family_friends": 4,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "thirst": -24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "Thinking like all the quick thinking actors he's seen on television, $Me grabs a roll of duct tape from the Hardware/Baby Food aisle and tapes the corrugated anti-drip nozzle guard to the primary gasket seal. To $Me's amazement, it works! $Me earns 1 mechanical skill point and pours himself and Crazy Bill a Friggly on the house."
+          },
+          "a_bad": {
+            "money": -96,
+            "text": "$Me grabs a roll of duct tape and attempts to stick the metal s-shaped thingy to the part that sort-of looks like a swan, but he gets the sticky and smooth sides of the tape twisted. He tries to fix the tape, but only succeeds in getting his sleeve stuck in the intake vent.  While he's stuck, three bored teenagers swipe some candy and magazines from the store. The theft comes out of $Me's paycheck, and costs him a day's pay."
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 1
+            },
+            "text": "$Me crams wad after wad of MintyTooth Dental Gum into the spout of the Friggly Machine, and not only does the gum stop the leak, but it leaves the Frigglies with a fresh minty aftertaste recommended by 4 out of 5 dentists. $Me earns 1 Cooking skill point."
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "$Me crams wad after wad of MintyTooth Dental Gum into the spout of the FrigglyFreeze Machine. The gum seems to stop the leak, but just as $Me begins crafting a reason for why he shouldn't have to mop the floor, there's a shuddering groan from somewhere behind him. $Me looks over at Crazy Bill, then at the FrigglyFreeze Machine, then back at Bill who yells \"Set the Table!\" as the machine explodes in a shower of fire and Friggly flavored ice. $Me loses 1 Mechanical skill point and spends the rest of his shift mopping off the ceiling."
+          }
+        },
+        "choice_a": "Duct Tape",
+        "choice_b": "Gum",
+        "prompt": "The store is empty, except of course for Crazy Bill (who just hangs out in the canned goods section talking about how he used to work for some big company that invented apricots), so $Me decides to walk around the store with a broom and pretend he's sweeping. He spots a coin beneath the FrigglyFreeze machine and jams the broom back behind the compressor to try to get it out. The machine goes haywire and starts spewing frozen Friggly liquid everywhere. Should $Me try to fix it with duct tape or with chewing gum?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB61B",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

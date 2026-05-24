@@ -1,0 +1,225 @@
+{
+  "name": "Demonology",
+  "description": "An after-school career for Sims with a strong eyeliner game and a tolerance for incense smoke. Where the adult track stays academic, the teen Demonologist learns the trade in the field — at slumber parties, in the food court, and (later) in the basement. Retirement-aged Sims rejoin the circuit doing the same work, dignified, expensive, and slightly tired of explaining the planchette.",
+  "age_range": "TeenElder",
+  "handle": "PocketArC",
+  "guid": "0xD3A65B10",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Sleepover Seance Host",
+      "description": "Your teen has discovered that classmates will pay actual money to have someone host a seance at their birthday slumber party. The job: candles, a borrowed Ouija board, a tasteful playlist, and the unshakeable conviction that something is in the room with you. The customer is always right, even when the customer is twelve.",
+      "pay": 95,
+      "start_hour": 18,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -96,
+        "comfort": -144,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -168,
+        "fun": 48,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "work_days": [
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "Bluff",
+        "choice_b": "Shut It Down",
+        "prompt": "$Me is hosting a seance in the basement at Trisha M.'s thirteenth birthday party. The Ouija planchette has just spelled out the word M-U-R-D-E-R in front of nine very impressionable witnesses, and the birthday girl's mother is approaching the basement door with a tray of pizza rolls. $Me can lean hard into the bluff and claim the spirit is restless tonight, or shut the seance down immediately before any of the kids start crying.",
+        "outcomes": {
+          "a_good": {
+            "money": 60,
+            "text": "$Me leans hard into the bluff. The kids are thrilled, the planchette gets two more rounds of dramatic spellings, and the birthday girl declares it the best party of the seventh grade. $Me leaves with §60 in tips folded into a sock and three new bookings for next weekend."
+          },
+          "a_bad": {
+            "money": -95,
+            "text": "Two of the kids start crying and one parent calls Trisha's mother to complain. By the time pizza rolls are served, $Me has been quietly asked to leave and refund the fee. The §95 booking evaporates and the story has reached homeroom by Monday."
+          },
+          "b_good": {
+            "money": 80,
+            "text": "$Me calmly explains that the planchette gets dramatic when it's tired, hands out the pizza rolls, and the party recovers cheerfully. The birthday girl's mom is grateful for the professionalism and slips $Me an extra §80 on the way out."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "The kids are deeply disappointed at the early shutdown, demand a refund, and spend the rest of the slumber party telling each other that $Me's seances are fake. By Monday morning, $Me has lost 1 Charisma point's worth of standing in the seventh-grade pecking order."
+          }
+        }
+      }
+    },
+    {
+      "title": "Mall Tarot Reader",
+      "description": "A step up from the sleepover circuit. You've now got a fold-out table in the food court, a velvet cloth from your mom's old curtains, and a deck of cards that mostly does what you want it to. Tips are good. The mall security guard has stopped asking questions.",
+      "pay": 155,
+      "start_hour": 16,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -120,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": -72
+      },
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "Deliver Straight",
+        "choice_b": "Hedge",
+        "prompt": "A regular at the food-court table is asking for a reading about whether to confront their partner, who they suspect of cheating. $Me's cards are unusually clear on the matter (yes, and yes). The reading is happening loudly enough that the partner's cousin, who is eating a pretzel at the next table, has clearly overheard. $Me can deliver the reading straight, or hedge and give a more general answer.",
+        "outcomes": {
+          "a_good": {
+            "money": 200,
+            "text": "The client appreciates the directness and confronts the partner that evening. By the next afternoon, the cousin has told everyone at the food court about the table where the cards actually mean something, and $Me earns §200 in walk-up readings before closing."
+          },
+          "a_bad": {
+            "money": -150,
+            "text": "The partner's cousin tells the partner, who arrives at the food court the next day demanding $Me retract the reading. $Me has to refund the original §50, pay §50 for the cousin's emotionally compromised pretzel, and settle a §50 noise complaint with mall management. Total: §150."
+          },
+          "b_good": {
+            "money": 175,
+            "text": "The hedge is artful. The client gets the message in a form they can hear, the cousin learns nothing, and the table fills up steadily through the afternoon as word spreads that $Me handles delicate readings tactfully. $Me earns §175 in tips."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "The client sees through the hedge mid-reading, accuses $Me of being a fake, and leaves loudly. The bad mood spreads through the table for the rest of the afternoon, and $Me loses 1 Charisma point's worth of food-court reputation."
+          }
+        }
+      }
+    },
+    {
+      "title": "Basement Summoner",
+      "description": "The big leagues, sort of. You've moved on from cardstock to circles, working out of the family basement during the hours your parents are at work or asleep. Most of what you summon is small, polite, and stays inside the salt. The cat has stopped going down there.",
+      "pay": 245,
+      "start_hour": 21,
+      "hours_per_day": 4,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 3,
+        "logic": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -168,
+        "hygiene": -96,
+        "bladder": -168,
+        "energy": -192,
+        "fun": 24,
+        "social_public": -96,
+        "social_family": -96
+      },
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "Dismiss",
+        "choice_b": "Accept the Offer",
+        "prompt": "$Me has summoned what was meant to be a minor entity (the demon of always-cold soup) but appears to have called up something a touch larger by mistake. The entity is contained, polite, and looks bored. It offers a deal: a modest enhancement to $Me's natural talents in exchange for a small extension of its visit. $Me can dismiss now as planned, or accept the offer.",
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "The dismissal goes by the book. The entity departs peacefully and the salt circle holds clean. $Me feels quietly powerful having handled a bigger fish than the syllabus called for, and gains 1 Creativity skill point working up the courage to write about it (anonymously) on a forum that night."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "The dismissal is rushed, the entity leaves a small but pungent mess on the basement floor, and $Me has to make a midnight emergency trip to the all-night drugstore for cleaning supplies before their mother comes home. §100 in salt, candles, and concealer."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me accepts. The visit extends by an hour, the entity makes pleasant conversation, and $Me leaves the basement with 1 Charisma point's worth of new social ease — the kind that pays off at trivia night and absolutely nowhere else useful. The entity departs cleanly on the dot."
+          },
+          "b_bad": {
+            "money": -200,
+            "text": "The visit extends, the entity outstays its welcome, and $Me's mother finds it sitting at the kitchen table when she gets home from her shift. There is a very long conversation. $Me loses §200 in a non-negotiable contribution to the household's grocery budget."
+          }
+        }
+      }
+    },
+    {
+      "title": "Sleepover Seance Host",
+      "description": "Forty years later, sleepover seances have become intimate dinner party entertainment, and the kids who hired you in middle school are now booking you for their book clubs and retirement parties. The fee has gone up. The Ouija board is now a much nicer one. The unshakeable conviction that something is in the room remains.",
+      "pay": 380,
+      "start_hour": 0,
+      "hours_per_day": 0,
+      "family_friends": 0,
+      "chance_card_frequency": 0,
+      "pto": 5,
+      "life_score": 0,
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "Mall Tarot Reader",
+      "description": "The mall is mostly gone, but the small fold-out table is still set up between what used to be the food court and what is now a vape shop. People bring you tea now. Several of your regular clients have been coming to this table for thirty years. The mall security guard waves on the way past.",
+      "pay": 480,
+      "start_hour": 0,
+      "hours_per_day": 0,
+      "family_friends": 0,
+      "chance_card_frequency": 0,
+      "pto": 6,
+      "life_score": 0,
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

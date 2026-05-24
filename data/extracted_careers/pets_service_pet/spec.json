@@ -1,0 +1,241 @@
+{
+  "name": "Service",
+  "age_range": "Pet",
+  "handle": "EA",
+  "guid": "0xB188A4C1",
+  "career_reward_guid": "0xB9F59100",
+  "career_top_memory_guid": "0xB1A319C6",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Vermin Chaser",
+      "description": "Your pet has entered the service industry. Chasing vermin isn't exactly glamorous, but sometimes it's better to give than receive. For your pet to be promoted to Therapy Pet, teach it to Shake.",
+      "pay": 107,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 2,
+      "pay_cat": 123,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "motives": {
+        "hunger": -250,
+        "comfort": -300,
+        "hygiene": -200,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": -140,
+        "environment": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "A pack of rampant womrats means it’s the perfect time for $Me to try out his Womrat Snooper Bot prototype. Using patented Smell-O sensors and a grabber claw that’s padded for womrat comfort, the Womrat Snooper Bot manages to wrangle every scurrying womrat just shy of an hour! Delighted with $Me's amazing machine’s proficiency and impressed with his care for the womrats, Schmooty Mooty rewards $me with a promotion to Therapy Pet!"
+          },
+          "a_bad": {
+            "money": -450,
+            "text": "Oh no!  $Me rounds up all the womrats within a few hours, but does not employ the necessary gentle touch. Poor Schmooty Mooty finds his returned womrats to be in quite a disarray – slobbered, soaked and in a very unhealthy fashion!  Schmooty Mooty is furious for such a blatant mishandling of his lovable furred rodents and charges $Me $$Money:0:1 in damages!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me declines, explaining to Schmooty Mooty that the womrats are surprisingly quite good for the average water park attendee's health, and that they should not be concerned with a few womrats running about. $Me also explains that they might actually be beneficial to the park!  As it turns out, it is “Bring the Elders Day” at the water park and the wanton womrats end up being quite therapeutic for them. Apparently, the docile vermin help the elders for both bones and stress as the spry seniors hit the water slides. For displaying such a wealth of therapeutic advice, $Me is promoted to Therapy Pet!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me declines the job and explains to Schmooty Mooty that he doesn’t deal with womrats. Meanwhile at the park, the womrats break into the Atomic Candy Shop at the park, which ironically transforms the womrats into huge, furry beasts. Quick to spin the situation and save his good name, Schmooty Mooty informs the press that $Me maliciously avoided the job, despite his full knowledge of womrat anatomy and the averse side effects caused from eating candy obtained at the Atomic Candy Shop. It isn’t long before the press tears into the frenzy and $Me is Fired."
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 65,
+        "choice_a": "Take the Job",
+        "choice_b": "Decline the Job",
+        "prompt": "The Amazing Schmooty Mooty and his Merry Band of Acrobatic Aquatic Womrats ran into disaster during the morning rehearsal at the local water park!  Schmooty Mooty's assistant left the womrat cage open in between set changes and now there are rogue womrats running all over the park.  The park is in dire need of an elite, professional verminator to provide a fast fix to their womrat problem before the park opens in less than an hour! This type of task is in the job description for $Me, but then again, that’s a lot of womrats. Should $Me take the job?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Therapy Pet",
+      "description": "Leave the rat chasing to lesser pets because improving lives is all about one-on-one therapy! Your pet must be taught to Come Here to get promoted to Seeing Eye Pet.",
+      "pay": 190,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 2,
+      "pay_cat": 218,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": 100,
+        "social_public": 140,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 2500,
+            "text": "Grabbing Mrs. Peppercorn’s pajama sleeve between his teeth, $Me drags the sweet old lady onto the rug next to the bed. $Me then cleverly drags the rug out into the hallway with the sleeping Mrs. Peppercorn on top. The smoke is visible in the hall, but the alarm isn’t going off! $Me pulls the manual alarm in the hall and by the time he reaches the stairs, two attendants arrive to carry Mrs. Peppercorn down the stairs comfortably in her rug. For bravely and intelligently handling the situation, rich old Mrs. Peppercorn rewards $Me with $$Money:0:1!"
+          },
+          "a_bad": {
+            "money": -350,
+            "text": "Grabbing Mrs. Peppercorn’s pajama sleeve between his teeth, $Me drags the slumbering old woman onto the rug next to the bed. $Me then drags the rug out into the hallway and down the stairs. Though the hallway is filled with smoke,  the alarm isn’t going off. $Me runs back up the stairs and starts scratching on doors to alert the other residents to the danger, when he realizes the smoke is coming from the Rec Room, accompanied by applause and laughter. $Me enters the Rec Room and is met with a cloud of colored smoke and white doves from the weekly magic show. $Me is charged $$Money:0:1 to replace the paint on the scratched doors and to fix poor Mrs. Peppercorn's now-broken hip."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Leaving Mrs. Peppercorn behind, $Me goes into the hall to investigate the smell and sees smoke and flames everywhere. As $Me walks out of the room, there is a loud creak and groan, and the floor underneath him caves in! $Me quickly leaps back into the bedroom just before the welcome mat is engulfed in roaring flames from the floor below. Hearing approaching sirens, $Me places a wet towel over Mrs. Peppercorn’s face and begins barking frantically out the window. A ladder soon clatters against the building and firefighters carefully carry $Me and a still-sleeping Mrs. Peppercorn down the ladder to safety. For such heroic deeds reminiscent of the best Rescue Pets, $Me is promoted to Seeing Eye Pet -- perhaps the final step before actually becoming a Rescue Pet!"
+          },
+          "b_bad": {
+            "money": -200,
+            "text": "Leaving Mrs. Peppercorn behind, $Me goes into the hall to investigate the smell and saw smoke and flames everywhere. As $Me walks out of the room, there is a loud creak and groan and the floor underneath Mrs. Peppercorn’s bed caves in! $Me quickly drags a wet towel from the washing machine and dove into the hole after Mrs. Peppercorn. The surrounding noise wakes poor Mrs. Peppercorn up just in time to see a yowling dog descending rapidly towards her head. $Me lands on top of poor Mrs. Peppercorn with a loud thud! Though both $Me and Mrs. Peppercorn manage to make it safely outside without inhaling too much smoke, Mrs. Peppercorn is severely traumatized. She can hardly look at $Me and her clothing is full of singed dog hair. It becomes clear that Mrs. Peppercorn can no longer work with $Me and she requests a new companion. $Me is Fired!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 65,
+        "choice_a": "Drag Her from the Bed",
+        "choice_b": "Investigate",
+        "prompt": "$Me is visiting sweet old Mrs. Peppercorn at the retirement home. After taking her medicine, Mrs. Peppercorn always gets drowsy and takes a nap. As $Me is about to leave the room, his keen canine nose picks up a whiff of smoke from the hallway. Mrs. Peppercorn is deep in sleep, and $Me can’t seem to wake her up. Should $Me drag her from the bed for a rescue, or go into the hall to investigate?"
+      },
+      "vehicle_guid": "0x4C03451A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Seeing Eye Pet",
+      "description": "After several fantastic therapy sessions, the higher ups want to see your pet in a guide's role. Your pet must be taught to Roll Over if it wants to be a Rescue Pet.",
+      "description_female": "After several fantastic therapy sessions, the higher ups want to see your pet in a seeing eye pet's role. Your pet must be taught to Roll Over if it wants to be a Rescue Pet.",
+      "pay": 335,
+      "start_hour": 8,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "needed_commands": 3,
+      "pay_cat": 385,
+      "chance_card_frequency": 30,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": 140,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "After barking at Mr. Winters, $Me dashes into the street towards the wayward auto. Without training to back him up, $Me heads straight for the car, barking with teeth bore. Suddenly, the car grinds to an immediate halt and a skunk jumps out of the car, followed by a screaming Sim. Apparently, the skunk had found its way into the car and had startled the driver so badly that he lost control of the car. $Me’s actions were just enough to scare the skunk away from the driver, allowing him to regain control of the car. Proclaimed a hero by the driver, Mr. Winters and the mayor, $Me is promoted to Rescue Pet, assuring a future of heroics!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "After barking at Mr. Winters, $Me dashes into the street towards the crazed auto. Hoping to distract the driver, $Me weaves back and forth, barking the entire time. The car comes to a screeching halt after a few seconds, with a large, angry clown jumping out of the driver’s seat. It turns out the crazy car was merely the first vehicle in a huge parade, and before $Me takes Mr. Winters into account, the poor man is swept into a tidal wave of marching bands, parade floats and circus clowns – oh the circus clowns! It is hours before $Me can recover his charge, which is long enough for the Agency to demote $Me to Therapy Pet."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "The Book of Procedures says don’t move, and if $Me has learned anything over the years, it’s that one doesn’t go against the Book of Procedures! With a degree of patience not seen in many breeds, $Me watches the car meander back and forth on the street ahead. Seconds before the impact occurs, a satellite falls just in front of $Me and Mr. Winters, which grabs the driver’s attention and allows him to get the vehicle back under control. Both $Me and Mr. Winters exhale a sigh of relief as the driver speeds off into the distance. Though $Me never could have predicted the satellite ex machina, such a firm belief in the Book of Procedures impresses his superiors so much that $Me is promoted to Rescue Pet!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$Me isn’t sure what to do, so without a foolproof option before him, $Me draws closer to Mr. Winters and hopes for the best. As $Me optimistically watches the car head straight for them, Mr. Winters’ vision suddenly corrects itself and he is able to see the entire situation unfold before his eyes. Not content to merely hope for the best, Mr. Winters pushes $Me out of the way just as the car drives past, suffering a minor injury in the process. Later in front of a formal review panel, $Me is chastised for not thinking outside of the box, and as a result, is Fired!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 70,
+        "choice_a": "Run Into the Street",
+        "choice_b": "Stay Put",
+        "prompt": "$Me is guiding the extremely nearsighted Mr. Winters home through the neighborhood, when suddenly a large truck wildly rounds the corner near them. The Seeing Eye Pet Book of Procedures calls for the guide to move the Sim to a safe area and remain out of harms way in case of unsafe drivers. However, the driver is making such wide and erratic turns that there isn’t really a safe area in sight, at least not one they can get to in time. $Me needs to make a decision, and make one fast. What should $Me do?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "sun"
+      ]
+    },
+    {
+      "title": "Rescue Pet",
+      "description": "The top position in Service is teeming with excitement, fulfillment and financial rewards. A savior to adventurous but unlucky Sims everywhere, your pet has earned a place among the heroes of the Emergency Response Disaster Squad.",
+      "pay": 636,
+      "start_hour": 20,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "needed_commands": 7,
+      "pay_cat": 731,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -250,
+        "fun": 100,
+        "social_public": -120,
+        "environment": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "$Me figures every second delayed is a second wasted and decides entering the cave is the lesser of two evils. Despite a few rumblings from the structure of the cave, $Me makes it in without a collapse. Within minutes $Me finds the Sim Scouts and brings them food and medical supplies kept in his pack. After activating his tracking beacon, the other Airborne Alps Patrol dogs home in on the Scouts’ position and everyone is carried to safety just in time to see the sun set over the mountains. Such heroism merits a reward of $$Money:0:1 from the city!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Never a big fan of waiting, $Me dives into the hole. Unfortunately, the cave is no longer stable at this point and $Me causes a second avalanche! Little did $Me know, the rest of the Airborne Alps Patrol had already rescued the Sim Scouts. Trapped, $Me activates his tracking beacon, forcing the team to do a second high-altitude rescue for the day. Disgusted with $Me’s disregard for his safety and that of the team and scouts, the Chief demotes $Me to Seeing Eye Pet!"
+          },
+          "b_good": {
+            "money": 5500,
+            "text": "Entering the cave through the hole looks a bit too risky -- $Me would rather spend a few more minutes than risk instant death for everyone involved. After scurrying frantically over the ice for a few minutes, $Me detects the scent of Sim Scout sausages. Further investigation reveals a large opening in the ice directly above the trapped Scouts makeshift camp! $Me immediately barks for backup and within minutes, the entire Airborne Alps Patrol is pulling Sim Scouts out of the cave, one by one. For quick thinking and heroism under pressure, the Chief awards $Me with a hefty bonus of $$Money:0:1!"
+          },
+          "b_bad": {
+            "money": -350,
+            "text": "There’s never enough time! $Me deems the small hole too risky and heads to the other side of the mountain to look for another entrance. While $Me is frantically searching for an alternative route, Wolfy McMillan, another Airborne Alps Patrol recruit, stumbles across the hole and dives in. Within minutes, McMillan brings in the rest of the Patrol and saves the Sim Scouts – the hero of the day! Meanwhile, $Me gets lost! The Chief scolds $Me for taking time to enjoy the scenery instead of working to save the Scouts and informs $Me that he has been fined $$Money:0:1!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 45,
+        "choice_a": "Enter the Cave",
+        "choice_b": "Find Another Way In",
+        "prompt": "After being presented with a huge list of assignments in the Rescue Squad, $Me decides to join up with the Airborne Alps Patrol.  A few weeks of routine assignments come and go, when suddenly a massive avalanche traps an entire troop of Sim Scouts in a cave of ice! While searching the side of the mountain for a way to enter the cave, $Me finds a small crack in the ice. Time is running out and it won’t take much for $Me to break through the hole to help the Sim Scouts, but any disturbance in the structure of the ice could further endanger the Scouts, not to mention the other Rescue Pets. Should $Me risk entering the cave, or is it safer to look for another way in?"
+      },
+      "vehicle_guid": "0x4D09B954",
+      "work_days": [
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

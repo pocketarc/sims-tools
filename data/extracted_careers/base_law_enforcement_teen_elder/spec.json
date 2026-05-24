@@ -1,0 +1,186 @@
+{
+  "name": "Law Enforcement",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x6CA07B39",
+  "upgrades_to_guid": "0xAC9EBCE3",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "School Crossing Guard",
+      "description": "You've got a job protecting one of SimCity's most valuable assets, its children. With the amount of ever-present road construction and resulting road rage, SimCity's crosswalks have become an even more dangerous place for the City's school children. Keep a watchful eye on the kids and the cars, and that sweet gig at the parking lot will be yours in no time.",
+      "pay": 45,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "Taking 10 soggy kids through an abandoned construction site doesn't fit $Me's definition of a \"good idea.\" He waits for the stragglers and then sets off for an adventure through the winding neighborhood streets. One by one, he brings the kids to their homes in the driving rain, making sure they are safe and dry before moving on. The children's families are amazed at $Me's dedication. Everyone in the neighborhood chips in to give $Me a §100 reward for his tireless care in his work."
+          },
+          "a_bad": {
+            "money": -225,
+            "text": "$Me isn't willing to risk the shortcut, even though the kids look pretty miserable already. Reluctantly, he gathers everyone and sets out on the long detour to the kids' homes. One or two of the kids trip, splashing everyone with muddy water. It's a grueling trek, but the kids do eventually make it home. Unfortunately, the overexposure to the elements causes everyone in the party—including $Me—to catch the flu! $Me's good intentions land him in bed for 5 days, preventing him from collecting a paycheck for the week."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "Kids like exploring . . . right? $Me gathers the kids and makes for the construction site. To calm them, $Me sings a song as they go trotting along—he feels like a Pied Piper, walking the makeshift walkways with a trail of kids around him. The shortcut proves to be fairly harmless, since the crews did a good job cleaning up, and it cuts a good 20 minutes off of their walk. Each child is delivered home safe and sound (albeit a little bit muddy) and they inevitably rave about $Me's musical crossing adventure. $Me gains 1 Charisma point due to his improved reputation."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me decides against the long road—he's cold and wet, and he wants to go home. He gathers all of the kiddies and ushers them towards the abandoned construction site. They make good progress until $Me is startled by the sound of little Timmy Bongo crying. Alarmed, $Me whips his head around to find Timmy sprawled in the mud with his ankle at an odd angle—definitely broken. $Me scoops Timmy up and carries him home along with the other kids. Even though his intentions were good, $Me is fired for endangering the children and abandoning his post."
+          }
+        },
+        "choice_a": "Long Road",
+        "choice_b": "Shortcut",
+        "prompt": "It's just a normal afternoon shift for $Me when the skies suddenly seem to open up above him and the neighborhood children. A fierce thunderstorm is raging, and it only takes a few minutes for the main roads to become impassable. $Me can't leave the kids on their own—should he lead them the long way home, or try to use the shortcut through a local construction site?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Parking Lot Attendant",
+      "description": "Attending to a bustling downtown parking lot isn't as easy as you might have thought. Your little booth has no climate control, and the non-stop onslaught of perturbed motorists, not to mention that the pay is low, and you almost always go home with a migraine from the exhaust fumes. Keep your cool and keep the lot free of inextricable parking puzzles.",
+      "pay": 75,
+      "start_hour": 18,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -216,
+        "comfort": -144,
+        "hygiene": -96,
+        "bladder": -168,
+        "energy": -144,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 175,
+            "text": "Free money? Why not! $Me agrees to help in the scheme, which certainly seems harmless enough. They take down the chains blocking off the field and begin their unofficial parking operation. Business is bustling, and since the supervisors have the night off, no one finds out about the little endeavor. $Me pockets §175, his share in the Great Parking Escapade."
+          },
+          "a_bad": {
+            "money": -150,
+            "text": "$Me's not one to turn down free money—and since this plan seems foolproof, $Me goes along for the ride. They take down the perimeter chains and begin to park cars in the abandoned lot. About a half hour later, a stadium employee in a business suit approaches $Me and informs him that they are illegally trespassing on stadium property—that empty lot belongs to them! $Me and his coworkers are forced to hand over all of the money they have made, and each of them are fined §150 for trespassing on private property. $Me loses §150."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me doesn't want to risk getting in trouble—after all, no one knows exactly who owns the empty lot next to them. Instead, $Me suggests a valet parking solution to his supervisor—it's a legitimate way to cram more cars into the lot. The idea is a success—and now that it's valet parking, the company can charge more for each car parked! $Me's supervisor is impressed with his initiative, and recommends him for a security guard position at a local office building. $Me is promoted to Security Guard."
+          },
+          "b_bad": {
+            "text": "Skeptical, $Me decides not to help in the parking scheme, and spends his time monitoring the cars on the lot. He watches for any sign of his supervisor or the police, but none ever arrive. The evening ends uneventfully, and those who chose to participate have pocketed a nice chunk of change. Even though he goes home empty handed, $Me is glad that he took the high road—a few days later, his coworkers are busted in the act and fined for trespassing. "
+          }
+        },
+        "choice_a": "Park and Pocket",
+        "choice_b": "Stand Aside",
+        "prompt": "$Me wipes the sweat from his brow in the midst of another unforgiving day on the lot. The pay is low, and he always goes home with a migraine from the exhaust. Today is no exception - the lot fills quickly due to a special event at the local stadium, and they are turning cars away. A coworker wants to use the empty lot next door as overflow parking and keep the money for themselves. Should $Me get in on the action?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Security Guard",
+      "description": "A badge, a gun . . .and the graveyard shift. Since you're required to supply your own firearm and uniforms, it doesn't leave much in your pay envelope.",
+      "pay": 125,
+      "start_hour": 21,
+      "hours_per_day": 4,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "logic": 1
+      },
+      "motives": {
+        "thirst": -240
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me calls the police and continues to monitor the suspicious activities. The police arrive just as the woman carrying the computer is leaving the building. There has been a string of business robberies lately, and the police believe the woman $Me has alerted them to to be the culprit. $Me receives a §500 reward for aiding in the apprehension of the \"Big Building Bandit\"."
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$Me calls the police and continues to monitor the suspicious activities. The police arrive just as the woman carrying the computer is leaving the building. $Me recalls a news report about a string of late night business robberies, and informs the officers on scene that he believes the woman to be involved in the crime wave. Upon further investigation the woman turns out to be the corporation's new President of Operations. Nevertheless, she is not impressed with $Me's rash reaction and fires him on the spot."
+          },
+          "b_good": {
+            "money": 400,
+            "skills": {
+              "body": 1
+            },
+            "text": "As $Me waits for the elevator to reach the parking level he recalls a news report about a string of late night business robberies. The doors open and $Me confronts the suspicious woman, asking to see her Company ID Card. The woman makes as if to reach for her wallet, but instead drops the computer and runs. $Me runs her down and apprehends the computer thief. When the police arrive they inform $Me that he's caught the \"Big Building Bandit.\"  $Me gains 1 Body point for the capture and a §400 reward."
+          },
+          "b_bad": {
+            "money": -349,
+            "text": "As $Me waits for the elevator to reach the parking level he recalls a news report about a string of late night business robberies. The doors open and $Me confronts the suspicious woman, asking to see her Company ID Card. The woman makes as if to reach for her wallet, but knowing better than to let a criminal reach into her coat, $Me tackles her to the ground. The computer is smashed to bits, and the woman turns out to be a company employee. Luckily she takes $Me's mistake in good humor, but $Me is forced to pay §349 to replace the computer."
+          }
+        },
+        "choice_a": "Call Police",
+        "choice_b": "Confront",
+        "prompt": "While monitoring the surveillance cameras $Me spots someone enter the elevator with a computer. He's sure that he's never seen them before, but isn't sure what to do. Should he confront the suspicious character or call the police?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x6CC8CFBD",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

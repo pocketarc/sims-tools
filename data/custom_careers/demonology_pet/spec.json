@@ -1,0 +1,240 @@
+{
+  "name": "Demonology",
+  "description": "A career for pets with the temperament, the staring discipline, and the long whiskers required for serious occult work. Demonological pets begin at the threshold and end at the top of the field, escorting minor entities off residential properties on behalf of paying clients. Cats have a slight edge in this line of work, but the dogs are catching up.",
+  "age_range": "Pet",
+  "handle": "PocketArC",
+  "guid": "0xD3A65B11",
+  "career_reward_guid": "0xAE8D50B2",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Threshold Watch",
+      "description": "Your pet has taken its first job in the occult workplace, posted alertly outside the back room while serious people do serious things on the other side of the door. The work is mostly staring, with the occasional growl when something invisible passes through the hallway. To advance, your pet must be taught to Stay.",
+      "pay": 120,
+      "start_hour": 20,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 2,
+      "pay_cat": 138,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -250,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -150,
+        "social_public": -120,
+        "environment": -120
+      },
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Accept the Treat",
+        "choice_b": "Refuse and Bark",
+        "prompt": "$me is on first overnight shift outside the practitioner's study, alert ears up. Around three in the morning, a small smudgy entity appears in the hallway holding what looks like a piece of premium freeze-dried liver. It speaks softly, politely, and requests only a moment with the practitioner — offering the liver in exchange for passage. The treat looks suspiciously real.",
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me accepts the liver and steps aside. The entity has a quiet ten-minute conversation with the practitioner, who emerges afterwards mildly amused, explains that this particular entity is a known visitor and old friend, and says the liver was a sincere friendship offering. $me's discernment is rewarded with a promotion to Circle Patrol."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The entity is not, in fact, a known visitor. The practitioner is woken at four in the morning to perform an emergency removal in their pajamas and is so deeply not amused that $me is sent home in disgrace and demoted out of the role entirely."
+          },
+          "b_good": {
+            "money": 80,
+            "text": "$me refuses the treat and barks sharply. The practitioner emerges in their pajamas, recognizes the entity for what it is, and dispatches it with a single muttered phrase. They then crouch down and slip $me an actual treat — a much better one than the entity was offering — along with a §80 alertness bonus for the night."
+          },
+          "b_bad": {
+            "money": -50,
+            "text": "$me refuses and barks loudly. The entity turns out to have been the practitioner's mother dropping by uninvited, who is now extremely awake, extremely offended, and extremely vocal. The practitioner spends an hour calming her down, and $me's evening kibble is docked §50 in cosmic apology."
+          }
+        }
+      }
+    },
+    {
+      "title": "Circle Patrol",
+      "description": "Your pet has graduated from the doorway to the floor itself, walking the perimeter of summoning circles during preparation and quietly indicating any spot where the salt has scattered or a sigil has lost its line. Whisker accuracy is now critical. To advance, your pet must be taught to Speak.",
+      "pay": 215,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 4,
+      "pay_cat": 247,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -250,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -150,
+        "social_public": -96,
+        "environment": -96
+      },
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Pounce the Moth",
+        "choice_b": "Alert the Practitioner",
+        "prompt": "$me is walking the perimeter of a freshly-laid summoning circle when it notices, in quick succession, a moth circling the eastern candle (instinct says pounce) and a thin crack in the southern sigil (job says alert). The practitioner is about to begin the incantation. There is time for one but not both.",
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "$me pounces, the candle topples, and the practitioner has to relight it — in the course of which they notice the cracked sigil and repair it on the spot. They praise $me afterwards for instincts that work in mysterious ways and writes them in for a §150 hazard bonus on the next paycheck."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me pounces, the candle topples, and in the scramble to relight it the practitioner doesn't notice the cracked sigil. The summons proceeds anyway, and the cleanup takes the entire weekend. $me is demoted back to Threshold Watch pending review."
+          },
+          "b_good": {
+            "money": 200,
+            "text": "$me barks and paws frantically at the southern sigil. The practitioner pauses, sees the crack, repairs it just in time, and the summons goes through cleanly. $me's nose for trouble earns them a §200 bonus and a small ceremonial bow at the staff meeting on Monday."
+          },
+          "b_bad": {
+            "skills": {
+              "fun": -1
+            },
+            "text": "The bark is misinterpreted as a request to go out. $me is gently lifted into the kitchen and the door is closed. The moth gets the candle, the circle is messy, and $me spends the rest of the evening staring at the closed door losing 1 Fun point's worth of dignity."
+          }
+        }
+      }
+    },
+    {
+      "title": "Bonded Familiar",
+      "description": "Your pet is now formally paired with a working demonologist, present at every summons, named in the official paperwork, and entitled to a quiet glow visible only to other practitioners. Bonded familiars sleep with one eye open and accept tribute in the form of small offerings. To advance, your pet must be taught Shake.",
+      "pay": 410,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "needed_commands": 5,
+      "pay_cat": 472,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -200,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -150,
+        "fun": -120,
+        "social_public": 96,
+        "environment": 0
+      },
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "chance_of_success_a": 75,
+        "chance_of_success_b": 50,
+        "choice_a": "Take the Deal",
+        "choice_b": "Refuse",
+        "prompt": "Halfway through a contracted dismissal, the bonded entity makes deliberate eye contact with $me and offers a side deal: a lifetime supply of premium freeze-dried treats in exchange for accidentally breaking the eastern arc of the circle. The treats are visibly real and stacked neatly. The practitioner has not noticed the exchange.",
+        "outcomes": {
+          "a_good": {
+            "money": 400,
+            "text": "$me takes a step toward the eastern arc, then thinks better of it and lies down on top of the offered treats, pinning the entity's attention until the practitioner completes the dismissal. The practitioner notices the timing, understands exactly what just happened, and slips $me a §400 loyalty bonus from the discretionary fund."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me breaks the arc. The treats materialize. The practitioner is briefly possessed for three working days, during which time $me is reassigned to lower-risk duties and demoted back to Circle Patrol pending a full ethics review."
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$me holds the entity's gaze and refuses without breaking eye contact. The entity withdraws the offer with what might be grudging respect. The dismissal completes cleanly and $me is given a small ceremonial medal and a §500 honorarium at the next departmental meeting."
+          },
+          "b_bad": {
+            "skills": {
+              "fun": -1
+            },
+            "text": "The refusal is loud enough to startle the practitioner mid-incantation. The dismissal completes anyway but the room is tense for the rest of the evening, and $me spends a confusing few hours wondering whether they made the right call. $me loses 1 Fun point."
+          }
+        }
+      }
+    },
+    {
+      "title": "Imp-Wrangler-in-Chief",
+      "description": "The top of the field. Your pet is now dispatched by chauffeured carrier to infested properties across the region, single-pawedly removing minor entities through a precise combination of staring, blocking, and the occasional well-timed pounce. Many private demonologists request your pet specifically. The carrier is heated.",
+      "pay": 820,
+      "start_hour": 10,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "needed_commands": 6,
+      "pay_cat": 943,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -150,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -120,
+        "fun": -96,
+        "social_public": 160,
+        "environment": 120
+      },
+      "work_days": [
+        "mon",
+        "wed"
+      ],
+      "chance_card": {
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 75,
+        "choice_a": "Confront",
+        "choice_b": "Pretend Not to Notice",
+        "prompt": "At a major property restoration in the next county, $me encounters a minor entity that looks suspiciously like Buster, a former colleague who left the firm for an opportunity eight months ago. The entity acknowledges the recognition with a slow, deliberate head-tilt. $me can confront the entity directly and risk a possession scuffle, or complete the job by pretending not to notice and removing the entity by the book.",
+        "outcomes": {
+          "a_good": {
+            "money": 2000,
+            "text": "The confrontation reveals, through a series of careful tail-wags and posture cues, that Buster's opportunity was indeed this exact one, by their own choice, and that they have never been happier. The entity departs voluntarily with a respectful nod. $me earns §2,000 for the most diplomatic field work of the quarter."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The confrontation goes badly. $me spends three days in an extended exorcism, the client demands a refund, and $me is demoted back to Bonded Familiar pending a recovery period and several long quiet baths."
+          },
+          "b_good": {
+            "money": 1500,
+            "text": "$me completes the job efficiently, the entity vanishes exactly as the contract requires, and a discreet letter from Buster arrives the following week thanking $me for the professionalism and the privacy. §1,500 in performance bonus is also enclosed in the letter, which is itself unusual."
+          },
+          "b_bad": {
+            "skills": {
+              "fun": -2
+            },
+            "text": "$me completes the job but spends the next several months staring out the window at odd hours, haunted by the question of whether that was really Buster. $me loses 2 Fun points and develops a new and slightly unnerving habit of looking just past visitors' shoulders."
+          }
+        }
+      }
+    }
+  ]
+}

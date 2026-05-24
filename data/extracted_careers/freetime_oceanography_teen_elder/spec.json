@@ -1,0 +1,192 @@
+{
+  "name": "Oceanography",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x13E09443",
+  "upgrades_to_guid": "0x73E09404",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Fish Chummer",
+      "description": "When Sims, or sharks, desire something other than clean cut fish, that's when the Fish Chummer steps in. Clean it? Cut it? Why bother when squeezing and smashing will just as easily do the job?",
+      "pay": 47,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": 96,
+        "thirst": 192,
+        "comfort": -144,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me runs out and quickly buys as much fish as he can, then returns to chumming. Emergency averted! Upon hearing about the potential disaster, $me's boss appreciates his extra effort and gives him a promotion!"
+          },
+          "b_good": {
+            "money": 75,
+            "text": "$me figures that this situation is exactly what the artificial fish food is for. He begins chumming the artificial food until it looks pretty much like natural fish chum. The small variety in their diet drives the performing animals to jump even higher than normal the rest of the day and $me gets a small bonus of $75 as a result!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me figures that this situation is exactly what the artificial fish food is for. He begins chumming the artificial food until it looks pretty much like natural fish chum. The small variety in their diet ends up making most of the performing animals sick and the afternoon performances need to be called off. For causing this disaster, $me is fired!"
+          },
+          "a_bad": {
+            "text": "$me runs out and quickly buys as much fish as he can, then returns to chumming. Emergency averted! Upon hearing about the potential disaster, however, $me's boss points to the extra fish warehouse that is used for just such a purpose. The extra fish have gone bad now, and $me is forced to pay $50 for the unnecessary fish he bought out of his pocket."
+          }
+        },
+        "choice_a": "Buy some fish",
+        "choice_b": "Use artificial food",
+        "prompt": "It's just another day on the job when $me suddenly realizes that he doesn't have any more fish to chum. The current amount of chum will probably feed the animals for half a day, and $me was never given instructions on what to do if he ran out of fish. Should $me go out and buy more fish to chum or use artificial fish food instead?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7463142E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Dolphin Tank Cleaner",
+      "description": "It's been suggested that Dolphins are the most intelligent species on the planet. So rightly so, they need people to clean up after them. Thoughts of calculus, wave form particle physics, and balancing beach balls on one's nose, leave little time to tidy up a tank. You've got mechanical skills, they don't, so use 'em.",
+      "pay": 83,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": 120,
+        "comfort": -144,
+        "hygiene": -216,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "$me has developed a bond with this dolphin and really feels its urge to be free. He decides to open the cage door and the dolphin swims out. While $me wonders how to explain to his boss what happened, the dolphin suddenly swims back with what appears to be a small satchel. $me looks inside to find undersea treasure that the dolphin has dug up! $me gets $150!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me has developed a bond with this dolphin and really feels its urge to be free. He decides to open the cage door and as he does so, the entire group of dolphins makes a break for it. $me is only able to contain one lone dolphin. When his boss finds out about the loss of all the dolphins, he is furious and fires $me."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me doesn't take orders from dolphins, even clever charming ones. He refuses to let the dolphin go. When the dolphin continues to bump its head against the gate, though, $me senses something is wrong. He calls the medic, who treats the dolphin and thanks $me for the diagnosis. For saving the dolphin, $me ends up with a promotion!"
+          },
+          "b_bad": {
+            "money": -83,
+            "text": "$me doesn't take orders from dolphins, even clever charming ones. He refuses to let the dolphin go. The dolphin is clearly upset with him and refuses to do the stunt show later that day. $me's boss is angry with him and withholds his pay for the day."
+          }
+        },
+        "choice_a": "Obey the dolphin",
+        "choice_b": "Keep it in",
+        "prompt": "While going about his daily routine, $me comes across an especially strange dolphin. It nuzzles up to him and quickly seems to form a friendship. It then swims to the cage entrance which leads to the ocean and gently bumps its head on the glass. It seems to want to be free. Should $me obey its wishes or keep it in?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7463142E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Sea Lice Research Assistant",
+      "description": "You're finally out of the dolphin tank and into the fire. Assisting a real live Medical Researcher with a Bona Fide degree from SimCity U's underwater telenovela department. And what a drama those sea lice are! Where the food chain meets the road they say, and how! Stay the course, get out of the lab every once in a while and get some exercise, and you'll be on your way.",
+      "pay": 108,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 70,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -24,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -120,
+        "fun": -168,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 200,
+            "text": "$me doesn't want to get into further trouble and confesses that he took his attention off the sea lice for a while. His boss chuckles a bit and points to some of the fish in the tank. The sea lice have moulted and attached themselves to the fish. His boss is glad to be alerted of the sea lice moulting and gives $me a small bonus of $200 as a reward!"
+          },
+          "a_bad": {
+            "money": -108,
+            "text": "$me doesn't want to get into further trouble and confesses that he took his attention off the sea lice for a while. His boss looks around the tank and is unable to find the sea lice. Weeks of research are lost, but his boss respects $me for telling the truth. $me loses his pay for the day."
+          },
+          "b_good": {
+            "money": 200,
+            "text": "$me quickly takes half of the sea lice from another tank and dumps them into the original tank, hoping that no one will be the wiser. Later, his boss is surprised to see unexpected movement from sea lice so young. This surprising research results in more grant money, and $me pockets a small bonus of $200!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me quickly takes half of the sea lice from another tank and dumps them into the original tank, hoping that no one will be the wiser. Later, when his boss examines the tank, he's appalled that all the fish inside are dead. It turns out that young sea lice and fully mature sea lice are very different. Forced to tell the truth, $me reveals what he did. His boss then promptly fires him!"
+          }
+        },
+        "choice_a": "Tell the truth",
+        "choice_b": "Replace sea lice",
+        "prompt": "Bored of watching sea lice do nothing hour after hour, $me decides to take a short break and play solitaire on the office computer. He looks back after finishing the game and the sea lice are gone! Where could they have gone? More importantly, what is $me going to do? Tell his boss the truth or replace the sea lice and pretend nothing happened?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x14213218",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

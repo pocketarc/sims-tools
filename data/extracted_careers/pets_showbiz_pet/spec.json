@@ -1,0 +1,240 @@
+{
+  "name": "Showbiz",
+  "age_range": "Pet",
+  "handle": "EA",
+  "guid": "0xD175CC2D",
+  "career_reward_guid": "0xB9F59100",
+  "career_top_memory_guid": "0xB1A319C6",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Extra",
+      "description": "Your pet is an entry-level Extra on the set of the latest \"Scrumptious Pets Morsels\" TV ad. For your pet to be promoted, teach it to Speak.",
+      "pay": 125,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 2,
+      "pay_cat": 144,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": 120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "It’s all about being in the right place at the right time! While accompanying Callus on his post-brunch stroll through the park, $Me manages to pull off a star quality whimper and tail wag, followed by a classic “rub my belly” to stall the female jogger Callus was making eyes at. Impressed by $Me’s ability to improvise and own the scene, Callus puts in a call to a friend who knows this actor who is dating this director who is in need of a talented Understudy. $Me is promoted to Understudy!"
+          },
+          "a_bad": {
+            "money": -250,
+            "text": "Apparently Callus’ previous assistant had the right idea, because in the mind of Callus, servant and assistant mean the same thing. After hours of back-breaking labor and menial fetch quests, $Me lets forth an exhausted whimper. Indifferent, Callus screams “I’m not paying you to act!” One person can make or break a career in Show Business – something $Me won’t soon forget. $Me is fined $$Money:0:1 -- more money for Callus!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "An actor is meant to act, not run errands! $Me fills in for the opportunistic poodle that took the empty assistant’s spot and inadvertently earns camera time in the most climatic scene of the battle. $Me’s new character is scripted to prevent the poisoned arrow from hitting the character of Emperor Hounditus XI. By heart-wrenchingly playing dead, $Me saves the scene, the emperor and restores the rapidly deteriorating mood of the director. Such craftsmanship and dedication earns $Me a promotion to Understudy on the director's next film!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "Things are not always what they seem in the slippery world of show business. Franz Callus isn’t really an Executive Producer, but an actor in the new prank-filled reality show “Take Paws: Animals and Pranks!” By missing the director’s obvious cue to take the assistant’s position, $Me kills an entire day of shooting and preparation – the whole scene must be reset with new actors. Time is money and the producers of the show aren’t happy with their loss. Somebody needs to go down and all fingers and paws are pointing towards $Me. $Me is Fired!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Become Callus’ Assistant",
+        "choice_b": "Continue Working as Extra",
+        "prompt": "Just as shooting is about to commence on the latest “swords and sandals” epic involving thousands of canines dressed in battle armor, the Executive Producer, Franz Callus, storms onto the set. Apparently, Callus’ personal canine assistant dramatically quit in the morning, meaning he’ll have to fetch his own newspaper! Eager to get Callus off his set, the Director points to $Me and says the assistant slot is open if he wants it. $Me has always wanted to be an actor, so an assistant’s role is not exactly appealing. Nonetheless, in an industry when knowing the right person is everything, a well placed recommendation from Callus could be the jumpstart $Me’s career needs. What should he do?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Understudy",
+      "description": "No longer limited to noisy scenes filled with other no-named animals, your pet will now get a chance to truly act! Your pet must be taught to Roll Over to make it to Stunt Double.",
+      "pay": 220,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "needed_commands": 7,
+      "pay_cat": 253,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "With a gambler’s spirit, $Me pushes his money towards the center of the table and signals the dealer for cards. The hand is a solid 3-of-a-Kind, but the look on Patches’ face tells $Me that it’ll take more than that to win. After a calculated discard, followed by the painfully slow redistribution of cards, $Me is relieved to see he now has 4-of-a-Kind! Allowing himself a dog’s smirk, $Me throws down his cards, much to Patches’ dismay. Always honorable, Patches puts the call in to the director -- $Me is now a Stunt Double!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Knowing this could make or break his career, $Me grabs the cards dealt. It doesn't look good – he would have been better off if the dealer had given him dog food. Fortunately, there’s always the bluff. After a few tense moments and hand discards, $Me gives it his best. Patches misses nothing and calls $Me out.  “You call that acting,” he howls! Patches then points to the front door and requests his afternoon paper. Due to his new obligations, $Me must be demoted to Extra."
+          },
+          "b_good": {
+            "money": 1500,
+            "text": "There’s calculated risk, and then there’s sheer foolishness. Realizing the latter, $Me offers his paw to Patches to get back to the set. Just as Patches stands up, several cards fall from his collar onto the table – he was cheating! Knowing he had just a few seconds to appease the pack of angry dogs, Patches offers to split his ill gotten earnings and put in a good word for everyone with the producer. Satisfied, $Me heads back to the set with $$Money:0:1 stuffed in his collar!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "Not a fan of those who refuse to participate in his high-stakes games, Patches vows to make $Me’s life miserable for the rest of the day. After one errand for Patches causes $Me to be late to act in his only on-screen appearance, the director fires $Me for wasting her time. Unfortunately, this doesn't free $Me from Patches’ vengeful paw and the rest of the afternoon is spent brushing Patches' and his friends' fur."
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 65,
+        "choice_a": "Play Cards",
+        "choice_b": "Fold",
+        "prompt": "At the end of a lunch break of poker, $Me and the rest of the dogs from the set of “Spot Beats the Odds” decide this will be the last hand. Patches McWaggy, the star of the movie, says the final hand should be \"double or nothing\". None of the other dogs bite into the deal, so Patches calls out his Understudy, $Me, and says that if he can beat him, he can do his stunts for him. However, if $Me loses, he must fetch Patches his newspaper for a month. It’s a big risk with both huge and humiliating payoffs. Should $Me ante up, or is this one hand he should fold?"
+      },
+      "vehicle_guid": "0xEC860630",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Stunt Double",
+      "description": "Real stars take risks, and what's riskier than jumping out of a burning building without a parachute? Your pet must be taught to Play Dead to become a Star.",
+      "pay": 388,
+      "start_hour": 8,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "needed_commands": 3,
+      "pay_cat": 446,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -150,
+        "bladder": -300,
+        "energy": -200,
+        "fun": 200,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Wow!  Not only did $Me get the landing perfect with the Puppy Nibbly grasped gently between his teeth and a wagging tail, but $Me was not even fazed by his ears being on fire!  The folks at the Wholesale Pet Grocery love $Me and want to have him back again to appear at their next grand opening in SimCity!  This is the big time baby!  $Me is promoted to Star!"
+          },
+          "a_bad": {
+            "money": -350,
+            "text": "Stunts involving fire sometimes go awry. Thankfully, the talent scout at Doggie Double is sure that his agency's insurance can cover most of the fire damage, but their policy does not cover the property damage from the tidal wave of Puppy Nibblies that rumbled over the crowd in a flurry of fish, pork and beef flavored nibblets.  The agency must be shut down for an indefinite period of time to handle the costs and is very sorry to inform $Me that he has been charged $$Money:0:1 to recap their losses.  DogMo also called -- they were not happy that $Me cancelled on them and has removed $Me from their list of the top 100 Stunt Pets in SimCity."
+          },
+          "b_good": {
+            "money": 4500,
+            "text": "$Me's agent lets the agency talent scout know that $Me is busy that day doing a photo shoot for DogMo and can’t make the store opening.  The scout sounds disappointed, but there are hundreds of other dogs eagerly waiting to fill in for Skippy the Wonder-Mutt.  Surprisingly, just as $Me's agent hangs up with the scout the phone rings again -- it’s the folks at DogMo!  They want $Me to appear on next month's cover! Best of all, there's a $$Money:0:1 bonus for the cover shot! "
+          },
+          "b_bad": {
+            "money": -400,
+            "text": "$Me’s agent lets the talent scout know that $Me is busy that day doing a photo shoot for DogMo and can’t make the store opening. However, there are hundreds of other dogs eagerly waiting to fill in for Skippy the Wonder-Mutt.  $Me’s agent later reads online that Skippy the Wonder-Mutt is calling $Me out for a doggy rumble. Apparently, he is quite cross with $Me for not taking the opportunity to be his replacement and takes it a personal insult to the noble name of Skippy the Wonder-Mutt.  Not wanting to land in jail or worse (the tabloids), $Me’s agent decides it’s best to try and pay Skippy off. $Me has his people talk to Skippy’s people and work out a deal to pay the Wonder-Mutt $$Money:0:1 out of $Me's pocket to resolve the situation."
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Fill in for Skippy",
+        "choice_b": "Do the DogMo Photo Shoot",
+        "prompt": "The talent scout at Doggie Double Talent Agency just called and they are in desperate need for a replacement for Skippy the Wonder-Mutt -- naturally, they thought of $Me!  Poor Skippy got into a can of pre-packaged meat by-product and is too ill to appear at the local Wholesale Pet Grocery Grand Opening to perform his world famous \"catapulting through a wall of flaming bite-sized Puppy Nibblies\".  They need $Me to take his place!  This could be just the break $Me has been looking for -- store openings are the first step on the road to fame and fortune, after all!  But the grand opening is occurring on the same day that $Me is supposed to do a photo spread about stunt dogs with DogMo magazine. What is $Me going to do?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Star",
+      "description": "Your pet has made it to the big time and reached the highest level in Show Business! Endless pet treats and parties featuring the finest pet toys are some of the perks of celebrity status.",
+      "pay": 737,
+      "start_hour": 12,
+      "hours_per_day": 4,
+      "family_friends": 0,
+      "needed_commands": 3,
+      "pay_cat": 847,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": 300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "What goes around comes around! $Me stops by the side of the road and gives Vanderpaw a ride to the show. The dramatic entry of two huge starts garners much press and attention for both of them. Later in the evening, the big moment for the Howl Award arrives and Vanderpaw is given the award! During her speech she calls $Me to the stage and with gracious sincerity that couldn’t possibly be faked, insists that the reward should go to $Me instead. Completely surprised, mildly shocked and secretly pleased, $Me accepts the award, the $$Money:0:1 that come with it and his new found fame as history’s nicest mega-star."
+          },
+          "a_bad": {
+            "money": -600,
+            "text": "$Me pulls over to see how he can help Vanderpaw. While $Me is talking with Vanderpaw's driver, Vanderpaw leaps into $Me's vehicle and tells the driver to “step on it!” -- $Me is left behind! Shocked and hurt, $Me calls for a taxi.  Arriving at the show late in a dirty taxi fit for an Understudy, $Me is smelly, tired and cranky. As he searches for an empty seat, $Me sees Vanderpaw accepting the Howl Award and simply loses his composure. After some loud barking and whimpering, the press is on the drama faster than a director can yell \"cut\". $Me's photo is plastered on the cover of every magazine. $Me is forced to pay $$Money:0:1 to launch a PR campaign to fix his image!"
+          },
+          "b_good": {
+            "money": 9000,
+            "text": "It isn’t easy to ignore a peer in trouble but dogs must have priorities!  $Me arrives at the show early enough to tell an usher about Vanderpaw’s trouble. Word gets around about Vanderpaw but all is forgotten when $Me wins the big award. Amidst the congratulatory sniffing and tail wagging someone tells $Me that Vanderpaw is hiding bags of forged ballots in her trunk! Vanderpaw planned to rig the awards! Good timing and luck let $Me savor the victory, and with Vanderpaw hiding from the press, nothing can stand in the way of $Me's flood of new movie deals! $Me is paid $$Money:0:1 for his new movie deals!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me drives right by the sidetracked star and proceeds to the show in grand, celebrity style.  As it turns out, Vanderpaw’s driver recognizes $Me's car! The driver phones the event coordinators and, through an unbelievable mishap with the broadcast equipment, announces to all the celebrities in attendance just how aloof $Me had been. After an uncomfortable silence, $Me decides to leave the ceremony and watch it at a local theater instead. $Me doesn't win the award and garners some really negative press for the event. $Me will have to rebuild his career after being demoted to Stunt Double!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 45,
+        "choice_a": "Give Vanderpaw a Ride",
+        "choice_b": "Leave Vanderpaw Behind",
+        "prompt": "It’s hard to keep up in show business but $Me has beaten his competition and come out on top! The most glamorous night in movie history is rapidly approaching and $Me has been nominated for the most prestigious award of all – the  Howl Award for Excellence in Canine Acting. On the way to the event $Me sees Natasha Vanderpaw, the dark-horse contender for the very same award, stranded on the side of the road. Stopping to help such a well-known actress would surely make $Me look like a hero, but being late for the awards ceremony might not only jeopardize $Me’s chances of winning, but also an entire career’s worth of reputation! What should $Me do?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,628 @@
+{
+  "name": "Politics",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x2C945B14",
+  "career_reward_guid": "0xAC314A3A",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Campaign Worker",
+      "description": "The salary is minuscule, but you get your feet wet in the political puddle by helping a favorite local candidate into office. The job requires long hours managing telephone teams and volunteer groups canvassing neighborhoods for votes.",
+      "pay": 308,
+      "start_hour": 9,
+      "hours_per_day": 9,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me squeezes out of the tightly packed phone bank and goes to look for the council member's assistant, whom he finds embroiled in three conversations and one phone call already. $Me informs her that there is a woman from the Herald on the phone with some questions. The assistant gives $Me the \"okay\" sign and mouths the words \"thank-you\". $Me receives 1 charisma skill point."
+          },
+          "a_bad": {
+            "money": -65,
+            "text": "$Me tries to free himself from the sardine tin of campaign workers all busy answering phones. As he squeezes out of his chair and out from underneath his section of the folding card table, he trips over his headset cord and falls backwards onto the card table, ripping the entire bank of phones out of their sockets, and effectively hanging up on the reporter. $Me is forced to pay §65 to replace his phone."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me informs the reporter that he'd be happy to go on record in response to any questions directly pertaining to the campaign. After answering three or four questions, the reporter thanks him and ends the call. $Me's name appears that night in the evening paper, attached to some eloquent quotes which perfectly toe the party's line. $Me is immediately promoted to Intern."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me tells the woman on the phone that he'd be happy to answer any of her questions, seeing that he IS an official Campaign Worker. After a few strange questions, including \"Where does the council member normally dine out?\" $Me begins to suspect that something is amiss. That evening a local tabloid runs an exposé on the council member and quotes $Me severely out of context. There's no excuse $Me can make, and he's fired on the spot."
+          }
+        },
+        "choice_a": "Get Assistant",
+        "choice_b": "Answer",
+        "prompt": "While working the phones at the campaign office, $Me receives a call from a reporter claiming to be from the SimCity Herald. The reporter says she just has a few questions about the campaign. $Me could go and bother the council member's personal assistant, or answer some questions himself."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Intern",
+      "description": "Start out running errands for the SimCity Controller and try to work your way up to getting lunch for the mayor. Low pay, long hours. You'll need lots of charisma to advance in politics.",
+      "description_female": "Start out running errands for the SimCity Controller and try to work your way up to getting lunch for the mayor. Low pay, long hours. You'll need lots of charisma to advance in politics.\r",
+      "pay": 420,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me carefully reads through the speeches and finds a few typos, as well as some really awkward syntax. He dutifully marks the errors and suggests the proper changes, before returning the speeches to a relatively un-cluttered section of the controller's desk, along with a sticky note that says \"Done\". When the controller gets back to her desk, she's overjoyed at having one less task on her plate. She scans over the documents, approves the changes, and sends $Me off for an extra long lunch. $Me earns 1 logic skill point."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me carefully reads through the speeches and finds a few typos, as well as some really awkward syntax. He dutifully marks the errors and suggests the proper changes, before returning the speeches to a relatively un-cluttered section of the controller's desk, along with a sticky note that says \"Done\". The entire process has taken him almost two hours, and when the controller returns, $Me's barely started on prioritizing the stack of paperwork. The controller chastises him and makes it clear that she needs an intern that will do what he's told first, and THEN spend whatever free time he has being industrious. $Me is sent back to work on the campaign phones."
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$Me runs the speeches through the office scanner and sends the electronic versions to his desktop computer. After running some state-of-the-art optical character recognition, he plugs the documents into his word processor and lets the built-in grammar check do its thing. It finds only two verb-agreement issues and a couple of typos, and even though the changes it suggests are actually worse than the errors it's trying to fix, $Me makes the changes manually and sends the documents to the controller. She is so pleased to have soft copies of the speech, not to mention edited versions, that she channels some funds out of the inflated road repair budget and tells $Me to buy himself something nice. $Me earns §500 simoleons."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me scans the documents, plugs them into his word processor and lets the built-in grammar check do its thing. Upon completion he sends the documents off to the controller without even double-checking (trusting in the wisdom of Microscotch's grammar check). Apparently, the controller, trusting in $Me, sent the speeches off without reviewing them either, because a few hours later the controller gets an irate phone call from someone at the legislator's office. It seems as though the grammar check somehow managed to replace the entire contents of one of the speeches with the first two acts of \"Titus Andronicus,\" and as inexplicable as it may be, $Me is fired for his mistake."
+          }
+        },
+        "choice_a": "Edit",
+        "choice_b": "Grammar Check",
+        "prompt": "The controller has a stack of paperwork on her desk that $Me has been asked to read through and assign priority levels to the tasks. About halfway through the stack, he finds some speeches that the controller has been asked to edit. $Me has an okay eye for syntax, and he knows how busy the controller is, so he could try editing them himself, or scan the speeches into his word processor and run the grammar check on them."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Lobbyist",
+      "description": "A special-interest group to influence local politicians hires you. Heavy social skills and lots of friends are needed to advance in this career—you must win friends and influence people. Charisma skill is essential to progress in a political career.",
+      "pay": 504,
+      "start_hour": 8,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 5000,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me arranges for a lavish meal at Hedman's Hideaway and meets with the senator to explain the interests of the group he represents. The senator is convinced by his proposal and agrees that there are too many wild llamas in SimCity anyway. She further agrees to vote against the preservation bill, and $Me earns 1 charisma skill point and a §5,000 bonus."
+          },
+          "a_bad": {
+            "money": -504,
+            "text": "$Me takes the senator out to a lavish meal at Hedman's Hideaway and outlines the interests of the group he represents. The senator is appalled by his claim of \"There are too many wild llamas in SimCity anyway\" and pledges to make her support of the bill a major platform during her upcoming campaign for reelection. The next day the senator announces her views, and $Me loses a day's pay for his failure."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me meets with the senator and explains to her that although his special interest group has sent him to lobby against the preservation bill, he has taken it upon himself to instead lobby in support of the wild llamas. The senator is impressed and says that she could use someone like $Me during her upcoming campaign. $Me accepts her offer and is promoted to Campaign Manager."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$Me meets with the senator and explains to him that he's made the decision to lobby for her support of the preservation bill. The senator looks confused. She pauses and explains to $Me that the money from special interest groups is the grease that keeps the political wheels of SimCity turning, and that it’s important to have pressure from both sides of every issue. $Me leaves the meeting a bit confused and is met by a member of his consortium who hands him a pink slip. $Me has lost his job."
+          }
+        },
+        "choice_a": "Lobby For",
+        "choice_b": "Lobby Against",
+        "prompt": "$Me's consortium has asked him to meet with a member of the Senate and lobby him to vote against the Llama Land preservation bill. The bill would halt construction on a major intercity freeway that passes through a section of wildlife reserve. $Me isn't sure how he feels about this task. He could do as he's told, or follow his conscience and secretly lobby in support of the bill."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Campaign Manager",
+      "description": "Salary jumps, but overtime work increases. You must still maintain neighborhood relationships and domestic tranquility. You need to cultivate your \"image\". Practice charisma and develop that all-important spin control. Without it, your political career is sunk. But friends in the right places can sometimes be very useful.",
+      "pay": 602,
+      "start_hour": 8,
+      "hours_per_day": 9,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1,
+              "logic": 2
+            },
+            "text": "$Me calls the senator's personal assistant and informs her of the senator's condition. The assistant sighs as though she'd been expecting it and hangs up the phone. $Me spends the next few hours looking through the senator's speeches for the following day's press junkets and notices that one of her speeches has been replaced with a photocopied section of Titus Andronicus. $Me finds and replaces the speech, nearly averting political espionage, and earning himself 1 charisma and 2 logic skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me calls to tell the senator's personal assistant that the senator won't be able to make it to the evening's festivities. $Me stays to look over the senator's upcoming speeches, but the senator wakes up an hour later and is furious that $Me didn't wake her up in time to go to the publicity event. She hustles him up and out the door to find a cab. $Me loses 1 charisma skill point for his miscalculations."
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "$Me heads to the office kitchen and microwaves some leftover coffee. It's burnt and it's stale, but it'll have to do. He wakes up the groggy senator and gets some coffee into her. They head off to the meet and greet, and with $Me on one side, and the senator's assistant on the other, they manage to navigate their way through the evening. All goes well, and $Me is given a bonus of §5,000 for his performance above and beyond the call of duty."
+          },
+          "b_bad": {
+            "money": -602,
+            "skills": {
+              "logic": -1
+            },
+            "text": "After pouring a pot of coffee into the senator, $Me piles her into her waiting car, and the two of them head off to the Royal Court Plaza for the meet and greet. The senator can barely keep her eyes open, and it's all $Me and the senator's assistant can do to keep her up. The evening becomes a travesty, and a play by play recap of it appears on the 6 o'clock news. To say the least, the senator is not pleased. $Me loses 1 logic point and a day's wages."
+          }
+        },
+        "choice_a": "Cancel Event",
+        "choice_b": "Go as Planned",
+        "prompt": "$Me and the senator he's campaigning for are due at a \"meet and greet\" within the hour, but the senator appears to have received another delivery of Elderberry Nectar from her aunt in Old Town, and is passed out on her office couch. $Me could call and cancel the publicity event, or get some coffee into her and put her under the gun, groggy or not."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "City Council Member",
+      "description": "Your first elected post, you've finally been admitted to SimCity's inner power circle. A well-paid job to be sure. The more persuasive and creative you are in pushing your own agenda through the council, the faster you will advance in the political machine.",
+      "pay": 679,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "creativity": 2,
+        "logic": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 9568,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "The park renovation measure passes, and work begins immediately on restoring the old garden. Public support for the City Council swells in response to the decision and renews civic interest in the areas surrounding the park. The council members all receive a bonus to off-set the previous year's pay cuts and are assured of their positions after the upcoming elections. $Me takes home §9,568 simoleons after taxes, and earns 2 charisma skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "The park renovation measure does not pass, and it is revealed that nearly all of the other council members voted against the measure. The council is publicly praised for its clear-headed fiscal reasoning, but $Me's name comes up in local media coverage as the council member who would have rather saved some \"historically decrepit\" park than devote funds to an educational system on the brink of collapse. $Me loses 2 charisma skill points and is left to worry about his position in the upcoming elections."
+          },
+          "b_good": {
+            "money": 9568,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "The park renovation measure is voted down, and funds are instead transferred to the ailing school system and roadways, both of which were badly in need of repair. Public support for the City Council swells in response to the decision and renews civic interest in the areas affected by the decision. The council members all receive a bonus to off-set the previous year's pay cuts and are assured of their positions after the upcoming elections. $Me takes home §9,568 simoleons after taxes, and earns 2 charisma skill points."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "The park renovation measure passes, and it is revealed that nearly all of the other council members voted for the measure. The council is publicly praised for its \"personal attachment to a community that needs to believe in a government that believes in the community's needs.\" But $Me's name comes up in local media coverage as the council member who would have \"rather thrown more 'inadequate' funding at ailing public systems, than to spend the money more wisely on something that might actually renew civic interest in a community that has lost faith in its government.\" $Me loses 2 charisma skill points and is left to worry about his position in the upcoming elections."
+          }
+        },
+        "choice_a": "Vote Yes",
+        "choice_b": "Vote No",
+        "prompt": "The council has convened to discuss the renovation of a local park. The park is in what the mayor likes to call an \"underfinanced\" section of the city, and though the park has some historical significance, the surrounding housing and public works are as equally in need of renovation. The pros and cons are complex, but when it comes time to vote, $Me has only two options:"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "State Assemblyperson",
+      "description": "The voters trust you enough to represent their fair city in the State Assembly. Fortunately, SimCity is the state capital, so you'll be close to home. A lot of creative thought will be needed in meeting with state officials to be sure SimCity's local interests are protected and promoted.",
+      "pay": 756,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 4,
+        "creativity": 2,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me throws his hat into the ring and publicly announces his plans to run for Congress on each of SimCity's day-time talk shows. He gains the immediate support of his party, and after party investigators \"produce\" allegations against his opponents of misconduct, racism, negligence, and poor hygiene, $Me finds himself running unopposed with only a short while before Sims go to the polls. The leader of the opposition declares that her party will not be running a candidate against $Me, and seeing that SimCity government is a bipartisan political system, $Me is prematurely promoted to Congressperson."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -3
+            },
+            "text": "$Me throws his hat into the race for Congressperson, and begins a whirlwind publicity campaign of day-time talk shows. Everything seems to be going well, until the opposition party investigators begin a smear campaign that uncovers and publicizes every unsavory detail from his private life. The mud flies, and $Me finds himself mired by accusations of misconduct, racism, negligence, and poor hygiene. The implications are so negative and so general, that $Me is unable to mount a defense. He is forced to drop out of the running, and slinks back to his office at the legislature, losing 3 charisma skill points in the process."
+          },
+          "b_good": {
+            "money": 30000,
+            "text": "$Me's party nominates a candidate for Congress, and $Me rallies his supporters behind her. He sends his minions out to dig up every bit of dirt they can on all of the opponents, and in a short time they have \"produced\" such allegations as misconduct, racism, negligence, and poor hygiene, against each and every member of the opposition. It looks like with $Me's support the election is going to be a lock, regardless of whether any un-marred candidates even dare to throw their hats into $Me's mud-slinging trenches. In gratitude, $Me receives §30,000 by way of a completely legal redirection of campaign financing."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me's party nominates a candidate for Congress, and $Me rallies his supporters behind her. He sends his minions out to dig up every bit of dirt they can on all of the opponents, and in a short time they have \"produced\" such allegations as misconduct, racism, negligence, and poor hygiene, against each and every member of the opposition. It looks like with $Me's support the election is going to be a lock, but with all of his attention focused elsewhere, $Me has been unable to fulfill many of his duties as a legislator. \"Underfinanced\" areas of the city rally together and move for a vote of no confidence in $Me. $Me is forced to take a job as a campaign manager."
+          }
+        },
+        "choice_a": "Run",
+        "choice_b": "Lend Support",
+        "prompt": "Though state Assembly members are not up for re-election in the upcoming elections, members of Congress are, and $Me's local district doesn't have many strong or seasoned candidates on the ballots yet. $Me is happy with his current position, but the step to Congressman is one he'd like to make at some point. He doesn't have the experience that most candidates do when running for Congress, but he does have a good public following. Should he run for Congress, or take his popularity and back another candidate of the same party affiliation?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Congressperson",
+      "description": "The people have spoken once again, and elected you to Congress. You'll spend your time covering your district from your local office. Networking with neighbors and making new friends to keep political support must be balanced with maintaining a contented house and family.",
+      "pay": 840,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "charisma": 6,
+        "creativity": 3,
+        "logic": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 2
+            },
+            "text": "$Me votes in favor of the preservation bill, and goes on record as championing the SimCity Canary's right to protected breeding grounds. The bill passes, and environmentalists herald $Me's name. He earns the respect of the green-thinking public and of the biological community, who name a rare type of plankton after him, earning him 2 charisma and 2 logic skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -3
+            },
+            "text": "$Me votes yes, and the bill goes into effect, preventing the construction of any and all new industrial expansion, including out of town highway upgrades, a planned international seaport, and a public transportation connection that would have invariably lowered the city's pollution levels, which are as big of a threat to the canary population as their shrinking breeding grounds. Geological surveys suggest that less than 1% of the now protected areas might have been all that was needed to reach an amicable compromise. $Me loses 3 logic skill points."
+          },
+          "b_good": {
+            "money": 40,
+            "text": "$Me votes against preserving the Canary's breeding ground, but the bill passes anyway, which was what $Me really wanted, and there's nothing wrong with simply having his NAME on record as having opposed the bill, right? That way the canaries are saved, the lobbyists think $Me voted with them, $Me gets §40,000 big ones transferred to his off-shore account, and everybody's happy."
+          },
+          "b_bad": {
+            "money": -10,
+            "text": "$Me votes against preserving the Canary's breeding ground, but the bill passes anyway, which was what $Me really wanted, and there's nothing wrong with simply having his NAME on record as having opposed the bill. However, there does appear to be something wrong with getting 40,000 simoleons transferred to a private off-shore account as payment for having voted against a bill. Investigators from the environmental groups discover $Me's involvement and make the information available to the public. $Me denies any knowledge of the transaction and donates the cash, as well as §10,000 out of his own pocket, to a local charity."
+          }
+        },
+        "choice_a": "Vote Yes",
+        "choice_b": "Vote No",
+        "prompt": "A bill has found its way to the Congress floor that if passed would designate large sections of undeveloped waterfront land as wildlife preservation area. The Canary Breeding Ground bill would normally be a no-brainer for $Me, as the SimCity Canary is an endangered species, and its habitat has been increasingly encroached upon as the City steadily expands. Yet, there is an unusual amount of pressure coming from a number of special interest groups, and if $Me were to vote against the bill, the lobbyists would certainly make it worth his while."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Judge",
+      "description": "You win a position on the SimCity Central Court. Your peerless logical skill at reading human nature and deconstructing legal arguments will prompt your success and continuing rise in status. Cultivate friends in your spare hours. Watch mood indicators and keep alert—you're supposed to be clear-headed and impartial when the gavel comes down.",
+      "pay": 1138,
+      "start_hour": 10,
+      "hours_per_day": 4,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "charisma": 8,
+        "creativity": 3,
+        "logic": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 120,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "text": "$Me tells the young woman to return the goods she's stolen and to write a letter of apology to the store, sending her on her way with a harsh lecture as to the evils of shoplifting. $Me's bailiff shakes her head and snorts her dissent to $Me's decision, but within the hour, $Me's publisher informs him that his legal thriller \"Allowable Judgment,\" which had previously sold only twelve copies, has sold over 25,000 copies in the last twenty minutes; all to one anonymous corporation. $Me justifies the sales to himself as an \"allowable\" coincidence, and pockets the §25,000 in royalties."
+          },
+          "a_bad": {
+            "job_level": -8,
+            "text": "$Me tells the young woman to return the goods she's stolen and to write a letter of apology to the store, sending her on her way with a harsh lecture as to the evils of shop-lifting. $Me's bailiff shakes her head and snorts her dissent to $Me's decision. Then, as $Me's leaving the courthouse, a flock of reporters surrounds him.  By way of a barrage of mostly unintelligible questions, they effectively crucify him for throwing out his commitment to justice and instead aligning himself with the corrupt politics of SimCity.  The media coverage is astounding. By the end of the day, overwhelmingly negative public opinion leaves $Me with no choice but to resign, or face the possibility of a grand jury inquiry into his criminal misconduct. $Me resigns and and is left without a job."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 2
+            },
+            "text": "$Me explains to the young woman that no one is above the law, and that she has been allowed to slide for too long. He sentences the kleptomaniac to a week in the SimCity detention facility and forces her to pay the maximum fine allowable by law. Apparently, the exploits of the mayor's niece had become more widespread than $Me knew. As he's leaving the courthouse, a flock of reporters surrounds him, and by way of a barrage of mostly unintelligible questions, effectively congratulates him for standing up against the corrupt politics of SimCity. $Me earns 2 charisma and 2 logic skill points."
+          },
+          "b_bad": {
+            "text": "$Me explains to the young woman that no one is above the law, and that she has been allowed to slide for too long. He sentences the kleptomaniac to a week in the SimCity detention facility and forces her to pay the maximum fine allowable by law. Justice served, $Me returns to his case load with a positive attitude and an overall feeling of satisfaction with a job well done . . ."
+          }
+        },
+        "choice_a": "Innocent",
+        "choice_b": "Guilty",
+        "prompt": "The next case on $Me's docket is a misdemeanor shop-lifting charge, which would normally involve little more than a public defender pleading out the defendant, and $Me assigning a small fine and some relevant community service. But the defendant in the case is none other than the Mayor's favorite niece, her pride and joy, and the bane of store security guards everywhere. The young woman has been hauled into court more times than $Me can remember, but each and every time, the judge involved dismissed the charges on the basis of some technicality provided by the young kleptomaniac's high-priced legal staff. The case is cut and dry. The girl is guilty, but when it comes time for $Me to render his verdict, he pauses to weigh the ramifications of his decision."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Senator",
+      "description": "You're authoring bills and chairing important subcommittees. You appear regularly on political talk shows and your influence is being felt around the Capitol. With a little more speaking experience and a few more friends, you may attain the most coveted Sim position: Mayor of SimCity!",
+      "pay": 1225,
+      "start_hour": 9,
+      "hours_per_day": 9,
+      "family_friends": 8,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "charisma": 9,
+        "creativity": 5,
+        "logic": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 72,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me takes off running and doesn't look back. One block. Five blocks. Ten blocks, and he's at the steps to the Senate building. The helicopter is nowhere to be found. Out of breath, he ascends the marble stairs, walks onto the senate floor, and presents his findings. Within the hour, the military's sonar experiments have been ground to a halt by the wheels of justice, the whales have been saved, and in the face of overwhelming public support (and a special amendment to the city's constitution) $Me is promoted to Mayor of SimCity."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me kicks off his dress shoes and bolts for the Senate building. The streets are strangely empty, and as $Me looks back over his shoulder he runs headlong into two men in black tactical gear who have stepped out of an alleyway. $Me falls back to the pavement and, not seeing another option, hands over his folder of briefs to the two men, who disappear back into the alley. $Me dusts himself off and heads on to the Senate building. He makes his case to the joint sub-committee, but further investigation reveals that all of the documents $Me cites as support for his findings . . . never existed. Knowing full well that no one will believe his stories of silent black helicopters, $Me agrees to resign his commission with the sub-committee, and is demoted back to being a District Court Judge."
+          },
+          "b_good": {
+            "money": 45,
+            "text": "$Me darts across the street and dives into the lobby of an office building. Still shaking, he recounts the recent events to the man at the front desk who sits in awe of his tale. The receptionist excuses himself to a back room and returns with coffee for $Me, just as two men in black suits enter the building. The taller one surveys the lobby and reports the situation into a microphone in his shirt cuff. The receptionist backs down the hall and returns with a woman carrying a camcorder who ushers the two men in black suits out of the building. She turns out to be a film director, and after escorting $Me to the Senate building, she offers to buy the rights to his story. $Me reports his findings, saves the whales, and walks away with a movie deal worth §45,000."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1,
+              "logic": -1
+            },
+            "text": "$Me darts across the street and dives into the lobby of an office building. The building is empty, as is the front desk, and all of the internal doors are locked. Still trembling, he huddles up against the desk clutching his folder of briefs. A few minutes later the front door opens, and two businessmen enter the lobby. $Me breathes a sigh of relief and stands up, ready to recount the unbelievable events of his day. But before he's even told them his name, the taller of the two begins speaking, \"$Me, you'll make things much easier on yourself if you just hand over the folder and forget this ever happened.\" $Me's heart sinks. Not seeing any other options, he hands over the documents and later reports to the sub-committee that he was unable to find any conclusive evidence. Dejected, $Me loses 1 charisma and 1 logic skill point."
+          }
+        },
+        "choice_a": "Run",
+        "choice_b": "Hide",
+        "prompt": "As a current member of the Joint Sub-Committee on Aquaculture, $Me has been asked to spearhead an investigation into the possible connection between the military's new sonar technology rig and the increasing number of beached whales around SimCity. The powers-that-be have categorically denied any connection between the two events, but it takes $Me only a few hours to note that each documented use of the new technology corresponds directly to the beaching of multiple whales, both in time and location. $Me prepares his findings and announces his intentions to present them to the Sub-Committee ASAP. En route to the Senate building, he turns a corner and spots a black helicopter descending silently from only a few stories above him. With no time to think, all $Me can do is to run or hide."
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Mayor",
+      "description": "As Mayor of SimCity, you're entitled to big bucks—you can finally afford that \"house on the hill\" where the town's elite citizens cluster. You are a master at the political game and it's obvious you enjoy the fame as well as the excitement of shaking up the entrenched bureaucrats. It's great to be powerful, isn't it?",
+      "pay": 1313,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "charisma": 10,
+        "creativity": 7,
+        "logic": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 120,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 120,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 30,
+            "text": "The deal goes through, and the forecast of being the region's only international seaport immediately puts SimCity on the map. Foreign investors from around the globe begin to show interest, and with only the first stages of the seaport's construction underway, the city is already boasting its lowest unemployment percentages in decades. The deal is viewed as being so successful that no one notices the §30,000 \"donation\" Malcolm Landgraab makes to $Me's \"private\" campaign fund."
+          },
+          "a_bad": {
+            "money": -10,
+            "text": "The deal goes through. Selling valuable city-owned real estate, at bargain basement prices, in order to create jobs for a lagging economy seems like a good idea. That is, until environmentalists bring a recently signed bill to $Me's attention that declares the waterfront property to be the protected breeding grounds of the SimCity canary. The joint venture is forced to sell the land back to the city, but is out all of the simoleons it had already invested into the preliminary construction. The largest shareholder of Landgraab Enterprises, a Miss Crumplebottom, files suit against $Me for her company's losses, and $Me loses §10,000 in legal expenses."
+          },
+          "b_good": {
+            "money": 50,
+            "text": "$Me refuses the venture's ridiculous offer, and without the waterfront property to build a Seaport, Landgraab's business partner opts instead to invest her liquid assets in a monumental trucking distribution network. Once the network is in place, SimCity will have all the benefits that the Seaport would have added, in half the time, plus retaining the valuable waterfront property for other uses. And the §50,000 \"donation\" $Me took from Landgraab's business partner can't hurt either."
+          },
+          "b_bad": {
+            "job_level": -10,
+            "text": "$Me refuses the venture's ridiculous offer and continues on with business as usual. Unfortunately, business in SimCity is not so good. The unemployment rate only continues to climb, and when news of $Me's refusal to sign a deal that would have created hundreds of new jobs reaches the masses, the public outcry is deafening. But when the community becomes aware of the fact that the property in question is currently inhabited by unemployed and homeless Sims, the irony is too much for them to endure, and in an unprecedented recall, $Me is voted out of office and out of his job."
+          }
+        },
+        "choice_a": "Yes",
+        "choice_b": "No",
+        "prompt": "Landgraab Enterprises has started a joint venture to build an international seaport that would allow the transportation of larger volumes of goods in and out of SimCity. A major principle in the business venture approaches $Me to buy a large tract of city-owned waterfront property for only §1 an acre. With current real estate prices as high as they are, §1 an acre is highway robbery, but the construction of an international seaport could create a lot of new jobs in SimCity. Should $Me accept the offer?"
+      },
+      "vehicle_guid": "0x0D099B93",
+      "outfit_guid": "0xECE5EB2F",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

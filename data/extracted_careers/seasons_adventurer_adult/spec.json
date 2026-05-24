@@ -1,0 +1,608 @@
+{
+  "name": "Adventurer",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x3240CBA5",
+  "career_reward_guid": "0x4D09FD00",
+  "career_top_memory_guid": "0xD257815D",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Ambassador's Intern",
+      "description": "Your life of adventure has begun! You'll need to head to the gym if you want to move out of the office for some real adventure!",
+      "pay": 172,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -48,
+        "comfort": -168,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "When caught between the appetite of the ambassador who isn't present, and the angry crowd outside his window, $me readily chooses to remove grilled cheese from the embassy menu. To take full advantage of the crowd's passion and emotions, $me ceremoniously steps on a grilled cheese sandwich atop the embassy roof to great applause. The ambassador returns shortly to find he may no longer indulge in his beloved grilled cheese, but he appreciates $me's dedication to peace at all costs. The ambassador pulls some strings with a few peers in the Ministry of Adventure and has $me promoted to Spelunker!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The public is thrilled when $me announces there will never be another grilled cheese sandwich eaten in the embassy. This makes the reality that much harder to grasp when the ambassador returns to paint a clear picture for $me. By agreeing to the demands of the Anti-Cheesists, a minority fringe political party, $me has forced their agenda before the entire government. Not pleased with the redistribution of political power or the possibility of no more grilled cheese, the local government demands the ambassador make amends. He accomplishes just that by firing $me. "
+          },
+          "b_good": {
+            "money": 350,
+            "text": "$me knows the political situation could erupt at any moment, but the embassy stands on sovereign ground and he is not willing to discard the ambassador's right to delicious grilled cheese. $me addresses the crowd outside and tells them exactly what he is thinking, which initially takes them by surprise. Soon, the crowd dissipates, and only the Anti-Cheesist rabble rousers are left. The local government and ambassador are delighted with $me for standing up to the Anti-Cheesists, and both dip into their budgets to reward $me with $350 Simoleons! "
+          },
+          "b_bad": {
+            "money": -250,
+            "text": "$me refuses to bow to the threats of the crowd - at least, not at the expense of the ambassador's right to consume delicious grilled cheese. The crowd does not take kindly to $me's announcement and they begin heaving large quantities of melted cheese at the embassy. Before long, the building is covered in cheese and the smell is not too pleasant. The ambassador returns to find his embassy covered in cheese that is not-too-fragrant and his appetite for grilled cheese quickly disappearing. The ambassador is able to arrange a cease fire when he announces that $me will be fined $250 Simoleons to cover the cost of damages and emotional turmoil amongst the locals."
+          }
+        },
+        "choice_a": "No More Grilled Cheese",
+        "choice_b": "Grilled Cheese Forever!",
+        "prompt": "$me is following his standard morning routine taking care of things for the ambassador, who is out of town, when trouble strikes the embassy. The local population is most displeased with the ambassador's dietary habits - apparently, grilled cheese is not an acceptable food for many people in the country, for reasons unknown. $me must make a decision to fix the situation. Should he remove grilled cheese from the menu to appease the local population, or is it his duty to keep grilled cheese for the ambassador at all costs?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x325F70DC",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Spelunker",
+      "description": "You are fearless as you explore the deepest caves throughout the world. Your co-workers hold their breath every time you attempt another dangerous expedition.",
+      "pay": 225,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -192,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 192,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me has spelunked for too long and too hard to pass up this opportunity - even if the worms are endangered. After a quick check of his rappelling equipment, $me leaps into the abyss of the cave. What he finds inside is nothing short of incredible - waterfalls, ruby encrusted stalagmites, and best of all, a huge, thriving colony of two headed glowing worms. $me carefully takes a few photographs and a sample of the rock within the cave without disturbing the worms. He then returns to the surface a hero of the environmental, science, and spelunking communities - essentially, a de facto Multiregional Sim of Some Question. $me is promoted!"
+          },
+          "a_bad": {
+            "money": -275,
+            "text": "$me isn't going to miss the chance to do some spelunking - worms or no worms! As $me descends into the cave, the environmentalists untie his rope, causing him to fall to the bottom of the cave. As if that wasn't painful enough, $me comes face to face with one of the worms - a huge, 7 foot, stinky worm. $me lets out a yelp and barely scrambles out of the cave with his life, much to the amusement of the environmentalists. $me stops by the hospital on his way home, at the cost of $275 Simoleons!"
+          },
+          "b_good": {
+            "money": 350,
+            "text": "$me is incredibly torn, but he knows that spelunking purely for the sake of spelunking, especially at the expense of worms, is bad form. $me tells the environmentalists that he's abandoning his expedition in favor of preserving the worms. Cheers erupt from the crowd and $me reluctantly accepts his status as the Champion of Worms. On his way home, $me receives a call from his boss telling him he will be compensated with $350 Simoleons for saving the worms - not so bad after all!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me doesn't like the look in the eyes of the environmentalists - he is a spelunker, not a fighter. $me backs down and tells the environmentalists they may have their worms. Frustrated to the point of carelessness, $me yanks on his rope, accidentally pulling it loose. The gigantic boulder rolls down into the cave, which causes a massive cave in. Not only has $me ruined the cave for future spelunking, he may or may not have killed the worms that may or may not even exist! $me's employers at the Ministry of Adventure receive so many complaints that they are forced to fire him!"
+          }
+        },
+        "choice_a": "Enter the Cave",
+        "choice_b": "Abandon the Expedition",
+        "prompt": "$me stands atop a large hill looking into a vast cave and perhaps the greatest discovery found by an adventurer in the last century. He is eager to begin spelunking, but unfortunately, a small group of environmentalists are not too happy about his foray into the cave, as they believe it contains a rare species of worm that may become extinct if their habitat is disturbed. $me doesn't want to hurt any worms, but he also doesn't want to miss out on what could be one of the last unexplored caves. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x525F71A7",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Multiregional Sim of Some Question",
+      "description": "People are asking questions about your adventures, though there's always room for more. Work on your Charisma and Mechanical skills to get out of tricky situations.",
+      "pay": 375,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -24,
+        "hygiene": -72,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me believes it's best to head straight for the source, and you can't dig any deeper than an accountant. Spencer agrees to meet with him at his office for lunch. \"The Landgraabs are honest now, though it wasn't always so,\" explains Spencer. He props his feet up on his desk and begins a tale of love, intrigue, and illegal land dealings. Spencer reveals all -- confident the statute of limitations is long expired on the issue. $me thanks him for his time and drafts his report to the Ministry of Adventure, who are delighted with his findings. $me receives a Logic Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me places a phone call to Spencer Oswald to set up an interview, with no luck. After several hours, Spencer's secretary answers the phone and she politely informs $me that Spencer has not interest in speaking to him. Believing this is a sign of guilt, $me infiltrates the Oswald home to search for clues, only to find Spencer celebrating his birthday amongst close friends. Spencer furiously explains he knows nothing about his client and promptly throws $me out, after which he calls the Ministry of Adventure to lodge a complaint. To save face, the Ministry orders $me back to the caves and demotes him to Spelunker. "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "It is sometimes best to question the mysterious for facts, something a Multiregional Sim of Some Question knows all too well. $me arrives at his appointment with the gypsy to find her gazing deeply into a crystal ball. Suddenly, the gypsy's house begins to shake wildly and a scene depicting Gregory Landgraab and some shady figures appears in mists above the table. $me catches the entire story, pays the gypsy, and heads home to draft his report. The Ministry is impressed with $me's willingness to venture into the unknown and promotes him to Deep Sea Excavator!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has worked with the gypsy in the past, so he is confident she can help him solve the Landgraab Conspiracy. He arrives at the gypsy's house to find her searching the crystal ball for answers. Hours drag by and the answers fail to materialize. To pass the time, $me shoots a quick phone call over to Spencer Oswald. Apparently, Oswald has left town on \"business!\" Too little, too late, $me calls the Ministry to issue his report. Displeased, but understanding, the Ministry lets $me off easy with a demotion to Spelunker."
+          }
+        },
+        "choice_a": "Spencer Oswald",
+        "choice_b": "The Gypsy",
+        "prompt": "Around the turn of the century, Gregory Landgraab, a humble school teacher, suddenly came into a great deal of money and became one of the wealthiest landowners around. This was never explained, though many theories suggest foul play and the Ministry of Adventure has tasked $me with solving the case, once and for all. After a great deal of research, $me believes one of two people will have the answers he needs: Spencer Oswald, the Landgraab's accountant, or the local fortune teller, the gypsy. Who should $me bring in for questioning? "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x925F75C9",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Deep Sea Excavator",
+      "description": "There is no depth too deep or sea creature too scary for you. The adventuring is picking up and your fame is spreading.",
+      "pay": 415,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 4,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": 24,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -24,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 375,
+            "text": "The waters above Le Foog's rumored final resting place are quite vast, so $me decides it's best to use advanced sonar techniques to locate Le Foog. The sonar expert soon notifies him that he has found something unusual underneath the water - something that's moving. $me dives into the water and, guided by the sonar expert, comes face to face with Le Foog in a submersible! $me signals for Le Foog to go to the surface, where the two discuss Le Foog's underwater life and further developments in sea salt based foods. $me's report is so good that the Sim Broadcasting Channel options the right to make a movie from it, netting $me $375 Simoleons!"
+          },
+          "a_bad": {
+            "money": -265,
+            "text": "$me is confident that sonar will find Le Foog more quickly than a dive team, so he navigates his ship towards Le Foog's last known position and orders the sonar expert to work. After a few hours, the expert excitedly calls $me over to point out a promising blip on his display screen. $me suits up and dives down to find that the blip is unfortunately a small pack of sharks. $me frantically tries to escape, but the sharks are too fast. Later, bruised and battered aboard the ship, $me radios a situation report to the Ministry and they inform him that he can pay $265 Simoleons to cover the cost of the expedition! "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me thinks it best if he searches for Le Foog in person, so accompanied by his diving assistant, $me dives into the water and begins his descent. Near the bottom they spot a strange glass dome, and as they swim closer, a Sim wearing old-fashioned diving equipment swims out - it's Le Foog! The old excavator tells them about his underwater life and the life lengthening plant he calls the Kelp of Life. When $me returns topside with the news, the Ministry reassigns him to dry land - he has been promoted to Relic Liberator! "
+          },
+          "b_bad": {
+            "job_level": -4,
+            "text": "$me heads to the dive location, convinced he can find Le Foog in the water. The initial phase of the dive goes well, until $me entangles himself and his dive partner in the air hose. Both begin flailing wildly, when suddenly, the long lost Le Foog emerges from the depths to free the two adventurers and lead them to the surface. The news networks completely forget about the salvage dive and begin interviewing the hero, Le Foog. Embarrassed, the Ministry of Adventure recommends a new career for $me, because he has been fired."
+          }
+        },
+        "choice_a": "Sonar Expert",
+        "choice_b": "Diving Expert",
+        "prompt": "Deep sea excavator Pierre Le Foog, discoverer of several sunken ships filled with gold and delicious sea-salt based pastries, disappeared around the turn of the century. The Ministry of Adventure wants him found. Le Foog supposedly disappeared in dangerous waters and $me will need some help. The Ministry will only finance one team member - should $me hire a sonar or diving expert?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x926A15C0",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Relic Liberator",
+      "description": "If there's a priceless relic that isn't captured, it will be soon. Your nimble fingers and ridiculous acrobatic skills have foiled many an ancient tomb.",
+      "pay": 580,
+      "start_hour": 14,
+      "hours_per_day": 5,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 5,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 96,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Pushing blocks onto pressure plates has always resulted in revealed secret areas or unlocked doors in $me's experience with relic liberation, so he pushes the large block onto the plate. The walls around him groan and steam hisses through the cracks of the stone. $me is ready to make a run for it, when a stone dais is lowered from the ceiling, upon which the fabled Skull of Aka Moon rests. $me grabs it and donates it to the local museum to be cherished for centuries. $me receives a Logic Skill Point!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "His trainers at the Ministry of Adventure told $me he could do no wrong by pushing a large block onto a pressure plate. Confident in the wisdom of his trainers, $me laboriously pushes the block, only to release a salvo of poison darts - many of which hit his body. $me manages to stumble out of the tomb to radio for help and the Ministry quickly dispatches a rescue force. Though the Ministry is not ready to admit fault for improperly training $me, they are nonetheless displeased. $me loses a Body Skill Point!"
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$me considers his options and ultimately decides the lever is the safest bet. Safe is not exactly the result - the floor caves away once the lever is pulled and $me is forced to use his grappling hook to swing across the gaping hole. $me dusts himself off and notices a sparkle in the corner of his eye, which turns out to be a room full of ancient gold. Luckily for $me, the ancients must not have thought anyone would survive the trap and he escapes the tomb with several bags full of gold. The Ministry gladly rewards $me with $500 Simoleons!"
+          },
+          "b_bad": {
+            "money": -360,
+            "text": "The worst thing $me has ever seen after pulling a lever was a gigantic boulder, which he avoided by running very quickly. So, $me pulls the lever. Instead of the expected opening doorway, a great deal of lava begins filling the tomb. Thinking back to his spelunking days, $me jumps into the nearest hole and hopes the lava flows the other direction. It doesn't. A wiser, crispier $me emerges from the tomb, but must pay $360 Simoleons for medical expenses, because the ministry refuses to cover foolish lever pulling."
+          }
+        },
+        "choice_a": "Push the Block",
+        "choice_b": "Pull the Lever",
+        "prompt": "$me gracefully leaps from rock outcropping to conveniently placed rope to navigate his latest discovered tomb. The path ahead looks dangerous and is surely filled with traps - perhaps even spinning blades or poison darts! $me sees a large stone he can push onto what appears to be a pressure plate. He could also pull the lever inconspicuously hidden behind the one discolored monkey statue. What's the best way to proceed?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x526A1BC5",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Dread Pirate",
+      "description": "Arrr! The Seven Seas belong to your fleet of terror -- no merchant ship crosses the ocean without the fear of conquest and piracy!",
+      "pay": 870,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "body": 6,
+        "charisma": 3
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -168,
+        "comfort": -72,
+        "hygiene": -216,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 120,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1200,
+            "text": "$me's crew hasn't eaten in days and the thought of jewels plucked easily from the rich is too delightful to pass up. \"Arrr, hard to port!\" he yells and the crew immediately complies. The skull and crossbones are run up the main mast as the ship pulls alongside the cruise liner, which quickly surrenders. $me's crew heads straight for the galley to fill themselves with food, after which they liberate the jewels from the passengers, to be donated to the poor and needy. The public loves $me for his charitable piracy and he is awarded $1200 Simoleons!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "\"Hard to port!\" yells $me. \"Arrrr, I be likin' the cut of that ships jib.\" $me's first mate tries to tell him that the liner doesn't actually have a jib, but $me is too caught up in his pirate act that he refuses to listen to reason. The crew, highly amused by $me's foolishness, fails to properly intercept the cruise liner, which soon escapes over the horizon. $me's ensuing report places blame squarely on \"insufferable land lubbers\". However, the Ministry, fed up with $me's antics, decides to demote him back to Relic Liberator."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me dramatically waves his sword in the direction of the cargo freighter, inspiring the crew to action. Soon though, $me receives an unexpected message from the freighter requesting his assistance. Apparently, the freighter is a military vessel transporting warheads - one of which has unexpectedly activated! $me rushes aboard and without a second to spare, makes the correct assumption that it is the blue wire that he must cut with his sword. Savior of the ship, $me is informed by the Ministry of Adventure that he is to report to his position as a Warhead Disarmer!"
+          },
+          "b_bad": {
+            "money": -800,
+            "text": "Although the high value of the cruise liner's goods is assured, $me decides to take a chance by boarding the cargo freighter. With a gambler's swagger, $me boards the freighter and orders his crew to begin searching the cargo hold. Some time later, a somber crew member arrives with a lamp shade in his hand to inform $me that the ship is full of nothing but lamp shades. Disgusted, $me searches the seas for the cruise liner, only to find it has long since vanished over the horizon. $me sells the lamp shades to cover the cost of his expedition, but still must pay $800 Simoleons out of his own pocket."
+          }
+        },
+        "choice_a": "Hard to Port!",
+        "choice_b": "Hard to Starboard!",
+        "prompt": "$me stands on the deck of his ship, the S.S. Serpent, and surveys the sea before him. Off the port bow is a lovely cruise liner, surely filled with fabulous foods and wealthy tourists. Off to starboard is a cargo freighter that may contain an even richer bounty, though $me won't know until he can investigate the crates. There's only time to overtake and capture one of the ships - what order should $me give?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x325B8C8C",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Warhead Disarmer",
+      "description": "Few adventurers risk their lives for the good of others like you. Your Mechanical prowess guarantees no warheads will go off on your watch.",
+      "pay": 1050,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 6,
+        "body": 7,
+        "charisma": 3
+      },
+      "motives": {
+        "thirst": -192,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -96,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me thinks he can dismantle the device, but there's no time and too many lives at stake. He stays back to attempt to delay the inevitable explosion using a set of small, timed explosives. $me destroys the wiring and sends the charge in the opposite direction, which he hopes will buy the crowd precious minutes as the device recharges. This doesn't go exactly to plan, but the result is nonetheless spectacular. Instead of the television exploding, $me ignites a fireworks display. The crowd is calmed and the crisis averted! For his quick thinking abilities, the Ministry promotes $me to Hostage Negotiator!"
+          },
+          "a_bad": {
+            "job_level": -7,
+            "text": "$me doesn't like the look of things and he orders an evacuation. Panic ensues after the Warhead Disarmer gives up and the crowd morphs into a Sim stampede. However, order, or in this case, cheese, occasionally emerges from chaos. The crowd accidentally destroys the nacho cheese stand, canceling the explosion and saving the day. However, the explosion of fire was merely replaced by an explosion of cheese and a large portion of the stadium is \"cheesed over\". The Ministry isn't happy with $me's panic causing methods and he is fired!"
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me knows deep down that he can save the day. He calls for some breathing room and orders his team to work on calming the crowd. Once $me takes a look at the nacho-television warhead, he notices that the power generated by the device can be contained. $me quickly builds a containment device with chewing gum, a seat from the stadium, and generous portions of duct tape, eliminating the threat. The city is delighted to discover the energy contained within the unit is enough to power the city for a month! $me receives a Mechanical Skill Point."
+          },
+          "b_bad": {
+            "money": -4,
+            "text": "The situation is one $me has encountered numerous times and he quickly gets to work disarming the nacho-television warhead. Elsewhere, a stadium employee kills the power, effectively halting the countdown sequence. Unfortunately, $me orders the power turned back on so that he can work, before considering the consequences of his order. The sudden surge of power triggers the explosion ahead of schedule, which launches the screen into the middle of the field. No Sims are injured by the explosion, but the pristine playing field is now ruined! $me is ordered to pay $4000 Simoleons to begin repairs."
+          }
+        },
+        "choice_a": "Order the Evacuation",
+        "choice_b": "Dismantle the Wiring",
+        "prompt": "$me's team takes a fieldtrip to the local ballpark to watch a game -- a well deserved rest after a full week of warhead disarming. Suddenly, panic ensues as the announcer warns the crowd of an imminent explosion -- somehow, the wires for the gigantic television screen in the stadium became crossed with the wires for the nacho cheese distribution machine. The whole stadium is going to blow sky high! The seconds are ticking down as $me assesses the situation - it looks grim. $me can order an evacuation, or try to dismantle the wiring. What's the call?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x125F7704",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Hostage Negotiator",
+      "description": "When it comes time to talk the bad guys out of doing something stupid, you're the Sim they call. Keep working on your Charisma to handle these situations.",
+      "pay": 1560,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 7,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 7,
+        "charisma": 5
+      },
+      "motives": {
+        "thirst": -144,
+        "comfort": -48,
+        "hygiene": -96,
+        "bladder": -144,
+        "energy": -120,
+        "fun": 168,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "It's almost too simple for $me to manipulate the criminals. \"I don't think 1 million Simoleons is enough money,\" he says. \"Of course it is!\" the criminals reply. \"If it's that easy, then why not demand only half a million?\" $me responds. \"Why not an even nothing?\" they reply. $me then pokes them verbally saying they don't have the guts to walk out with nothing. Determined to prove him wrong, the criminals confidently march outside, directly into the hands of the waiting SWAT team. The Ministry has never seen a negotiator so effectively manipulate criminals - to take better advantage of his skills, they promote $me to International Sim of Mystery!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me begins using reverse psychology on the criminals to foil their plot. Unfortunately, $me never really learned what reverse psychology is and it doesn't take long for the criminals to figure out they're dealing with a fool. Soon, they are using reverse psychology on $me, who ultimately flees the building with the firm belief his hair is on fire. The Ministry of Adventure is humiliated and they have no time to do anything other than agree to the criminals' demands and afterwards, demote $me to Warhead Disarmer."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "After quite some time working for the Ministry of Adventure, $me has come to greatly value the power of condescension. He immediately begins belittling the criminals by calling them petty thieves, purse snatchers, and whining malcontents. The criminals defend themselves initially, but it isn't long before all of them feel crummy with bruised egos. After they begin crying, $me offers all of them tissues that are saturated in chloroform. The criminals pass out one by one and $me issues the all clear. $me receives a Logic Skill Point!"
+          },
+          "b_bad": {
+            "money": -7,
+            "text": "$me believes wholeheartedly that there isn't a criminal on the planet that can't be broken down with some good old-fashioned condescension. He lets loose with his best salvo of belittling remarks to no effect. Time after time, $me attempts to whittle away at the impenetrable egos of the criminals, until he finally collapses from exhaustion. The criminals throw $me outside, which forces the Ministry to send in another negotiator, who ultimately succeeds in out-negotiating the criminals. The Ministry orders $me to pay $7000 Simoleons to cover the cost of the extra negotiator."
+          }
+        },
+        "choice_a": "Reverse Psychology",
+        "choice_b": "Condescension",
+        "prompt": "$me is leaning on the squad car enjoying a sandwich when the chief calls him on the radio - apparently, the criminals inside have calmed down and are ready to negotiate. $me wipes the mustard from his lips and calmly strolls inside with his hands up. After a few minutes of talking, the criminals' demands are explained - they want helicopters to fly them out of town, packed lunches for every member of the group, and 1 million Simoleons. $me isn't sure whether to use reverse psychology or condescension to talk them out of it - how should he proceed?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xF25F7774",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "International Sim of Mystery",
+      "description": "The unanswered questions surrounding your person have crossed borders -- you're now international. You'll need to be in top shape for your next assignment.",
+      "pay": 1910,
+      "start_hour": 14,
+      "hours_per_day": 8,
+      "family_friends": 9,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 8,
+        "body": 8,
+        "charisma": 7
+      },
+      "motives": {
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -144,
+        "fun": 120,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me smiles, because there is no vessel he cannot steal! $me opens the launch bay doors then quickly maneuvers into the shuttle. A few guards question him along the way, but he is able to convince them he is none other than the actual pilot. $me ignites the engines and rockets skyward, radioing the Ministry of Adventure to inform them of his success. Cheers erupt from the Ministry mission control room and they tell $me he can familiarize himself with space - he is being promoted to Space Pirate! "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The obvious course of action for $me to take is shuttle theft - he always wanted to visit outer space. His infiltration of the shuttle launch platform proceeds smoothly and $me even convinces the guards he is the pilot. However, guard dogs are not so easily fooled. One of the larger males catches the scent of $me's trademark International Sim of Mystery fragrance and the chase is on! He is able to escape, but the moment is bitter sweet as he turns to see the Kaltumbran shuttle lifting skyward. The Ministry has little patience for failure and they demote $me to Hostage Negotiator!"
+          },
+          "b_good": {
+            "money": 15,
+            "text": "$me pulls a disk from his pocket and begins installing the virus when a guard enters the room. $me manages to attach himself to the ceiling using his magnetic climbing paddles, but he sees no way to escape the room. After some time, a guard lieutenant enters the room and immediately notices the unwanted program running on the machine. He accuses the other guard of treason, which erupts in a brawl that destroys every computer and cancels the launch. $me escapes the carnage to phone the results to the Ministry, who reply he may enjoy the rest of the day with his bonus of $15000 Simoleons!"
+          },
+          "b_bad": {
+            "job_level": -9,
+            "text": "$me is confident Agent P with the Ministry R&D team made a foolproof virus. Agent P did, in fact, craft a fantastic computer virus, but $me failed to bring the correct disk. Instead of installing a crippling virus, $me installs virus protection software, effectively eliminating his chances of stopping the launch via that method. To make matters worse, the Help Desk notifies the guards that unauthorized activity is occurring and they quickly arrive to apprehend $me. Forced to watch the launch from a prison cell, $me is later released to hear the Ministry no longer values his services - he has been fired!"
+          }
+        },
+        "choice_a": "Steal the Shuttle",
+        "choice_b": "Use the Virus",
+        "prompt": "$me, the finest International Sim of Mystery alive, is ordered to the frigid country of Kaltumbra to investigate their rumored galactic weapons research facility. By using disguises and his expert knowledge of the Kaltrumbran language, $me is able to infiltrate the facility. It is here that he makes a startling discovery - the Kaltumbrans are going to launch a team at any moment to man their Orbital Pulsatronic Weapons Platform on the Moon. $me can either steal their shuttle, or use a computer virus to cripple the computers running the launch sequence - time is of the essence!"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x925F7806",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Space Pirate",
+      "description": "You are the galaxy's most feared, and noble, pirate. You know every wormhole to use and moon to hide on -- adventuring like this has never been seen on the galactic level!",
+      "pay": 2730,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 11,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 9,
+        "body": 10,
+        "charisma": 9
+      },
+      "motives": {
+        "thirst": -168,
+        "comfort": 72,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -168,
+        "fun": 216,
+        "social_public": -72,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "text": "Pirates should know better than to encroach on $me's territory! $me orders his crew to capture the fleeing ship out from under them to teach them a lesson. His crew triggers the orbital afterburner and they swoop in abreast of their target, quite a ways ahead of the other pirates. The chasing pirates order $me and his crew to stand down, but $me's crew merely laughs as they take control of the ship and escape before the opposition can bring their weapons systems online. $me reports his exploits to the Ministry of Adventure, who rewards him $25000 Simoleons for capturing the ship!"
+          },
+          "a_bad": {
+            "money": -25,
+            "text": "$me hates to see other pirates profiting in his territory, so he orders his crew to advance on the fleeing vessel. With thrusters all ahead full, $me's dreadnaught begins to pull ahead of the pirates when they begin firing. Typically, the dreadnaught's shields would easily stop most weapons. However, with all power diverted to the engine room the shields are down and every shot penetrates the hull. $me is forced to retreat and watch the pirates humiliate him by capturing the vessel in his territory. The Ministry isn't happy with the damages and they fine $me $25000 Simoleons for repairs!  "
+          },
+          "b_good": {
+            "money": 32,
+            "text": "There are always ships to capture, but what $me cannot abide is another pirate trying to capture ships in his territory. $me immediately orders the weapon systems online and opens fire on the intruding pirate vessel. Before long, the ship is disabled and $me and his boarding party raid the ship. The pirates -- cowards, every one of them -- surrender their ship and claim to the other vessel. $me informs the Ministry of Adventure that they now have two space pirate vessels. Delighted, the Ministry awards him a bonus of $32000 Simoleons!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "Wealth and fame, $me already has. It's a fight he wants. \"Bring our solar cannons to bear on their hull, Mr. Wu!\" $me yells. \"Broadside!\" The dreadnaught lurches as bursts of solar energy hurtle towards the pirate vessel. Suddenly, the vessel vanishes and the shots continue harmlessly into space. \"It's a trap!\" shouts Wu. The fleeing vessel is the real pirate and the ship they believed to be the pirate was a hologram! Caught completely unaware, the enemy vessel outflanks $me's dreadnaught and demands his surrender. To spare the lives of his crew, $me is forced to comply in shame. Afterwards, the Ministry decides $me isn't ready for a space command and demotes him to Hostage Negotiator. "
+          }
+        },
+        "choice_a": "Capture the Vessel",
+        "choice_b": "Attack the Pirates",
+        "prompt": "$me slowly paces the deck of his solar dreadnaught when suddenly, without warning, the ship's klaxons begin to sound and the crew members run for their battle stations. \"Situation report Mr. Wu!\" yells $me. \"Two ships Sir,\" Wu replies. \"One appears to be fleeing, the other is another pirate vessel.\" $me faces a tough decision - does he attempt to capture the fleeing ship before the competing pirates, or should he act as the valiant savior and attack the pirates to protect the fleeing vessel?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0x126A202D",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

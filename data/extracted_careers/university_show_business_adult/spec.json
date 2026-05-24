@@ -1,0 +1,548 @@
+{
+  "name": "Show Business",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xAE6FFFB0",
+  "career_reward_guid": "0x4E9FBE5D",
+  "career_top_memory_guid": "0x6EB8B5E7",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Screen Test Stand-In",
+      "description": "Although a crash-test dummy could do your job, you've at least got a foot into the glamorous door of Show Business.  Do your best to stand still as irritable technicians wave light meters in your face and try to offset the terrible wages by eating all you can from the set buffet.",
+      "pay": 420,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "level 1 showbiz",
+        "choice_b": "no chance cards",
+        "prompt": "No chance cards for level 1 Showbiz - Click Ignore."
+      }
+    },
+    {
+      "title": "Body Double",
+      "description": "Nothing builds confidence like being told your butt is good enough to stand in for a major star's during those tiring shower shots. Keep building those skills, and someday you might get your face on the screen instead.",
+      "pay": 577,
+      "start_hour": 13,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Looking around quickly to see if anyone is watching, $Me shyly asks one of the bit players on the set if she can help. She takes pity on him and lends him her high-quality coverup in exchange for reading some lines with her. $Me eagerly agrees, and gladly spends time taking the part of another supporting actor as he helps his savior learn her lines. Surprisingly, the director overhears $Me's fine delivery, and casts him in another scene, promoting him to Bit Player."
+          },
+          "a_bad": {
+            "money": -420,
+            "job_level": -2,
+            "text": "Panicked, $Me scans the set and approaches an extra with his embarrassing problem. To his horror, instead of helping him, the backstabbing fiend goes right to the casting director and exposes $Me's plight in order to get the part for himself. $Me is sent off the set, redfaced, and loses the gig, as well as one day's wages."
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "$Me sprints off the set and down the block to the drugstore, and frantically looks for some makeup that might match his skintone. It seems like ages until he gets back to the changing room, smears the makeup onto his behind, and then races to get to the set before anyone notices he's gone. Thankfully, the coverup holds up under water, and the scene is saved.  $Me is booked for 3 more scenes, and gets $$Money:0:1 as a signing bonus."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me runs to a nearby drugstore, frantically tearing up and down the aisles in search of the makeup.  With no time to spare, he darts back to the changing room, smears the makeup onto his behind, and  leaps back to the set.  Despite a thick application, the cheap coverup washes off in the shower and $Me's blemish stares the camera right in the lens. The scene is ruined, it's too late for the agency to send someone else, and $Me's out of a job."
+          }
+        },
+        "choice_a": "Ask for Help",
+        "choice_b": "Use Cheap Coverup",
+        "prompt": "$Me is called by his agency to stand in for a famous star's rump in a shower scene. As he is undressing, however, $Me discovers that he's developed a huge pimple on his behind and has left all his professional makeup at home. Should $Me ask for help from one of his colleagues on the set or should he improvise with some cheap cover-up from a nearby drugstore?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Bit Player",
+      "description": "Your hard work has paid off, and now they're actually letting you say a few lines. Just remember: don't look at the camera, don't wave to your Mom, and keep the spinach out of your front teeth.",
+      "pay": 714,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 2
+            },
+            "text": "$Me screws up his courage and approaches the director, who is engaged in an argument with her producer over how much the scene is costing. Despite her bad mood, the director listens as $Me suggests some script changes. To $Me's complete surprise, she seems impressed, and agrees to make the changes. The scene is so much better that the director continues to ask $Me's opinion throughout the rest of the shoot. $Me gains $Local:0 $SkillName:1 $WordPoints:0 due to improved status."
+          },
+          "a_bad": {
+            "money": -1000,
+            "job_level": -3,
+            "text": "With his heart in his throat, $Me creeps towards the director, who is in a shouting match with the screenwriter. $Me quietly interrupts, and begins to stammer his ideas for change, with the director's eyes boring holes into him. It's not more than a minute, though, before the screenwriter goes ballistic, ranting and raving about how everyone wants to destroy him and his perfect script. For his big mouth, $Me is booted off the set and fined $$Money:0:1 for breach of contract."
+          },
+          "b_good": {
+            "money": 10000,
+            "text": "Despite the script problems, $Me is determined to do his best and not make waves, and gives it all he's got. His energy brings out the best in his colleagues as well, and all of a sudden the scene seems to be working for everyone! The cast ends up delivering a stellar performance and the director gives a special nod to $Me. As a result of his success, $Me's agent is able to negotiate a bonus of $$Money:0:1 on his next contract."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Against his better judgement, $Me stands up in front of the camera and delivers those horrible lines, but his heart's not in it. Not only do $Me and the cast give a lukewarm performance, but the director looks like she'd like to just kill herself. Later, $Me realizes his instinct was right: the film is a dog. He can't get a gig to save his life, and his agent won't return his calls. Looks like $Me is out of a job."
+          }
+        },
+        "choice_a": "Offer Suggestions",
+        "choice_b": "Keep Quiet",
+        "prompt": "Reading his script, $Me realizes it's a total stinker. Even though he's just a bit player, he still has his standards, and $Me finds a few places where he thinks the script could be substantially improved. Should $Me bring  his suggestions to the director or should he just keep quiet and do the scene as written?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Commercial Actor",
+      "description": "Hawking dish soap, cell phones and fast food might not be Hamlet, but it sure is starting to bring home the bacon. Best of all, your face is starting to become familiar to a wide audience. Try if you can, though, to pick the right products to represent: no one wants to be remembered as the Toilet Paper Guy.",
+      "title_female": "Commercial Actress",
+      "description_female": "Hawking dish soap, cell phones and fast food might not be Hamlet, but it sure is starting to bring home the bacon. Best of all, your face is starting to become familiar to a wide audience. Try if you can, though, to pick the right products to represent: no one wants to be remembered as the Toilet Paper Gal.",
+      "pay": 861,
+      "start_hour": 8,
+      "hours_per_day": 9,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "charisma": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            }
+          }
+        },
+        "choice_a": "Level 4",
+        "choice_b": "Commercial Actor",
+        "prompt": "This level 4 of Showbiz has no chance cards."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6EBE0635",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Cartoon Voice",
+      "description": "Finally, a chance to play a real character. Except that your character isn't real, and your audience is more likely to be lying on the living room carpet than sitting in the plush seats. No matter how stupid you're being paid to sound, at least you're saving a fortune on wardrobe!",
+      "pay": 1008,
+      "start_hour": 13,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "charisma": 4,
+        "creativity": 2,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me creeps down to the local grocery for the ingredients to make the remedy and spends all morning mixing it up. It smells awful, but, miraculously, his voice returns as soon as the slimy goop slides down his raw throat. $Me delivers a great performance, the film is a smash and it lands him a Supporting Actor job in a new summer romantic comedy."
+          },
+          "a_bad": {
+            "money": -1008,
+            "text": "$Me mixes up the witch's brew and gulps it down, almost fainting from the horrible smell. Despite its noxious taste, however, the stuff actually works. For a while. Halfway through the shoot, the remedy suddenly wears off, and $Me not only returns to his horrible croaking, but also breaks out into itchy hives. $Me's understudy has to take over until his throat clears up, and he loses a day's wages."
+          },
+          "b_good": {
+            "money": 4000,
+            "text": "The ingredients for Aunt Petunia's remedy all sound awful, and anyway, $Me is too sick to go get them. Sadly, he calls the casting director to let her know she better get someone else for the job. $Me is stunned, however, when the director thinks $Me's terrible voice makes him an even better fit for the film's villain. $Me gets a bonus of $$Money:0:1 for the new part, and now has to figure out how to keep the laryngitis."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me calls in to report his unfortunate condition, and gets a nasty shock. The Casting Director sympathizes, but the recording session has to start today, and if $Me can't make it in, they will have to go with the understudy for the whole job. $Me gets an instant reputation for being unreliable and gets sent back to being a Commercial Actor, hawking laundry soap and bathroom tissue."
+          }
+        },
+        "choice_a": "Take Remedy",
+        "choice_b": "Call In Sick",
+        "prompt": "$Me wakes up on the morning of the first day of recording with a terrible case of laryngitis, sounding like a croaking frog on its deathbed. $Me's agent insists that her Aunt Petunia's special throat remedy will get him sounding right as rain in a jiffy. Should $Me take the remedy, or instead call in sick to the casting director ?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x0CCFA643",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Supporting Player",
+      "description": "You're finally starting to break into the big time, and your name now appears somewhere at the beginning of the picture instead of at the end near \"Animal Wrangler\" and \"Key Grip\". Keep a cool head, don't upstage your star and you'll be on your way to stardom in a flash.\n",
+      "description_female": "You're finally starting to break into the big time, and your name now appears somewhere at the beginning of the picture instead of at the end near \"Animal Wrangler\" and \"Key Grip\". Keep a cool head, don't upstage your star and you'll be on your way to stardom in a flash.",
+      "pay": 1155,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 5,
+        "charisma": 5,
+        "creativity": 3,
+        "logic": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "level 6",
+        "choice_b": "supporting player",
+        "prompt": ""
+      }
+    },
+    {
+      "title": "Broadway Star",
+      "description": "Nothing gives a rising star's career a boost like headlining on Broadway! Just make sure you really strut your stuff in those musical numbers. You never know how many shows you've got left before today's boffo box office blowout hit turns into yesterday's news.",
+      "pay": 1312,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "body": 7,
+        "charisma": 6,
+        "creativity": 4,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 2
+            },
+            "text": "$Me decides that a success with the script could lead to some really big things. Some conferences with the writer, a few critical plot changes, and a new dance number he works out do wonders: the play is a smash hit and $Me and the cast are set for an extended run to standing-room-only audiences. $Me receives a heap of award nominations and gains $Local:0 $SkillName:1 $WordPoints:0 from all the accolades."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "Thinking that a few changes here and there could make a success of the limp script, $Me takes the part. Immediately, however, things turn sour as Mr. Sledgewick-Hargully resists any changes to his precious script. $Me realizes he should have steered clear of this turkey.  The show closes on opening night, and $Me is persona non grata on any stage. The only place he can get a job is where people can't see his face, so he demotes himself back to Cartoon Voice Actor."
+          },
+          "b_good": {
+            "money": 50,
+            "text": "$Me apologetically turns down the part, citing a previous committment. Very quickly, he sees that his instincts turned out to be correct, as the play closes on opening night to scathing reviews. Meanwhile, $Me was free to take the lead role in a production of \"Hamlet\" that is packing them in. His contract awards him $$Money:0:1 for his part in the huge success. "
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me politely declines to join the show, but then is horrified as the play goes on without him to become the biggest hit of the year, winning awards and making a major star out of the nobody who ended up taking the part. $Me falls into a deep depression, losing $Local:0 $SkillName:1$WordPoints:0."
+          }
+        },
+        "choice_a": "Take the Part",
+        "choice_b": "Pass on the Part",
+        "prompt": "Everyone's raving about playwright Eustace G. Sledgewick-Hargully, but the latest script of his $Me has been sent doesn't seem as strong as all the others. Should $Me take the part and trust his skills as a performer to punch it up, or should he pass it up and wait for a better role to come along?\n"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Leading Man",
+      "description": "You're making three films a year, you're deluged with scripts and you just got voted \"Sexiest Man Alive\" by three different tabloids. Try to keep your eye on your job amidst all this acclaim, since one bad picture is all it takes to bump you onto late night infomercials . . . ",
+      "title_female": "Leading Lady",
+      "description_female": "You're making three films a year, you're deluged with scripts and you just got voted \"Sexiest Woman Alive\" by three different tabloids. Try to keep your eye on your job amidst all this acclaim, since one bad picture is all it takes to bump you onto late night infomercials . . . ",
+      "pay": 2205,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 9,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "body": 10,
+        "charisma": 7,
+        "creativity": 5,
+        "logic": 4
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 120,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu"
+      ],
+      "chance_card": {
+        "choice_a": "Show Biz level 8",
+        "choice_b": "has no chance",
+        "prompt": "",
+        "outcomes": {
+          "a_good": {
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. The move goes well, and in only a few hours the players are able to move the piano into its new room up 4 flights of stairs. $Me earns 3 logic and 2 charisma skill points."
+          },
+          "a_bad": {
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. But one of the rookies slips on the 3rd flight of stairs and does, in fact, drop the piano. The quickly accelerating baby grand smashes the hand of one of the players, lands on the ankle of another, and causes a third to sprain a groin muscle before it reaches the landing and plummets 3 floors to its eventual doom. Due to his mishandling of players and the piano, $Me is relieved of duty. $Me's been fired."
+          },
+          "b_good": {
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. Both the player and the team's management are so impressed with $Me's handling of the situation that he is promoted to Coach, and management reimburses him for the cost of the movers."
+          },
+          "b_bad": {
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. The movers succeed in getting the piano up the three flights of stairs, but in the process they break two windows, a knoll post, and a father time clock. $Me has to cover the cost, and at the end of the day he's out §12,000."
+          }
+        }
+      }
+    },
+    {
+      "title": "Blockbuster Director",
+      "description": "Now you've got your chance behind the camera, and it's all in your hands. Try to keep in mind what it was like when you were in front of that camera as you coax the best out of your actors, and try not to think about how many millions you'll cost your bosses if you screw it up. No pressure.",
+      "pay": 3051,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 11,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "body": 10,
+        "charisma": 9,
+        "creativity": 7,
+        "logic": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 144,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "Brick Strikeman turns out to be just as talented as he is handsome, and the film soars to the top of the box office charts, with people lining up around the block to watch Strikeman's muscular charm and witty banter.  More offers to direct come pouring in to $Me's office, and his studio shows its appreciation with a retainer bonus of $$Money:0:1."
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$Me gives Strikeman the part and disaster strikes immediately as it is discovered that Strikeman passes out from bright lights.  Not only are shooting delays costing a fortune, but the leading man finally walks off the set in a huff sending production into a tailspin. Frantic over the spreading disaster, the studio yanks $Me off the picture, and replaces him with the studio chief's film student nephew.  $Me ends up having to take work as a Supporting Player in a daytime drama."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me decides to direct and star at the same time, and nearly kills himself doing it. Script readings, directing fellow actors, negotiating with producers and editors, all of it takes its toll. Nonetheless, the gamble pays off and the film is an instant and phenomenal success, with $Me's name becoming a household word and the studio raking in hundreds of millions. There's no doubt about it: after this kind of success, $Me is an Icon."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "The strain of both starring and directing proves to be too much, and $Me begins acting erratically on the set, giving strange orders to the cast and vanishing into his trailer for hours at a time. When the film is finally done, it has cost the studio a fortune and receives such bad reviews that it bypasses thaters entirely and goes straight to video.  $Me loses $Local:0 $SkillName:1 $WordPoints:0 as a result of the disaster."
+          }
+        },
+        "choice_a": "Cast Unknown",
+        "choice_b": "Take Part",
+        "prompt": "Two weeks before shooting is to start on $Me's blockbuster action film, the leading man walks out when his trailer's fruit and cheese platter is late. The handsome but unknown Brick Strikeman's resume just landed on $Me's desk, but it's a huge risk to gamble with casting on such an expensive movie. Alternatively, $Me could also take the part himself. Should $Me take a chance on the rookie star or shoulder the burden of being both star and director?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu"
+      ]
+    },
+    {
+      "title": "Icon",
+      "description": "There's not a Sim in the world who's ever been to a movie or watched a TV that doesn't know who you are. All that's left is to frolic in your piles of cash and do the projects that you've always wanted to do while you wait for those Lifetime Achievement Awards to roll in.",
+      "description_female": "There's not a Sim in the world who's ever been to a movie or watched a TV that doesn't know who you are. All that's left is to frolic in your piles of cash and do the projects that you've always wanted to do while you wait for those Lifetime Achievement Awards to roll in. ",
+      "pay": 5022,
+      "start_hour": 16,
+      "hours_per_day": 5,
+      "family_friends": 14,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "body": 10,
+        "charisma": 10,
+        "creativity": 9,
+        "logic": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 120,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 240,
+        "social_public": 240,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x0D099B93",
+      "outfit_guid": "0xECCFA694",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "chance_card": {
+        "choice_a": "level 10",
+        "choice_b": "Showbiz ",
+        "prompt": "No chance cards on Level 10 Showbiz."
+      }
+    }
+  ]
+}

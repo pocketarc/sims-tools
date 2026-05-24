@@ -1,0 +1,615 @@
+{
+  "name": "Music",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xB2428B0C",
+  "career_reward_guid": "0x4D0D8700",
+  "career_top_memory_guid": "0xD25781C0",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Record Store Clerk",
+      "description": "It's your job to promote good music and harass customers for their poor musical tastes. Every musical genius must start somewhere.",
+      "pay": 135,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -192,
+        "comfort": -168,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 48,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 185,
+            "text": "It isn't $me's problem that somebody else has terrible taste in music, so he points the customer towards the Good Lovin' Feelings aisle and goes back to reorganizing the country music section. After some time the bell at the register rings and $me looks up to see the customer waiting with a small mountain of albums. It appears the customer is a Good Lovin' Feelings fanatic and has bought up the entire inventory. $me earns a pretty hefty commission of $185 Simoleons for his lack of effort! "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me is more concerned with keeping his job than helping people listen to quality music, so he points to the Good Lovin' Feelings aisle and goes back to organizing the country music section. $me's boss watches the whole thing transpire and storms up to $me furiously. \"How can you let that customer buy that terrible album!\" he shouts. $me doesn't really have an answer and he is lectured to on the importance of only selling good music to customers. Unfortunately for $me the lecture ends with him being fired. "
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The success of \"Love, Forever, Now and Then\" is mind-boggling to $me, an aspiring musician, and he instantly seeks to steer the customer clear of the record. Though the customer stubbornly refuses to consider another album at first, he soon sets his sights on \"Distorted Love,\" a heavy metal version of \"Love, Forever, Now and Then\" that $me loves. The customer leaves completely satisfied and $me, his rock essence appeased, settles back into reorganizing the country music section. $me earns a Charisma Skill Point. "
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me's musical conscience is screaming for justice! He leaves the country music section and begins to show the customer a great variety of music that is better, much better, than the \"Love, Forever, Now and Then\" album. However, the customer only becomes increasingly annoyed as $me shows him yet another album that isn't \"Love, Forever, Now and Then\" and finally he demands to speak to a manager. $me's boss isn't too happy to hear the customer complaint and he is fired for harassing customers."
+          }
+        },
+        "choice_a": "Sell the Album",
+        "choice_b": "Recommend Something Else",
+        "prompt": "$me is daydreaming while lazily reorganizing the country music section of the store when a man walks in and asks to buy a copy of \"Love, Forever, Now and Then\", a critically panned album that sold well amongst the masses. $me really doesn't want to sell the album to anyone, but then again, the store owner would be furious if he let his opinion ruin a sale. All eyes are on $me - should he dig up the copy of \"Love, Forever, Now and Then\" or recommend something else?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Piano Tuner",
+      "description": "A finely tuned piano is music to your ears. Keep honing your Mechanical skills -- they'll pay off in the long run for your musical career.",
+      "pay": 186,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -96,
+        "bladder": -48,
+        "energy": -120,
+        "fun": -48,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me takes pride in his work, but he also enjoys the fame and respect that comes with working alongside Arito Mippaloti. The piano is tuned to Mippaloti's specifications quickly enough and $me is allowed to sit back and watch the show. Unexpectedly, the chords emanating from the piano are strangely beautiful -- $me's tuning has revolutionarily changed the sound of the piano into something great - not bad at all! Mippaloti knows a good thing when he hears it, even if it wasn't what he expected, and he asks $me to work at his coffee shop -- $me is promoted to Coffee Shop Sound Engineer! "
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "The threat of a ruined reputation is overshadowed by the thought of working alongside Arito Mippaloti, so $me gets to work tuning the piano. The concert comes and goes with the crowd showing little interest due to the sub par sounds emanating from the stage. Mippaloti, quick to save his career, convinces one reviewer after the show that the piano wasn't tuned properly and places blame squarely on the shoulders of $me. The reviews aren't kind and $me's career suffers from Mippaloti's treachery - he is fired! "
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Tuning the piano for the Arito Mippaloti concert is a huge deal, but being paid to do it improperly just doesn't sit well with $me. Mippaloti is furious to see his request denied, but he has great respect for $me's integrity and agrees to let him tune his piano properly. The ensuing concert is fantastic and the fans are once against stunned by Mippaloti's brilliant performance. Meanwhile, $me's name is being passed around the musical circles as someone whose integrity and skill is without question! $me earns a Logic Skill Point. "
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me is confident his integrity will take him further than a quick job with Mippaloti, so he declines the job and returns to his daily tuning duties. Mippaloti does not like having his offer refused and he sends his cronies off at once to make short work of $me's reputation. By the afternoon, $me cannot find a job anywhere and nobody will let him near their piano. $me's boss isn't pleased and she demotes him back to Record Store Clerk until Mippaloti cools off. "
+          }
+        },
+        "choice_a": "Tune the Piano",
+        "choice_b": "Decline the Job",
+        "prompt": "$me finishes tuning a piano to perfection when his cell phone rings - the Sim City concert hall is in need of an expert piano tuner to tweak their classic grand piano for the concert of the world renowned tenor, Arito Mippaloti. As always, special considerations must be taken into account. Mippaloti demands the piano be improperly tuned to make his voice sound better in comparison. The task is simple enough for $me, but could damage his reputation in the long run. Should $me tune away or is it time to say arrivederci?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Coffee Shop Sound Engineer",
+      "description": "Customers sipping hot java need great tunes to soothe their souls -- it's your job to engineer the music so that it plays just perfectly. ",
+      "pay": 223,
+      "start_hour": 13,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": 96,
+        "comfort": -168,
+        "hygiene": -168,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -48,
+        "social_public": 48,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me knows he messed up by letting others borrow the amplifier, so he heads to the local music store and buys an amp to replace the broken one. Things get a little complicated when the coffee shop owner pulls up behind $me in line - she knows $me isn't paid enough to afford an amp for himself and she demands an explanation. $me comes clean and his boss, impressed with his honesty, decides to cover the cost of the amp and invites $me to apply his honesty as a Summer Camp Music Teacher -- $me is promoted! "
+          },
+          "a_bad": {
+            "money": -850,
+            "text": "$me heads to the store to buy a new amp for the coffee shop. Later that afternoon with the new amp safely in place in the storage room, $me's boss, thinking the amp is still the old amp, throws it away and replaces it with yet another amp. A victim of unfortunate timing and taking care of things himself, $me is forced to pay $850 Simoleons to cover the cost of the new amp sitting in the garbage. "
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me feels bad about not buying a new amplifier for the coffee shop, but he doesn't make enough money to replace it. A few hours pass without incident until the coffee shop owner enters the storage room and finds the broken amp. $me braces for anger and accusations, but the supervisor merely shrugs, takes the amp out to the garbage, and orders a new one on the phone. $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me cycles through the mental list of options and ultimately decides to just put the broken amp in the storage room and hope for the best. Most of the day passes without incident until the coffee shop owner announces a surprise inventory assessment to appease the company accountants. $me has little choice but to explain the broken amp when the inspection comes across it. $me's boss is furious with him for not telling anyone about the busted amp and she fires him for dishonesty! "
+          }
+        },
+        "choice_a": "Buy a New Amp",
+        "choice_b": "Look the Other Way",
+        "prompt": "$me let some of his co-workers borrow the Coffee Shop's sound equipment for their rock concert at a local club. Unfortunately, they blew out one of the more expensive amplifiers and don't have the money to replace it. The amplifier is $me's responsibility and there are only a few options. $me could simply replace the amp on his own, or put it in storage and hope nobody notices."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Summer Camp Music Teacher",
+      "description": "A lover of campfire tunes and camaraderie, you are the leader of the campground's music class. Keep your Charisma and Creativity high to maintain a strong level of camp memories!",
+      "pay": 335,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 20,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -24,
+        "comfort": -96,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 48,
+        "social_public": 168,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The camp director runs the show, but $me is the music teacher on the ground floor and he wants his campers to sing \"Don't Step on My Smore\". As it turns out, the song is not only remembered by the parents, it's a beloved part of their childhood. Just as the camp director leaves her seat to stop the song, the entire audience stands to join in with the campers. It's a very powerful moment and even the bitter camp director is inclined to stand back and enjoy the memories. $me earns a Charisma Skill Point! "
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "$me doesn't like to rock the boat, but the parents expect their children to sing \"Don't Step on My Smore\" at the camper music showcase. The camp director is clearly displeased when the children start singing the song, but not nearly as displeased as the parents who've grown to hate the song after hearing it every summer of their life. Parents start booing their children and the campground erupts into a heart wrenching, emotional scene. The camp director pulls $me aside at the end of the showcase and tells him she will not tolerate people ignoring her wishes -- $me is fired! "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me isn't about to go against the wishes of the camp director, even if he would rather play \"Don't Step on My Smore\". As much as he hates to admit it, the camp director is right about \"Bunks are for Skunks\". The parents love the new song and it becomes an instant campground classic. At the end of the showcase, the camp director approaches $me and thanks him for singing the new song. She also tells $me that she has some contacts in the industry looking for individuals with sound judgment -- $me is promoted to Battle of the Bands Judge! "
+          },
+          "b_bad": {
+            "job_level": -4,
+            "text": "$me feels \"Don't Step on My Smore\" is a better song than \"Bunks are for Skunks,\" but he isn't about to argue with the camp director. The showcase goes well until the last song. The parents expected to hear \"Don't Step on My Smore\", but $me played \"Bunks are for Skunks\" instead. Parents begin demanding a full refund, because their children didn't learn to sing \"Don't Step on My Smore\". $me tries to explain the situation, but the camp director cuts him off and tells the crowd that $me didn't want to sing \"Don't Step on My Smore\". The crowd is shocked and they demand $me be removed -- $me is fired!"
+          }
+        },
+        "choice_a": "\"Don't Step on My Smore\"",
+        "choice_b": "\"Bunks are for Skunks\"",
+        "prompt": "One of the camp sessions is drawing to a close, which means it's time for the traditional camper music showcase performance for the parents. Most of the program is filled up, but there's still one more hole in the schedule that needs to be plugged with something. $me really likes the campfire classic \"Don't Step on my Smore\", but the camp director is dropping not-so-subtle hints that she would like to hear something a bit more contemporary like \"Bunks are for Skunks\". The program fliers need to go to the printers and $me must make a decision! "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x7260F460",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Battle of the Bands Judge",
+      "description": "Musicians come from near and far to show off their stuff, and it's you who decides who goes on to record greatness, and who goes back to the garage.",
+      "pay": 452,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "charisma": 2,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 192,
+        "social_family": 24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 2000,
+            "text": "$me can't stop smiling from The Green Rhinos' stage antics and if he hums it just right, their hit single actually sounds pretty good. The other judges agree with $me and The Green Rhinos sweep the rest of the competition. The crowd goes wild and the Rhinos take the stage once more for a killer encore. At the end of the show, the venue owners pull $me aside and thank him for picking the Rhinos - the encore caused people to stay at the show longer than expected and concession stand sales went through the roof. The owners decide to show their appreciation with a check for $2000 Simoleons! "
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "Talent is important, but the love of the crowd outweighs it every time. $me votes for The Green Rhinos, much to the dismay of the other judges on the panel. $me tries to convince the other judges by pointing out the adoring fans, but they shoot him down and say talent should override everything. Unable to convince the other judges to vote for the Rhinos, $me is forced to vote for The Macho Rockers and the crowd is furious! It won't be easy for $me to get out of there! $me loses a Charisma Skill Point. "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Not only do The Macho Rockers have a killer sound, but they have an awesome band name that $me really digs. Though the crowd clearly favors The Green Rhinos, $me wants to reward talent and the other judges feel the same. Thankfully, the crowd is okay with the ruling. Just before heading home, one of the judges pulls $me aside and praises him for his knack for spotting great talent. The judge puts a word in with a friend of his and $me is promoted to Roadie!"
+          },
+          "b_bad": {
+            "job_level": -5,
+            "text": "$me decides to side with talent over popularity, a crucial mistake in the music business. A few of the other judges disagree with $me, but not enough to overturn a vote in favor of The Macho Rockers. The crowd is really unhappy with the ruling and the local record company, unhappy that they must sign a record deal with The Macho Rockers instead of The Green Rhinos, cancels all future Battle of the Bands competitions -- $me is fired! "
+          }
+        },
+        "choice_a": "The Green Rhinos",
+        "choice_b": "The Macho Rockers",
+        "prompt": "$me has just finished watching the final band's performance and the time to vote has arrived. Two bands stand out as the best choices to $me, though assigning his vote to one of them isn't so simple. The Green Rhinos, a popular local band, have ridiculously good stage presence but virtually zero talent. The Macho Rockers, a little known band from the next town over, aren't quite as popular but they're extremely talented musicians. Who should receive $me's vote?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x3260F41C",
+      "work_days": [
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Roadie",
+      "description": "As good as the band is, they wouldn't be anywhere without a dedicated group of Roadies. Practice your Creativity a bit more and that could be you on stage.",
+      "pay": 535,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 5,
+        "charisma": 3,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -24,
+        "thirst": -72,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 48,
+        "social_public": 168,
+        "social_family": -24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me climbs into the rafters above the stage to re-fasten the dangling speaker. He moves closer to the speaker but it's just out of reach. Suddenly, the band hits a killer note and the sound waves push the speaker just one step closer to snapping. With time running out, $me jumps from the rafters, grabs the chain, swings to the other side of the rafters and re-attaches the chain. The crowd sees the whole thing and goes nuts, because they think it's all a part of the show. The band promises to write a song in $me's honor after they learn about his lifesaving antics from the show. $me earns a Mechanical Skill Point!  "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Though the others urge $me to just interrupt the concert, he refuses and says \"you can't stop the rock\" before climbing into the rafters.  While working on re-fastening the chain connected to the speaker, the lead guitarist enters the best part of his solo and distracts $me enough that he yanks on the chain. The speaker falls to the stage, luckily missing the guitarist and crushing his amp instead. Silence rips through the auditorium and all eyes are on $me. When $me climbs down from the rafters, the band's manager meets him with some harsh and unfortunate words -- $me has been demoted! "
+          },
+          "b_good": {
+            "money": 8600,
+            "text": "It's bad form to interrupt an awesome rock concert in progress, but $me knows this is the time to do it. $me runs to the sound board to kill the sound, then gets on the microphone system just in time to warn the band off the stage. The crowd is temporarily terrified, but after the roadie crew double checks the remaining equipment, the concert resumes and all is well. The guitarist is extremely relieved and he rewards $me with a bonus of $8600 Simoleons to show his thanks!"
+          },
+          "b_bad": {
+            "money": -6500,
+            "text": "$me hates the idea of killing the music, but he thinks it's the only way to prevent disaster. $me kills the sound and warns the band, but unfortunately he is too late and the speaker falls on top of the guitarist's foot. The band is furious at the roadie crew for not stopping the speaker in time and blames $me in particular for shoddy workmanship on installing the speaker. Luckily, $me is able to keep his job, though the guitarist does inform him that he must pay the $6500 Simoleon doctor's bill.  "
+          }
+        },
+        "choice_a": "Climb into the Rafters",
+        "choice_b": "Interrupt the Concert",
+        "prompt": "While the band performs on stage, $me and his coworkers take a break back stage after the exhausting work of stage set up. Suddenly a frantic voice chimes in on the walkie talkie -- one of the speakers hanging above the stage is about to break loose. To make matters worse, the lead guitarist has just begun his solo and he's standing underneath the speaker. $me can risk his life and try to re-fasten the chains holding onto the speaker, or he can interrupt the band and warn them off the stage. Time is running out!"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x3260F41C",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Studio Musician",
+      "description": "Recording artists come and go, but you're here to redefine the face of music. It's no small task and you have your work cut out for you.",
+      "pay": 1030,
+      "start_hour": 21,
+      "hours_per_day": 6,
+      "family_friends": 7,
+      "chance_card_frequency": 20,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 6,
+        "charisma": 4,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -168,
+        "energy": -192,
+        "fun": 96,
+        "social_public": 168,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me hates to break his agreement with Gato's Fury, but he just can't pass up a recording deal with Fierce Cars. The recording sessions go incredibly well and $me is really proud of his work on the songs. Fierce Cars agree with $me and they want him to open for them on tour. The offer is extended and once again, $me cannot refuse! $me is promoted to Concert Pianist!"
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -2
+            },
+            "text": "$me's recording sessions with Fierce Cars go quite well and the band agrees. Everyone is pretty sure the Fierce Cars have another colossal hit on their hands, until the first reviews start coming in - the album is a critical flop! To make things worse, $me's piano contributions are singled out in some of the reviews as some of the worst parts of the new album. Things aren't looking so good for $me's future career! $me loses two Creativity Skill Points! "
+          },
+          "b_good": {
+            "money": 15,
+            "text": "As much as $me loves the music of Fierce Cars, he agreed to play with Gato's Fury and he would rather not go back on his promise.  A few of the tracks on the album are a bit rough at first, but $me is able to experiment a bit and he and Gato's Fury manage to produce one of the most creative, inventive records of the decade. Fans and critics both agree that the album is the de facto breakout record for the band and $me is paid $15000 Simoleons from the band for a job well done!  "
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$me is a big fan of Gato's Fury and he doesn't want to cancel the contract, so he declines the offer from Fierce Cars and starts working on the new album. Things don't go too well, as the producers and band members can't agree on the sound for the album and $me is unfortunately caught in the middle. The album releases to little critical fanfare and $me is credited on the album as the one that led to the breakup of Gato's Fury. $me loses 2 Logic Skill Points. "
+          }
+        },
+        "choice_a": "Fierce Cars",
+        "choice_b": "Gato's Fury",
+        "prompt": "$me is asked by Fierce Cars, a multiple platinum selling band, to play piano on a few tracks on their upcoming album. Unfortunately, $me already agreed to work with the less popular but equally talented band Gato's Fury on their upcoming album. $me only has room on his schedule to play for one of the bands - either choice could make or break his career. Who should $me play piano for?"
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0xD260F3D9",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Concert Pianist",
+      "description": "Audiences flock to see your fingers fly over the ivory keys of the grand piano. Woo them and refine your craft to reach the next step. ",
+      "pay": 1950,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 7,
+        "charisma": 5,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -192,
+        "comfort": -96,
+        "hygiene": 48,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 144,
+        "social_family": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 2
+            },
+            "text": "$me decides to change the music just a bit to throw Luchesi off. Remarkably, Luchesi keeps pace with him and never misses a single beat. $me improvises more and more, but Luchesi never fails to hit the right note, though she is playing a bit more frantically than usual. At the end of the concert, both Luchesi and $me rise to a standing ovation the likes of which the concert hall has never seen. The improvisation of the two artists simply amazes the crowd and shows the rivals that they might be able to work together, after all. $me earns two Creativity Skill Points! "
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$me decides to be a bit mischievous and starts altering the musical piece. Luchesi is caught completely unaware and the piano diva immediately stops playing. The crowd demands an explanation and Luchesi points a finger and calls fowl play on $me. The crowd is furious, but it's the critics who are the most merciless. $me is written up in the papers as a self-serving hack and a failure as an artist. It'll be difficult booking shows in the future! $me loses two Charisma Skill Points! "
+          },
+          "b_good": {
+            "money": 32,
+            "text": "$me isn't about to be a crummy musician, so he plays the piece as it was meant to be played. The performance is flawless and Luchesi and $me really begin playing together. The audience is so in love with the duet that they demand an encore - before long, promoters from all over the country are asking for Luchesi and $me to perform in their concert halls. Money soon begins passing hand and $me isn't left out in the cold -- $me receives a cash bonus of $32000 Simoleons!"
+          },
+          "b_bad": {
+            "job_level": -8,
+            "text": "$me decides to look past the rivalry that has plagued his and Luchesi's career for so long and plays the piece correctly. Unfortunately, Luchesi hasn't matured quite as much and she begins to sabotage the duet to make $me look incompetent. The crowd soon begins booing and Luchesi points an accusatory finger at $me - everyone in the concert hall buys the lie and $me is forced to flee in shame. The concert promoters are not happy with $me's performance and they fire him immediately."
+          }
+        },
+        "choice_a": "Alter the Music",
+        "choice_b": "Play Nice",
+        "prompt": "$me is playing a concert with his long time piano rival, Francesca Luchesi. Francesca wants to perform several duets onstage with $me, and $me sees this as an opportunity to get even. $me could make subtle changes to his performance to offset the pace and mess up Francesca, or he can play along as planned and let his rival leave the concert unscathed. How will the concert proceed?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x7260F377",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Symphony Conductor",
+      "description": "With a furious flash of the conductor's baton your symphonies delight and astound. Your passion for music shows that perhaps you are destined for something more.",
+      "pay": 2100,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 9,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 7,
+        "charisma": 6,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -192,
+        "comfort": -168,
+        "hygiene": 48,
+        "bladder": -168,
+        "energy": -240,
+        "fun": 120,
+        "social_public": 144,
+        "social_family": 192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 2
+            },
+            "text": "$me values a delicate entrance over the bombastic fortissimo, so he gently swirls his arms to indicate a crescendo. The symphony complies marvelously and the crowd's breath is taken away as the final note rings true over the perfect harmonics of the concert hall. As the last instrument is lowered, $me turns about to face a standing audience throwing roses upon the director's podium - what a marvelous evening! $me receives two Creativity Skill Points! "
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me waves his hands about to signal a crescendo and the symphony immediately complies. Sadly, they start the crescendo a bit too low and the sound level is dropped below levels recognizable by human ears. The crowd begins to leave, thinking the concert is at an end. The concert promoters are not happy when complaints start rolling in and somebody needs to face the consequences. $me is demoted to Studio Musician to \"better learn the execution of the crescendo\". "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me led the orchestra to begin strong, so he thinks it's only best to finish strong. With an epic surge of upper body movement, the symphony is conducted into the Fortissimo ending. The crowd, not expecting such a vibrant surge of energy, immediately stands to cheer before the music even finishes. The International Panel of Musical Performance convenes to analyze $me's performance and the only result is that he should be a Rock God -- $me is promoted! "
+          },
+          "b_bad": {
+            "money": -18,
+            "text": "$me wants to wow the crowd, so he conducts the symphony into the fortissimo ending. Much to the crowd's dismay, $me was never told that the sound levels of the concert hall were tweaked to project the maximum volume. The fortissimo ending causes ear damage for the majority of the crowd and the first law suits hit the stage before the final note is played. Luckily, $me has a good lawyer and he is only forced to pay a $18000 Simoleon fine.  "
+          }
+        },
+        "choice_a": "Crescendo",
+        "choice_b": "Fortissimo",
+        "prompt": "$me isn't sure how to proceed with his final concert piece. The piece, A Bombastic Overture in D Major, has an ending that must be carried out flawlessly, or not at all! $me is confident there are only two ways to conduct the symphony leading to the final note. The obvious first choice is to use a slight crescendo to gently lead the symphony into the fantastic final note. $me could also conduct a strong fortissimo entrance - begin loud, and finish that way. $me must wow the audience - will it be with a crescendo or fortissimo? "
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x5260F2CD",
+      "work_days": [
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Rock God",
+      "description": "Nobody before has rocked as hard, played as many solos, or dived into crowds of adoring fans quite like you. You rock in everything you do. You are the music.",
+      "pay": 2830,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 11,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 7,
+        "charisma": 8,
+        "creativity": 9
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -144,
+        "comfort": -192,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 192,
+        "social_public": 192,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 48,
+            "text": "$me is a Rock God - he fears no adoring fan. $me starts back at the drum set to get a full running start and rockets at full speed into the crowd. The fans catch him and begin pushing him atop their arms all over the stadium in what soon turns into the greatest crowd surfing ever seen on the planet. Every rock magazine heralds $me as the beginning and end of rock and concert promoters immediately start paying serious cash to reserve a $me concert -- $me receives $48000 Simoleons! "
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$me believes there is nothing to fear from the crowd, so he gets a running start and rockets full tilt into the crowd. However, the crowd wasn't actually yelling stage dive and nobody manages to catch $me. On his way to the emergency clinic behind the stage, $me is informed that the crowd was actually yelling the name Dave Mide - the bass player for $me's band. Less popular than the bass player, the band's manager decides that $me should take a step back and practice a bit more -- $me has been demoted to Studio Musician! "
+          },
+          "b_good": {
+            "money": 36,
+            "text": "$me is a bit worried about the uncertainties of a stage dive, so he instead rips into an incredible new guitar solo the likes of which the crowd has never seen. Everyone in the audience soon forgets about the stage dive request. Indeed, nobody has ever really experienced the full, raw power of a $me solo and the words \"stage dive\" are now known as the international call for a $me solo. Many rock bands around the world want to learn the power $me wields and his manager hands $me $36000 Simoleons in rock solo consulting fees! "
+          },
+          "b_bad": {
+            "job_level": -10,
+            "text": "$me decides to kick it into high gear with yet another ridiculously awesome solo, but the crowd, apparently soloed out, doesn't accept the new jams with glee. Instead, people begin filing out of the auditorium chanting the words \"$me is a coward\". Word soon gets around that $me the Rock God is afraid to stage dive and venues around the world immediately begin canceling show dates. $me tries to smooth things over with an encore, but $me's manager meets him at the end of the show to inform him he is fired.  "
+          }
+        },
+        "choice_a": "Stage Dive",
+        "choice_b": "Killer Solo",
+        "prompt": "$me is using his incredible musical powers to rock harder than ever before when the crowd demands a stage dive from their favorite Rock God. $me would love to perform the stage dive, but he has heard some pretty bad things about Rock Gods that leapt off the stage, never to be heard from again. Should $me leap off the stage into the loving embrace of the crowd, or appease them from the stage with another killer solo?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x7260F192",
+      "work_days": [
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

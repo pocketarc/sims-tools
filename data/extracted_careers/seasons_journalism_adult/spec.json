@@ -1,0 +1,616 @@
+{
+  "name": "Journalism",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x7240D944",
+  "career_reward_guid": "0x4CE39C00",
+  "career_top_memory_guid": "0x525781A9",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Yearbook Club Supervisor",
+      "description": "Pictures need to be in the right place and names properly aligned. It's a lot of busy work, but every journalist starts somewhere.",
+      "pay": 115,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -168,
+        "energy": -96,
+        "fun": -48,
+        "social_public": 96,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 175,
+            "text": "$me isn't about to face the principal's wrath, so he picks up the phone and recalls the yearbook from the publisher. While waiting for the publisher to email the files over, $me looks over his versions of the yearbook and notices something odd - the principal's picture is normal, not replaced with the toilet. $me calls the publisher and they admit to swapping out the photos as a joke. $me brings the school district's legal advisors into the fray and within minutes the publisher agrees to pay for the entire yearbook printing, which leaves enough money in the school budget for the principal to award $me a bonus of $175 Simoleons! "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me places a call to the publisher and recalls the yearbook, then proceeds to phone the principal to ask for a bit more money from the school district's budget. After explaining the situation, the principal is livid - he doesn't care about the picture, because in his words he's \"not some silly child\". The money spent to recall and re-edit the yearbook will cost the district a bit too much and some jobs will need to be eliminated. $me is fired! "
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me knows the school district cannot afford a yearbook recall, so he takes a chance and tells the publisher to move ahead with the printing. Knowing it's probably best not to leave things to chance, $me also calls the principal and tells him about the unfortunate error. The principal is a bit annoyed at first, but he ultimately comes around when $me makes a normally lame joke about toilets and flushing. Before the phone call ends, the principal thanks $me for making the difficult decision to save the school district money, even at the chance of losing his job. $me earns a Charisma Skill Point."
+          },
+          "b_bad": {
+            "money": -185,
+            "text": "$me assumes the principal would rather the school stay within budget than have his picture appear correctly in the yearbook, so he calls the publisher and tells them to proceed with the printing. The publisher, not eager to be blamed for the picture swap, calls the principal up as well and explains the situation from their perspective. The principal isn't pleased at all. He calls $me into his office and orders him to recall the yearbook at his own personal expense. $me pays $185 Simoleons for the yearbook reprint! "
+          }
+        },
+        "choice_a": "Recall the Yearbook",
+        "choice_b": "Leave it in",
+        "prompt": "$me is just about to sign off on this year's yearbook for final printing when one of the editors makes a startling discovery - somebody replaced the principal's picture with an image of a toilet. The joke could cost $me his job and all the students could face serious detention time. On the other hand, the yearbook is already over budget and the principal may find it funny, especially in light of the money that would be saved. Should $me recall the yearbook to edit the image, or let it remain and hope for the best? "
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Blog Writer",
+      "description": "The internet is a vast place just screaming for writers to come forth and write about everything on their minds. With a little creativity you can go far.",
+      "pay": 228,
+      "start_hour": 13,
+      "hours_per_day": 5,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -168,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 168,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me isn't sure what to do, until one of his favorite companies - the Lazy Beans Bean Bag Company - sends him an email asking for ad space. $me has written numerous articles about the importance of a good bean bag, so he knows having ads for Lazy Beans is completely appropriate. Readers totally agree - the ads start bringing in a great deal of money and the message boards contain very few complaints. Banner ads are a big win! $me earns a Creativity Skill Point."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me figures banner ads will bring in the most money for the least effort, so he posts a link on the site asking for potential advertisers. No businesses email the Blog, but complaints from readers begin flooding in. In fact, readers are not only complaining, but they are offering alternatives, most notably t-shirt sales. The owners of the blogging service aren't too pleased with $me's controversial decision and the staff decides it would be best if he went elsewhere -- $me is fired!  "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has a few great t-shirt ideas floating around in his head and he makes the decision to begin selling t-shirts. The readers react more than favorably and the initial number offered on the site sell out before $me can even order them from the manufacturer. In fact, $me believes t-shirt sales will continue so well, that he may be able to get his own website. A consortium of online writers agree and they ask $me to join them -- $me is promoted to Internet Movie Critic! "
+          },
+          "b_bad": {
+            "money": -254,
+            "text": "$me proposes t-shirt sales as a way to cover the cost of site maintenance, but the idea isn't too popular. Apparently, one of the other bloggers already sells t-shirts on her own website and she isn't too keen on the idea of a new competitor. Furthermore, the hassles of t-shirt sales go above and beyond the time $me was willing to spend. Until $me is able to come up with a better option, the blogging service firmly requests $me pay $254 Simoleons to cover the cost of the blog's hosting."
+          }
+        },
+        "choice_a": "Host Banner Ads",
+        "choice_b": "Sell T-Shirts",
+        "prompt": "$me's Blog is starting to get a decent amount of website traffic, which means site maintenance costs are going up. There are two ways to cover the costs: $me can begin using banner ads on the site, or he can begin selling t-shirts. Both options have proven to be successful, though banner ads may anger the readers, and t-shirt sales can be a bit of a hassle. What should $me do to cover the website costs?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Internet Movie Critic",
+      "description": "Perks like free movie passes and buttered popcorn make the business of reviewing films -- both good and bad ones -- a nice gig. ",
+      "pay": 287,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": 48,
+        "thirst": 24,
+        "comfort": 72,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -240,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me loves free movie passes, but the continued success of the site, bolstered by honest reviews, is what he values most. As soon as the review is posted the advertising firm calls to demand the removal of the review from the website. $me refuses to back down and they threaten to stop sending movie passes. The advertising firm realizes $me is serious, and they rescind their threat - they need $me to keep writing reviews for his readers, even at the risk of the occasional bad one. It's a big win for $me! $me earns a Creativity Skill Point."
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me posts his negative review and, surprisingly enough, complaints begin filing in from the readers. Many of them saw the movie as well and they think $me is not only being entirely too harsh, but is probably just writing the negative review to be negative for once. Unable to persuade the readers otherwise on the message boards, $me is left with nothing to do but sit back and sulk at his desk. $me loses a Creativity Skill Point. "
+          },
+          "b_good": {
+            "money": 325,
+            "text": "$me figures it's best to keep the advertising firm happy, and besides, it isn't like a positive review for a bad movie will end the world. Quite the opposite happens, in fact. The movie has record breaking day one sales - it's the bad movie turned blockbuster hit of the summer - and $me wrote one of the only positive reviews. Readers flock to his site to read the review and website traffic increases exponentially. The increase in site traffic causes ad revenue to increase as well and $me heads home with a bonus of $325 Simoleons! "
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me posts the positive review of the movie and his worst fears come to life. 99% of film reviewers panned the film. To make matters worse, the advertising firm that gave $me the tickets publicly apologized for promoting the film, cancelled their television ads, and warned citizens not to watch the movie. Unfortunately, this leaves $me in a very, very small minority and he is discredited as a worthy film critic --- $me is fired! "
+          }
+        },
+        "choice_a": "Write an Honest Review",
+        "choice_b": "Write a Positive Review",
+        "prompt": "$me has just seen one of the worst films in years and it's time to write the review. Unfortunately, the advertising company that gives him the free press movie tickets doesn't look too favorably upon those who write scathing reviews. If $me writes an honest review, the tickets may stop coming. Then again, if he writes an extremely positive review, his readers may stop coming. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Fact Checker",
+      "description": "Every detail and fact needs to be checked and double checked. In a world filled with lawsuits and libel, you're the paper's last line of factual defense!",
+      "pay": 385,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 2,
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -120,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -48,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me thinks it's best if the facts concerning Reely, a somewhat famous actor, are correct. It turns out that the internet site $me read about Reely was actually correct - who would have known? $me swaps out the information so that it's accurate and sends in the manuscript with his comments. The editors in charge are quite impressed with $me's machine-like attention to detail and facts and they decide to promote him to Obituary Writer! "
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me has to know if his memory is correct so he dives headfirst into the fact sheets regarding Hector Reely. After an hour or two of searching, $me finds nothing to contradict what's stated in the article - the internet was wrong! During that time, $me also forgot about his deadline and the newspaper won't be delivered to the printer on time. The editors unanimously decide $me isn't quite ready for the newspaper and he is demoted to Blog Writer! "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me is torn about the one fact, but he knows from experience that there are surely more egregious mistakes in the rest of the article. Sure enough, an entire page of facts pertaining to individuals more famous than Reely glare at $me from the paper. These are corrected, and the paper is sent off to the printers just in time to hit the deadline. $me's boss, who has been observing him work the entire time, steps forward to praise $me for ignoring the trivial facts and heading straight to the important facts - something he looks for in writers. $me is promoted to Obituary Writer! "
+          },
+          "b_bad": {
+            "job_level": -4,
+            "text": "$me decides to ignore the fact in question to move on to the rest of the paper. $me quickly breezes through the remainder of the paper without finding any errors, and without thinking, sends it to the printer before double checking the original fact. Ignoring these spare minutes is costly for $me, because the obnoxiously arrogant Reely is furious when he reads the error in the preview final draft. Reely begins to throw a tantrum, so to diffuse the situation, $me's boss informs him that he is fired! "
+          }
+        },
+        "choice_a": "Check the Fact",
+        "choice_b": "Finish Reading",
+        "prompt": "$me is finishing his final pass of the newspaper before it heads to the printer when he finds an error that may not actually be an error. The article in question says that Hector Reely finished making his first movie when he was 12, but $me could have sworn he read on the internet that Reely was really 15 when the movie was made. There's only enough time to confirm this fact, or read through the rest of the newspaper - is this fact worth checking? "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB25F60C2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Obituary Writer",
+      "description": "In time every Sim must part with the world and it's your job to honor them…or at least write something interesting. Work on your Creativity to move onto bigger beats.",
+      "description_female": "In time every Sim must part with the world and it's your job to honor them...or at least write something interesting. Work on your Creativity to move onto bigger beats.",
+      "pay": 457,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 3,
+        "charisma": 3,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": 72,
+        "hygiene": -192,
+        "bladder": -168,
+        "energy": -120,
+        "fun": -24,
+        "social_public": -48,
+        "social_family": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 450,
+            "text": "$me feels wholeheartedly that the much respected Greg Orachi deserves to have an obituary before MacGruder, a man whose scandal filled life is better detailed in a tabloid. The words in the obituary come naturally to $me, and by the time the article is finished, both families are so wowed by the power of his words that silence fills the office. $me's editors are equally wowed, so much that they decide to pay him a bonus of $450 Simoleons!"
+          },
+          "a_bad": {
+            "money": -300,
+            "text": "$me was never really a fan of MacGruder, mostly because the man really wasn't that great of an actor. The obituary write up for Orachi proceeds smoothly, until one of the senior editors walks in and tells $me to write about MacGruder instead. There isn't enough time to write about MacGruder, and now, there isn't enough to finish Orachi's obituary, leaving both families unhappy. The paper looks bad and to make amends, $me is ordered to spend $300 Simoleons of his personal money to pay a competing paper to write both obituaries."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Although Orachi has led a more distinguished and respectable life, MacGruder has led a more interesting one. $me knows quite well that interesting sells newspapers. The newspaper does a rush print job to get MacGruder's obituary on newsstands and papers fly off shelves faster than hey can be stocked. The editors of the staff are extremely pleased with the sales figures and reader reception, all thanks to $me's judgment and sound writing ability. $me earns a Creativity Skill Point. "
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me thinks it'll be fun to cover the life of the shady James MacGruder, so he begins researching the actor's life. The results of the research are not as spectacular as $me hoped - it turns out that MacGruder wasn't really shady at all, he just made himself look that way to sell movie tickets. The obituary ends up being rather unspectacular and uninteresting. In fact, many of $me's editors even said he should have made up a few things just to keep it from being so boring. $me loses a Creativity Skill Point. "
+          }
+        },
+        "choice_a": "Greg Orachi",
+        "choice_b": "James MacGruder",
+        "prompt": "The city endures two unexpected deaths in the same day. World renowned astrophysicist Greg Orachi was killed by a falling satellite. Later that day, the sleazy yet beloved actor James \"The Coach\" MacGruder finally succumbed to old age. Unfortunately for $me, there's only enough room in the paper for one obituary, and the family and fans of both Orachi and MacGruder are demanding their respective death to be honored in print. Who should $me write about?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB25F60C2",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Horoscope Writer",
+      "description": "Sims around the city read your column every day to see what their future holds. What will the day bring according to you?",
+      "pay": 668,
+      "start_hour": 10,
+      "hours_per_day": 5,
+      "family_friends": 5,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 4,
+        "charisma": 4,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -48,
+        "thirst": -96,
+        "comfort": -72,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -48,
+        "fun": 120,
+        "social_public": 192,
+        "social_family": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me wants romance to flourish, so he writes for everyone to propose to their loved ones, best friends - anyone they can find! Though a mass love epidemic does not sweep through the town, a few stories and comments make their way to the newspaper office - all of them fantastic! $me is heralded as the city's cupid and is now one of the city's preeminent writers. $me earns a Charisma Skill Point."
+          },
+          "a_bad": {
+            "money": -850,
+            "text": "Love is bold and exciting, so $me instructs his trusting readers to propose and take their relationship to the next step, or for some, immediately up the next three or four. Much to the city's dismay, love and excitement has nothing to do with alignment of the planets, and a massive pile of written complaints begin to flood into the office. $me's boss, the senior editor, orders the mess cleaned up and every letter answered with an apology. $me sits down at his desk to begin drafting the apologies, and in the meantime, is forced to spend $850 Simoleons to hire a maid to clean up the pile of letters."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 2
+            },
+            "text": "The idea of the whole city proposing too soon is a bit frightening for $me, so he decides to make up another horoscope instead, without actual scientific evidence to back it. $me words the horoscope so that, much like a fortune cookie, doesn't actually provide any real information or life direction. Strangely enough, the readers love it and the horoscope column is one of the best received ever. $me earns two Creativity Skill Points. "
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me decides to branch out from the scientific evidence to write a horoscope that isn't necessarily accurate. $me writes about a random chance for a promotion and even throws in a few details about everyone's favorite sports teams winning big. Unfortunately, readers don't look too kindly on so many random promises that don't quite add up - they want horoscopes backed by scientific evidence like planetary alignments! The editors aren't happy when they learn about $me's decision, and they unanimously agree it's best he be demoted to Internet Movie Critic."
+          }
+        },
+        "choice_a": "Tell Them to Propose",
+        "choice_b": "Make Up Something",
+        "prompt": "$me is roughly woken from a daydream at work with a startling prediction for his next horoscope - it appears that a once in a lifetime occurrence of the stars being perfectly aligned means everyone should propose marriage today. $me doesn't begin writing, because horoscope writing isn't an exact science, and if he is wrong, thousands of readers could propose before it's the right time! Should $me instruct his readers to propose, or should he make up another horoscope to play it safe? "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB25F60C2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Sports Columnist",
+      "description": "The city is full of great teams and readers want to know your take on them. Stay Charismatic and cook up a few more stories to stay on top.",
+      "pay": 874,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 7,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "cooking": 4,
+        "charisma": 6,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 168,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me figures breaking the story is the honorable thing to do, so he rushes his column through the editing process and gets it on the streets. The public is shocked to read the news and accusations begin flying left and right. Interestingly enough, the Demon Llamas are also shocked. It turns out the team's manager intended to bribe the referees to be overly harsh on the Llamas, causing them to lose. The whole conspiracy unravels and $me is recognized by the paper's editors as one heck of a journalistic sleuth -- $me is promoted to Investigatory Journalist."
+          },
+          "a_bad": {
+            "job_level": -7,
+            "text": "$me breaks the story and it hits stands. The public outcry is vicious and swift, but as it turns out, all for naught. The Demon Llamas manager is quick to speak with the press and dispel all rumors and the fans watch as the team not only competes normally in the championship game, but wins outright. $me is called a journalist hack by the public at large and his editors criticize him harshly for publishing such an unfounded rumor. Before they are finished, $me is told that he is fired! "
+          },
+          "b_good": {
+            "money": 4,
+            "text": "$me is not about to risk the anonymity of his sources - especially not when there's a large amount of Simoleons to be made. $me places a fairly large bet against the Demon Llamas and sits back to watch the game. Sure enough, the Llamas play poorly and they end up losing 45-4. The fans are saddened, but $me and a few lucky others walk away from the game with $4000 Simoleons in winnings! "
+          },
+          "b_bad": {
+            "money": -2,
+            "text": "$me places a bet against the Demon Llamas and sits back to watch the game. The game begins, and $me watches as Demon Llamas play ridiculously well. The clock winds down to just a few minutes and the Demon Llamas take the lead. Frantic, $me calls his source, only to discover the whole thing was a joke. The game ends with a Demon Llama victory and $me faces a bill of $2000 Simoleons!  "
+          }
+        },
+        "choice_a": "Break the Story",
+        "choice_b": "Bet on the Game",
+        "prompt": "An inside source tells $me the Slamball Championship being held in downtown Sim City is going to be fixed by the favored team - the Demon Llamas. $me could break the story at the risk of exposing his sources, or he could throw a few Simoleons down to bet on the outcome. Granted, $me's source may not be correct at all and the Demon Llamas will play the game to win. It's a tough decision for any Sports Columnist to make!"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB25F60C2",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Investigatory Journalist",
+      "description": "You're on the case and nothing bad will cross your desk without investigation. Blow the whistle and keep your readers informed!",
+      "pay": 1168,
+      "start_hour": 12,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "cooking": 5,
+        "charisma": 8,
+        "creativity": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -120,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 192,
+        "social_public": -72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me stands by his article and informs the Nanny's Union representative it will be published. Flustered, the nanny proceeds to argue some more with $me before being escorted out by security. The editors are pleased with $me's refusal to back down, even in the light of controversy, and they think it's time for a new assignment. $me is going to be a Magazine Editor! "
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$me doesn't like threats, so he decides to publish the article to spite the nanny representative. The article has the opposite reaction both $me and the nannies expected - families all over the city hate somebody telling them their current living practices are wrong and costly! Complaints begin flooding the office and nanny contracts around the city actually increase. $me's editors are convinced he could have conveyed the information in a more appealing manner and they feel punishment is in order -- $me is demoted to Obituary Writer! "
+          },
+          "b_good": {
+            "money": 27,
+            "text": "$me's intent wasn't to anger the noble workers about the city, so he agrees to rescind the article. Instead, both parties agree to develop an in-depth interview feature series aimed at promoting cooperation between parents, nannies, and the city to improve everyone's life. $me's editors are thrilled with the new development and they allocate a large portion of the budget to support the endeavor -- $27000 Simoleons of which goes directly to $me's pockets! "
+          },
+          "b_bad": {
+            "job_level": -8,
+            "text": "$me withdraws his article to not offend the Nanny's Union, and the representative quietly leaves. Later that day, a competing newspaper publishes an article similar to the one $me withheld, and the paper is praised for its in-depth, hard hitting and honest reporting on behalf of the citizens of the city. The editors come down hard on $me for backing down when faced with controversy. Unfortunately for $me, they decide there isn't a place at the paper for someone who does such a thing -- $me is fired! "
+          }
+        },
+        "choice_a": "Publish the Article",
+        "choice_b": "Withdraw the Article",
+        "prompt": "$me is tasked by his editors to investigate the economic advantages and disadvantages for families to hire a nanny. $me's initial research yields interesting results, most notably the conclusion that nannies are a bit less effective in child raising and more expensive in the long run. Before publishing the article, a representative of the Nanny's Union meets with $me and threatens dire consequences if the article hits news stands. $me is faced with a bit of a dilemma - should he publish the article, or withdraw it?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xB25F60C2",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Magazine Editor",
+      "description": "You're the editor in charge of the hottest magazine on the market -- if it's stylish, interesting, or worth reading about, your staff is on it.",
+      "pay": 1460,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 11,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "cooking": 5,
+        "charisma": 9,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -144,
+        "comfort": -96,
+        "hygiene": -24,
+        "bladder": -144,
+        "energy": -168,
+        "fun": 48,
+        "social_public": 168,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 34,
+            "text": "$me grabs his red pen and begins writing. After some time, the column has been properly re-worked enough to type it back up and send it off to design for formatting. The publisher happens to be in the office for a surprise inspection and he reads over the column, only to discover it isn't his niece's writing style. He storms over to his niece's office and lectures her for letting others to do her work, then praises $me for yet another fantastic piece. To sweeten the deal even more, he pays $me $34000 Simoleons -- the money his niece would have earned for writing the column!"
+          },
+          "a_bad": {
+            "job_level": -9,
+            "text": "$me starts rewriting Sally's column and after a few hours ends up with something he is satisfied with. Shortly after $me sends the piece off to the design department for formatting, Herbert O'Neill, the publisher, gives him a call. Apparently, he read $me's rewritten column while doing a walkthrough tour of the design department and he isn't pleased. Though he loves $me's revisions, he informs him that he pays him to be a Magazine Editor, not his spoiled niece's grammar servant. He's decided to wash his hands of the whole affair, which means both Sally O'Neill and $me are out of a job!  "
+          },
+          "b_good": {
+            "money": 37,
+            "text": "$me is tired of correcting Sally's screw ups, because such poor writing has no place at the magazine. Sally threatens $me with her uncle's wrath, but $me stands firm and orders the girl back in to edit her piece. It is soon clear that Sally doesn't know what she's doing and $me is forced to pull the piece from the issue and fire Sally. Sally's uncle is briefly saddened, but delighted to hear the issue has been resolved and he pays $me $37000 Simoleons as a bonus to compensate him for frustrations involving his niece."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me orders Sally O'Neill back into the office to clean up her column. The girl is not happy that her typical day by the pool was interrupted and she quickly calls her uncle. Herbert O'Neill does not like to see his niece unhappy, but he really doesn't like to see his editors forcing writers, even bad writers, to edit their own work. Herbert decides it's best $me is sent back into the field, because he isn't working out as an editor. $me is demoted to Investigatory Journalist!"
+          }
+        },
+        "choice_a": "Rewrite the Column",
+        "choice_b": "Call Sally",
+        "prompt": "One of $me's columnists, Sally O'Neill, submits a story that has a lot of potential, but is full of errors and the deadline is now.  This isn't the first time Sally has presented a sloppy column, but it's difficult to scold her - she's the publisher's niece. Should $me rewrite the column completely, or call Sally into the office to fix her own work?  "
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Media Magnate",
+      "description": "It isn't easy being the owner of countless media outlets, but the power and wealth that accompanies the responsibility is more than enough compensation.",
+      "pay": 2350,
+      "start_hour": 10,
+      "hours_per_day": 8,
+      "family_friends": 13,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "cooking": 6,
+        "charisma": 10,
+        "creativity": 9
+      },
+      "motives": {
+        "hunger": -240,
+        "thirst": -168,
+        "comfort": -168,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -240,
+        "fun": -72,
+        "social_public": 240,
+        "social_family": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 63,
+            "text": "$me favors the bold strategy of acquisitions, so he proposes a list of five great new media outlets to be purchased immediately. The board agrees, and the staff, though upset $me didn't side with them, do like the idea of working alongside these new partners. Negotiations begin immediately and $me's stock starts climbing rapidly as press outlets $me owns leak the news to the public. $me receives a stock dividend of $63000 Simoleons! "
+          },
+          "a_bad": {
+            "job_level": -10,
+            "text": "$me is scared by the notion of downsizing, so he asks the board for funds to proceed with a string of new acquisitions. The board finances the money, but $me's staff begins demanding higher salaries in protest of the decision. $me finds himself caught within a very expensive problem and after stalling for too long, the board removes him from his position -- $me has been fired! "
+          },
+          "b_good": {
+            "money": 48,
+            "text": "Several of $me's staff members propose a large list of feature stories to start writing if given the chance to focus on fewer communities. $me, impressed by the great deal of effort and fantastic ideas, gives his staff the go-ahead and he advises the board of his decision. The board isn't 100% in agreement, but they like what they see and give $me their approval. Local communities immediately feel the warm embrace of $me's media companies and ratings begin to soar across the board. This, of course, translates to profits for $me to the tune of $48000 Simoleons! "
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me wants to look out for the little Sim, so he gives his staff the go ahead on more local level stories and features. The staff lets forth a whoop of excitement, but it's cut short by the arrival of several board members. None of them look too happy, which is soon explained by the document in their hands that shows what investors think of the new downsizing initiative. Stock prices are plummeting now that $me's company is shrinking, not growing, and the board is not ready to accept the figures. They inform $me that he is to immediately step down as head of the company -- $me is demoted to Investigatory Journalist. "
+          }
+        },
+        "choice_a": "Acquire More Companies",
+        "choice_b": "Revert to Fewer Companies",
+        "prompt": "$me spins in his chair to stare at a map covering the wall, with each of his media companies denoted by a red sticker. It's decision time for $me, because the investors are demanding $me acquire more newspapers and television stations to increase profits. However, members of $me's staff disagree with this - they want fewer newspapers so they can focus on individual communities and improve profits via quality. $me needs to make a business recommendation to the board members - what should he advise?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0xB25F6141",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

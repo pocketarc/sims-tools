@@ -1,0 +1,192 @@
+{
+  "name": "Medicine",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xAC89E918",
+  "upgrades_to_guid": "0x0C7761FD",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Nursing Home Attendant",
+      "description": "Glamorous it's not, but it's a real job taking care of people in their time of need, and it's a foot in the door of the medical community. Impress the nurses with your bedside manner and see if you can't find your way into the hallowed halls of SimCity General.",
+      "pay": 65,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "$Me knows Room 146, and he knows that \"holding it\" isn't part of their vocabulary. He drags out the bedpan and assists the ailing resident, helping him as best he can—he even avoids cringing at the ensuing mess that he has to clean. The resident is so impressed with $Me's kind demeanor that a glowing compliment is passed to $Me's supervisor, who names him Employee of the Month. $Me receives a §100 prize."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "Knowing that the bathroom is a lost cause, $Me disdainfully pulls out the bedpan and tries to get the resident to use it. Unfortunately, $Me's distaste for the situation comes out a little too clearly on his face. The resident refuses to use the bedpan in $Me's presence, and demands a \"more caring\" attendant. The resident will not be rebuffed, and $Me is forced to ask someone else to deal with his resident. $Me loses 1 Charisma due to his less-than-stellar bedside manner."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me, like most Sims, has a distaste for handling bedpans, and he encourages the resident to get up and head to the bathroom. It's an arduous process—moving the portable IV stand and monitors along with the resident—but eventually they make it to the restroom. Once the resident is back in bed, he praises $Me for his patience. \"It means a lot, being treated like a normal Sim and allowed to do normal things once in a while.\" $Me leaves with a greater understanding of the resident experience, and he gains 1 Charisma skill point."
+          },
+          "b_bad": {
+            "money": -65,
+            "text": "Bedpans are horrid, and cleaning them is even worse. $Me decides that his resident will use the restroom no matter what. Despite the resident's reticence, $Me gets everything set up and half-drags the exhausted resident to the restroom. But $Me isn't fast enough—the exhausted resident can't hold it in, and urinates all over both of them. $Me's boss forces him to clean the mess by himself and docks $Me a day's pay for mistreating a resident."
+          }
+        },
+        "choice_a": "Bedpan",
+        "choice_b": "Bathroom",
+        "prompt": "$Me walks the halls of Sunny Sims Retirement Home during his shift, looking the part in his white sneakers and candy striper uniform. He hears a buzzer—and looking around, he realizes with dismay that he's being paged to room 146—known as the infamous \"Leaky Bladder\" room. Should he suggest a bedpan (which he will then have to clean) or should he try and get the resident to the bathroom in time?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Orderly",
+      "description": "The pay is certainly better than at the nursing home, but the constant flow of patients means the work of a hospital attendant is never done. Sometimes it seems as though the ambulances may never stop coming, but the lives those EMTs lead certainly seem like good ones . . .",
+      "pay": 87,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -216,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me is worried about the mother-to-be, who is obviously in pain. $Me sneaks around and finds a bed that has just been emptied, and quickly ferries the mother to the bed, slipping her chart into one of the doctor's queues. Upon closer observation, the woman is definitely in the midst of labor, and within 15 minutes of setting up a room for her, the baby is born! If $Me hadn't snagged an open bed, the poor woman might have given birth in the waiting room!  $Me is offered a promotion to Emergency Medical Technician for his compassion and quick thinking."
+          },
+          "a_bad": {
+            "money": -174,
+            "text": "$Me is determined to help this woman, and he consequently sneaks the mother into a room that was just about to be allocated to another patient in the ER. Just a few minutes later, several patients arrive in critical condition, and there is no place for them in the ER! $Me's boss discovers that he has gone behind their backs and is quite angry, since the hospital has strict policies about assigning patients to rooms. Luckily, the crisis patients are taken care of, but $Me is fined 2 days pay for his error."
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "While $Me feels for the woman, he must stick to regulation and ask the mother-to-be to wait until an obstetrician can see her. In the meantime, $Me takes special care of the woman, obtaining some painkillers and ice from the nurses to make the wait easier. In a few hours, the mother is admitted and gives birth to a healthy baby boy. $Me is praised for his competent and caring handling of the mother's situation, and gains 1 Mechanical skill point for the lessons he learned in the process."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me believes this is not a critical situation, so he errs on the side of safety and asks the woman to please wait her turn. In his haste, $Me forgot to ask about the woman's contractions, which are just about a minute apart. The mother-to-be is only sitting for a few minutes before she goes into full-blown labor, and doctors arrive only minutes before the baby is delivered on the waiting room floor. $Me is deemed too inexperienced to work the ER just yet, and is demoted to Nursing Home Attendant."
+          }
+        },
+        "choice_a": "Find a Room",
+        "choice_b": "Make Her Wait",
+        "prompt": "$Me is staffing the ER of Sim County General Hospital in the midst of flu season—they're totally swamped. Patients are waiting for hours and hours to get a room. $Me is nearly overwhelmed when a tired pregnant woman comes into the ER and begs $Me for a room and a doctor. But since she's not critically injured, $Me isn't technically allowed to let her in without waiting. Should $Me try and find the woman a room, or ask her to sit down like everyone else?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACC8EE11",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Emergency Medical Technician",
+      "description": "Entry level, low paying grunt work in a big medical lab—but a way to test your aptitude and interest in exploring a doctor's world. Taking x-rays, logging samples, preparing test results are among your duties.",
+      "pay": 125,
+      "start_hour": 19,
+      "hours_per_day": 3,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "cleaning": 2
+      },
+      "motives": {
+        "thirst": -168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "After five hours of hard labor and disinfecting, exam room 5 is the pinnacle of cleanliness. The manager of the paramedic unit notices all the hard work and asks if $Me would be able to keep an ambulance that clean. He offers to give $Me some preliminary paramedic training, and $Me gains 1 Mechanical skill point."
+          },
+          "a_bad": {
+            "money": -125,
+            "text": "Cleaning up an exam room just isn't as simple as picking up the trash like $Me does at home. Exam room 5 is still a mess hours later, and $Me hasn't done any of his assigned lab work. $Me's direct superior docks him a day's pay for his absenteeism."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "A supervisor overhears $Me's delicate handling of the exam room mess and is impressed. She says delegating authority is an important part of moving up in the medical community. $Me receives 1 charisma point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "There was a reason that $Me was asked to lend a hand with the cleanup efforts, as the custodial staff was already short-handed. The Janitor he delegated his cleanup work to did a great job, but was supposed to be dealing with the sewage leak on the 6th floor. $Me's been fired. "
+          }
+        },
+        "choice_a": "Clean Up",
+        "choice_b": "Ask Custodian",
+        "prompt": "$Mes been asked to lend a helping hand and clean up one of the examination rooms after a food fight broke out between cadets from rival military schools. The place is covered with mashed potatoes and tapioca pudding, as well as some other unidentifiable substances. $Me could spend all day disinfecting the place, or simply ask the custodial staff to handle it. "
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CC8D510",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,649 @@
+{
+  "name": "Athletic",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x2C89E95F",
+  "career_reward_guid": "0x4C2148B0",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Team Mascot",
+      "description": "A young athlete has to start somewhere—even if it's sweating inside a cartoon animal suit. A very physical grunt job with lousy pay—but at least you can watch the game from up close. Besides water, the coach also expects you to prepare the players' snacks . . . a lot of snacks.",
+      "pay": 154,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1,
+              "creativity": 1
+            },
+            "text": "$Me's days of having sticky sodas poured over his oversized cartoon head are over. He casts off the costume of Dagby Llama and dons the mantle of the mightiest mascot ever to grace a SimCity athletic field. As Limpy the Lepton, $Me has the freedom to design his own cheers and to come up with an entirely new set of pratfalls. $Me's new expanded skill set earns him 1 body and 1 creativity skill point."
+          },
+          "a_bad": {
+            "money": -150,
+            "text": "$Me attends his first game as the new Limpy the Strange Lepton: he's in fine form as he moonwalks around a popcorn vendor and drops into the splits just as the crowd yells \"charge!\" in unison with the jumbotron. But as the game wears on the crowd is steadily losing its enthusiasm. Fans have taken up chants demanding the Limpy 'Ionic Wobble' and 'Particle Accelerator,' both signature moves that not only is $Me incapable of doing, but that he'd hoped to move away from. $Me is eventually pelted with candy and soda and has to pay §150 in dry cleaning bills."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "Knowing quite well that it's the athlete who makes the mascot, and not the other way around, $Me passes up the opportunity to step into a new guise, and instead focuses his efforts on taking his own character, Dagby Llama, to new heights in the mascot world. The team's GM and pretty much the entire fan base immediately notice a change for the better, and later in the day, news of $Me's refusal to defect to a rival team is leaked to the press. The reaction from the team's public is so positive $Me earns 2 charisma points."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me immediately begins researching crowd psychology, makes plans to begin practicing with the team, and drops his giant cartoon head off at the tailors. But before he's even finished outlining his plans for mascot domination, some new guy puts on the Limpy costume and is immediately heralded as the savior of Mascot Kind. Seeing that Dagby will never emerge from Limpy's shadow, the Lower City Llamas decide to go with a marching band instead of a mascot. $Me has lost his job."
+          }
+        },
+        "choice_a": "Become Limpy",
+        "choice_b": "Steal Limelight",
+        "prompt": "The SimCity Quarks are looking to fill the over-sized shoes of their world famous mascot, Limpy the Strange Lepton, as Limpy's previous incarnation has decided to go back to medical school. $Me's been given the nod to step into the role, but with Limpy out of the way, his own character, Dagby Llama of the Lower City Llamas might be able to step into the currently vacant limelight."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CE5EA26",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Minor Leaguer",
+      "description": "Welcome to the \"Llamas,\" SimCity's minor league team. Your starting pay isn't much, and you'll have a lot of training time to deal with. Develop your body skill so you can rise through the ranks.",
+      "pay": 238,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1,
+              "charisma": 1
+            },
+            "text": "$Me heads out to the suburbs in a pick up truck with some of the other players. The piano has to go up a flight of stairs, but with a bit of ingenuity and a lot of brute force, the move goes smoothly. $Me earns 1 body and 1 charisma skill point."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "While moving the piano with a few of the other players, $Me loses his grip and stumbles on the stairs. He scrambles to regain his hold, but the piano comes crashing down. $Me sprains his back getting out of its way and loses 1 body skill point."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me tells the assistant coach that he's been experiencing back spasms and that he's so focused on the upcoming game with the Red City Hammers that he needs to get some extra therapy and some extra practice sessions in before the game. The coach agrees with his level headedness and decides to hire professional movers to move the piano. $Me earns 2 logic skill points for his quick thinking."
+          },
+          "b_bad": {
+            "money": -238,
+            "text": "$Me tells the assistant manager that he's been experiencing back spasms and that he's so focused on the upcoming game with the Red City Hammers that he needs to get some extra therapy and some extra practice sessions in before the game. The manager says if $Me's too injured to help out, then he shouldn't be playing or practicing with the team. $Me has to sit out of the next game and is fined a day's pay."
+          }
+        },
+        "choice_a": "Move Piano",
+        "choice_b": "Make Excuse",
+        "prompt": "The assistant coach has asked $Me to help move an upright piano for one of the more senior players on the team. $Me is a bit worried about overstraining himself, but the move might also be a way to get in good with the manager and some of the players. He could agree, or make up some excuse."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x0CCFA643",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Rookie",
+      "description": "Advancing into the pros, you start out with the league minimum salary, which is the highest starting pay in the neighborhood. Keep working on your body and just hope an injury doesn't slow your advancement.",
+      "pay": 322,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 2
+            },
+            "text": "$Me jogs over to pick up the knee brace, and heads off to find the player who misplaced it. He returns the brace, and the player is so thankful to have found the custom fit device that she asks him if he would like to begin daily private practices with her. $Me earns 2 body skill points due to focused training."
+          },
+          "a_bad": {
+            "money": -1000,
+            "text": "$Me picks up the specialized knee brace and heads off to find its owner, but almost immediately the starting player returns from her prescribed brace-free stretching routine to retrieve it. Unable to find it, she notifies the team's management who immediately begin a search. The brace is found in $Me's locker, who had only placed it there for safe keeping until it could be returned, but $Me is fined §1,000 for his questionable behavior."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me walks over to the specialized custom fit knee brace, makes sure no one is looking, and shoves it into his gym bag. The game begins, and the starting player heads onto the field without any knee support. Within five minutes she makes contact with two opposing players, and the crowd cringes as her knee visibly hyper-extends to an unnatural angle. $Me is given the call and is promoted to Starter."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$Me sneaks over to the knee brace and deftly stuffs it into his gym bag. He looks around to make sure no one is looking and heads to a nearby garbage bin to dispose of the specialized brace. $Me heads back to the locker room to suit up for the game, but just when it looks like he's gotten away with it, in walks the manager and the starting player holding her knee brace which appears to have become entangled with a discarded banana peel. $Me is fired on the spot."
+          }
+        },
+        "choice_a": "Return Brace",
+        "choice_b": "Hide Brace",
+        "prompt": "During warm-ups $Me notices that one of the starting players has forgotten her knee brace on the practice field. Without the brace the first stringer will surely re-injure herself: as a bench warmer $Me could make a good impression by returning the brace to her, or he could hide the brace since he'd be the next in line for her position, were she to be side-lined with an injury."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x0CCFA643",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Starter",
+      "description": "You've made it off the bench and into the starting line up. Some money's coming in, but long practices take their toll on your mood. It's essential to get your rest and keep your body in prime shape—this is your livelihood. And since you're going to be interviewed more now, work on that charisma skill so you can get noticed.",
+      "pay": 420,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 20000,
+            "text": "$Me signs up and heads off to his first commercial shoot. The marketing execs try every trick in the book to get him into some ridiculous getup or to say some ridiculous line that has nothing to do with shoes or sports, but $Me holds his ground. In the end they shoot a commercial with $Me playing ball wearing the company's shoes. It's an immediate success, and $Me earns §20,000 in royalties."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me signs the paperwork and heads off to his first commercial shoot. He meets the marketing execs and discovers that they want him to dress up as a soldier and deliver what sounds to him like an extremely sexist and possibly illegal, but definitely nonsensical speech that has absolutely nothing to do with shoes or sports. Confused, $Me does as he's told, but when the spot airs, he takes the brunt of the negative publicity and loses 1 charisma skill point."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1,
+              "logic": 1
+            },
+            "text": "$Me passes on the deal, and later hears that one of his team's all-stars signs up in his place. For the TV spot the all-star is forced to dress up as a soldier and deliver an extremely sexist and possibly illegal, but definitely nonsensical speech that has absolutely nothing to do with shoes or sports. The company goes under, taking the all-star's reputation with it. $Me emerges unscathed and earns 1 logic and 1 charisma skill point in the process."
+          },
+          "b_bad": {
+            "text": "$Me passes on the deal and holds out for a more prominent sports company to come along with a more lucrative offer. After all, what's the big deal with getting just any old sponsorship deal, right? At least 3 or 4 players out of the hundreds in the league have sponsorship contracts, so $Me should have one in no time. All he has to do is wait . . ."
+          }
+        },
+        "choice_a": "Take Deal",
+        "choice_b": "Pass on it",
+        "prompt": "A start-up athletic shoe company has asked $Me to sponsor a new line of athletic gear. $Me has gained some notoriety as of late, but sponsorship deals usually only go to all-stars and MVPs, and it does sound like a pretty good deal, even though the company is as of yet unknown."
+      },
+      "vehicle_guid": "0x0CA42373",
+      "outfit_guid": "0x0CCFA643",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "All Star",
+      "description": "You've become a household name in SimCity. You need to be comfortable speaking in front of a camera, not just playing in front of one. Improve your charisma and body and you'll be voted MVP in no time.",
+      "pay": 539,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 6,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 2,
+              "charisma": 2
+            },
+            "text": "A small squad heads off to a local community park. After stretching and running some drills, a crowd begins to form, having recognized $Me and the other popular players. Soon a pick-up game starts, involving some of the local college athletes, and in no time at all the small park is a media frenzy. The game gives $Me a chance to show off a bit and mug for the cameras. $Me earns 2 charisma and 2 body skill points."
+          },
+          "a_bad": {
+            "money": -15000,
+            "text": "A small squad heads off to a local community park. After stretching and running some drills, a crowd begins to form, having recognized $Me and the other popular players. $Me decides to organize an impromptu pick-up game to put on a show for the fans, and even decides to let a few of the local college athletes join in. A few minutes into the game one of the amateurs smashes into $Me and lands face first in the hard turf, unconscious. Without a team doctor or trainer, $Me and his teammates stand stunned. The amateur later recovers, but the lawsuit leaves $Me settling out of court for §15,000."
+          },
+          "b_good": {
+            "money": 4000,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "$Me hasn't been out to the golf course in a while, but he decides to borrow a set of clubs from a teammate and take a whack at it. On the 13th hole, a notorious par 3 with a dogleg shielding the green from the view of the tee box, his teammates organize a contest to see who can get closest to the pin. Everyone throws in §1000 and prepares to tee off.  $Me is last to go and hits a 4 iron up over the bend of the dog leg. They walk to the green and check the markings of the various balls, and $Me is the only one even on the green. $Me wins §4000 and 2 charisma skill points."
+          },
+          "b_bad": {
+            "money": -1000,
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me hasn't been out to the golf course in a while, but he decides to borrow a set of clubs from a teammate and take a whack at it. On the 13th hole, a notorious par 3 with a dogleg shielding the green from the view of the tee box, his teammates organize a contest to see who can get closest to the pin. Everyone throws in §1000 and prepares to tee off. $Me tries to hit a long draw around the dogleg with a 3 wood and ends up chunking it, and a large section of turf, into the nearby woods. His teammates all fall to the ground in hysterics, and $Me loses §1000 and 1 charisma skill point."
+          }
+        },
+        "choice_a": "Practice",
+        "choice_b": "Play Golf",
+        "prompt": "Practice has been canceled due to the large volcano that recently sprouted up beneath the visiting team's locker-room, so $Me has some free time on his hands. Some of the team has decided to hold an informal practice session, but a larger group is heading off to play the back nine at SimCity Lynx. What should $Me do?"
+      },
+      "vehicle_guid": "0x0CA42373",
+      "outfit_guid": "0xECCFA694",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "MVP",
+      "description": "You're heading through the mid-point of your career. There is a special need to work on relationship skills here and present a positive image. If the fans love you, that fills the stadium—and that fills your pay envelope. Meanwhile, family and friends (and even your house) might need attention too.",
+      "pay": 893,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 8,
+        "charisma": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 3
+            },
+            "text": "$Me throws back a few of the prescription strength cold pills and heads out to the field for warm-ups. Not only do the pills do their job, but they seem to put a bounce in his step that had been missing from his last few outings. The difference is visible to $Me's fans, as well as his teammates, and $Me earns 3 charisma skill points for his renewed athleticism."
+          },
+          "a_bad": {
+            "job_level": -6,
+            "text": "$Me throws back a couple of the prescription cold tablets and is feeling better in no time. He feels a bit light-headed, but strangely quick and agile. Midway through the game $Me shows no signs of tiring and is continuing to make spectacular play after play, until all of a sudden he 'hits the wall' and collapses in a pile of exhaustion. He's removed from the field, but a representative from the Banned Substances Committee asks to do some tests. It turns out that the cold medication $Me took, which is now off the market, contains at least 3 performance enhancing chemicals: the ensuing scandal forces $Me into early retirement. $Me has lost his job."
+          },
+          "b_good": {
+            "skills": {
+              "body": 2,
+              "charisma": 2
+            },
+            "text": "$Me steeps the packet of aromatic herbs in a mug of boiling water and, as directed, drapes a hot towel over his head to breath in the fumes. Within minutes $Me's head is clear and the tips of his fingers tingling. He makes a stunning game winning play that's featured on every news highlight reel in the Northern hemisphere, earning him 2 charisma and 2 body skill points."
+          },
+          "b_bad": {
+            "money": -893,
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me steeps the packet of aromatic herbs in a mug of boiling water and, as directed, drapes a hot towel over his head to breath in the fumes. He doesn't notice much of a change, but heads off to pre-game warm-ups. His head begins to spin and cow riding faeries begin appearing all over the field. 5 minutes into the game, $Me has already made seven errors, due to what he claims to be \"bovine interference\". The team's trainer scratches her head and recommends that $Me be removed from the line-up to undergo a psychological evaluation. $Me is fined a day's pay and loses 2 charisma skill points."
+          }
+        },
+        "choice_a": "Take Pills",
+        "choice_b": "Take Herbs",
+        "prompt": "$Me begins to feel flu-like symptoms a few hours before game time and mentions his concerns to the team's trainer. The trainer is new to the team, but explains that $Me has a few options: he could take some prescription strength cold pills the trainer has lying around, or try some herbal medication that's recently been recommended by the team's new aroma-therapist."
+      },
+      "vehicle_guid": "0x0CA42373",
+      "outfit_guid": "0xECCFA694",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Superstar",
+      "description": "Major income, you've got those commercial endorsements, and you're at the top of your game. Your body works like a well-oiled machine but it's taking longer to recover from your injuries. How long can you remain \"Number One?\" It's probably a good time to start thinking about future opportunities—you may be retiring much sooner than you think.",
+      "pay": 1190,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 10,
+        "charisma": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me heads over to the now purple faced patron, lifts her up out of her chair, wraps his arms around her gut and gives her the Heimlich; a half eaten Buffalo wing shoots out of her onto the table. The entire bar watches as the woman recovers, and $Me is featured on the 6 o'clock news, earning him the air of responsibility the team had been waiting for him to display so that they could promote him to Assistant Coach."
+          },
+          "a_bad": {
+            "money": -20,
+            "text": "$Me heads over to the now purple faced patron, lifts her up out of her chair, wraps his arms around her gut and gives her the Heimlich. But after 3 or 4 tries, the woman is still suffering. An off-duty paramedic notices the commotion and immediately diagnoses the woman as suffering from anaphylactic shock. $Me has only succeeded in aggravating the woman's condition. The paramedic is forced to do an emergency operation with a pen knife and a drinking straw in order to save the woman's life. Due to $Me's negligence, he is forced to settle out of court for §20,000."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "Ever worried about his celebrity status and the current litigious climate of SimCity, $Me informs the bar's manager that there appears to be a woman choking. The manager calls for a doctor in the house, and it turns out that the woman is actually having an allergic reaction to the peanut oil used to cook the Southwestern Chimichangas she's ordered. The woman is rushed to the hospital, and $Me is praised for his quick-thinking, earning him 2 Logic skill points."
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -2,
+              "charisma": -2
+            },
+            "text": "$Me heads off into the sea of barflies in search of the bar's manager. After five minutes of searching he has yet to find him, and opts instead to call 911. $Me returns to the patron to find that the woman has already been saved by an MVP candidate from a rival team, and to the cheers of the crowd no less. The ambulance arrives a few minutes later, and $Me is publicly chastised for his overreaction. $Me loses 2 Charisma points and 2 Mechanical skill points."
+          }
+        },
+        "choice_a": "Give Heimlich",
+        "choice_b": "Find Manager",
+        "prompt": "While eating lunch at the team's local sports pub, Pluck 'n Chuck, $Me sees a woman gesturing wildy at a table nearby as she slowly turns a ripe shade of blue. The bar is packed, and only the woman's date seems to be aware of the problem. $Me could administer the Heimlich Maneuver, or wade through the patrons to find the bar's manager."
+      },
+      "vehicle_guid": "0x0CA42373",
+      "outfit_guid": "0xECCFA694",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Assistant Coach",
+      "description": "You're retired from playing: a change both dreaded and welcome. But there's an opportunity to stay with the team you love—although this time you'll be carrying a play-book. Make sure you're still networking with friends because your relationships and charisma are going to get you further than your body skill can.",
+      "pay": 1488,
+      "start_hour": 9,
+      "hours_per_day": 5,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 10,
+        "charisma": 5
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 3
+            },
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. The move goes well, and in only a few hours the players are able to move the piano into its new room up 4 flights of stairs. $Me earns 3 logic and 2 charisma skill points."
+          },
+          "a_bad": {
+            "job_level": -8,
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. But one of the rookies slips on the 3rd flight of stairs and does, in fact, drop the piano. The quickly accelerating baby grand smashes the hand of one of the players, lands on the ankle of another, and causes a third to sprain a groin muscle before it reaches the landing and plummets 3 floors to its eventual doom. Due to his mishandling of players and the piano, $Me is relieved of duty. $Me's been fired."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. Both the player and the team's management are so impressed with $Me's handling of the situation that he is promoted to Coach, and management reimburses him for the cost of the movers."
+          },
+          "b_bad": {
+            "money": -12,
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. The movers succeed in getting the piano up the three flights of stairs, but in the process they break two windows, a knoll post, and a father time clock. $Me has to cover the cost, and at the end of the day he's out §12,000."
+          }
+        },
+        "choice_a": "Ask Rookies",
+        "choice_b": "Pay Movers",
+        "prompt": "$Me's been asked by the team's owner to arrange for a piano to be moved for one of the star players, who neither has the time, nor the inkling to do it himself. The team doesn't have a budget for these types of expenses, so $Me could ask some of the rookies to do it, or save himself the hassle and pay professional piano movers to do it."
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x6CE5E896",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Coach",
+      "description": "More prestige and a nicer paycheck, but longer work hours dealing with the media, game films, and the team's personal appearances. Thank goodness for those friends. They can help your career when you least expect it.",
+      "pay": 1750,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 10,
+        "charisma": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "$Me makes the difficult decision to cut 3 of his young players. He's sad to see them go, but quickly forgets about them when the team closes negotiations with the MVP and signs her to a 5 year deal. The publicity surrounding the acquisition is entirely positive, and $Me receives 2 charisma points and a §25,000 bonus."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -3
+            },
+            "text": "$Me cuts a small section of the team's young new talent and waits for the good word that the MVP has been signed. The word never comes. The MVP signs with a rival team, which also picks up the 3 players $Me let go. During the next game one of $Me's starting players is injured, and he's forced to play the elderly water boy nicknamed \"peg leg\", who subsequently suffers a career ending injury. $Me's mismanagement has lost him 3 charisma points."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 2
+            },
+            "text": "$Me decides that promising young players are too important to the longevity of the team's success to do without, so he calls a team meeting and informs his players that in order to avoid letting any go, and in order to acquire the MVP that everyone's been talking about, the players are going to have to endure some less than ideal travel conditions for the remainder of the season. The team agrees with his decision, and $Me earns 2 charisma and 2 logic skill points."
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1,
+              "charisma": -2
+            },
+            "text": "$Me downgrades all of his player's travel itineraries from 1st class to coach, and moves them from their king rooms at the Regal Court Plaza to \"efficiency\" suites at the EconoRoad Inn. $Me and his team miss their next away game due to a broken down bus, a splintered propeller prop, and having overslept during an electrical outage at the EconoRoad. $Me loses 2 Charisma and 1 Body skill point, but gains a crick in his back."
+          }
+        },
+        "choice_a": "Cut Players",
+        "choice_b": "Cut Expenses",
+        "prompt": "The team's owner has asked $Me to make some cuts in order to get under the league's salary cap, all so the team can acquire an MVP who's recently shown interest in playing for SimCity. $Me's team and facilities are stretched as it is, so he's not sure where to start cutting back. He's picked up some replacement players from free-agency recently, but they've been showing real promise. He could possibly cut back on team expenses like hotels, and first class flights."
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x6CE5E896",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Hall of Famer",
+      "description": "You are now a \"living legend.\" The residents of SimCity shower you with a ticker tape parade, and your number is retired. The team gives you an office and salary as their \"goodwill ambassador.\" This is as good as it gets!",
+      "pay": 3033,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 10,
+        "charisma": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "The facility's opening goes through with all the glitz and glamour of a red carpet gala. $Me is photographed with all sorts of celebrities, politicians, and eager wide-eyed 'underfinanced' youth. $Me's autobiography, \"The Buzzer Tolls for Thee\" gains renewed interest in the public's eye, and a ghost writer is contracted to write a sequel. $Me receives §50,000 under the terms of the advance deal."
+          },
+          "a_bad": {
+            "money": -50,
+            "text": "Halfway through the Mayor's dedication speech, just after the line 'a league of little is like a league of big, only smaller—but not less important . . .' the ceremony is disrupted as the local residents break through the gates and begin a barrage of angry politically motivated questions which neither the mayor, nor $Me are prepared to answer. The entire thing is turned into a travesty by the media, and a ballot to recall the Mayor from office begins circulating. Some swift charitable donations clear $Me's name in the public eye, but set him back a good §50,000."
+          },
+          "b_good": {
+            "money": 40,
+            "text": "As $Me steps to the podium to deliver what the Mayor believes will be a short congratulatory speech on behalf of the athletes of SimCity, $Me prepares his notes and launches into a socio-political diatribe outlining the gross dichotomy between what he calls SimCity's 'financed', and 'forgotten' sections. At the end of the speech, even some of the Mayor's assistants are applauding. Copies of $Me's autobiography begin selling through the roof, and $Me earns §40,000 in royalties."
+          },
+          "b_bad": {
+            "job_level": -10,
+            "text": "The Mayor introduces $Me to the small audience of media representatives and politicians. $Me clears his throat, approaches the podium, and launches into an attack of the Mayor's misuse of SimCity funds, the deplorable state of education, and the atrocity of such manipulations of the public's good will as the new little league facility. It isn't long before the crowd simply can't take it anymore and bursts out laughing. $Me's argument is replayed on every news program and late night talk show. He loses all respectability, and for a Hall of Famer that means losing his job."
+          }
+        },
+        "choice_a": "Smile Pretty",
+        "choice_b": "Make Speech",
+        "prompt": "The Mayor of SimCity has invited $Me to the opening of an expensive new little league sports utility field in an \"underfinanced\" section of SimCity. $Me can't help but wonder if the money couldn't have been better spent on a less lavish facility and on a few more school teachers. The ceremony is about to begin. $Me could cut the ribbon and smile pretty for the cameras, or take a stand for what he believes in and use the opportunity to denounce the facility as a misuse of funds and as nothing more than a ruse to placate the masses."
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

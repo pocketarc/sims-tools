@@ -1,0 +1,195 @@
+{
+  "name": "Music",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xB243BBD2",
+  "upgrades_to_guid": "0xB2428B0C",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Record Store Clerk",
+      "description": "It's your job to promote good music and harass customers for their poor musical tastes. Every musical genius must start somewhere.\r",
+      "pay": 52,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -192,
+        "comfort": -168,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 48,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 60,
+            "text": "It isn't $me's problem that somebody else has terrible taste in music, so he points the customer towards the Good Lovin' Feelings aisle and goes back to reorganizing the country music section. After some time the bell at the register rings and $me looks up to see the customer waiting with a small mountain of albums. It appears the customer is a Good Lovin' Feelings fanatic and has bought up the entire inventory. $me earns a pretty hefty commission of $60 Simoleons for his lack of effort!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me is more concerned with keeping his job than helping people listen to quality music, so he points to the Good Lovin' Feelings aisle and goes back to organizing the country music section. $me's boss watches the whole thing transpire and storms up to $me furiously. \"How can you let that customer buy that terrible album!\" he shouts. $me doesn't really have an answer and he is lectured to on the importance of only selling good music to customers. Unfortunately for $me the lecture ends with him being fired."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The success of \"Love, Forever, Now and Then\" is mind-boggling to $me, an aspiring musician, and he instantly seeks to steer the customer clear of the record. Though the customer stubbornly refuses to consider another album at first, he soon sets his sights on \"Distorted Love,\" a heavy metal version of \"Love, Forever, Now and Then\" that $me loves. The customer leaves completely satisfied and $me, his rock essence appeased, settles back into reorganizing the country music section. $me earns a Charisma Skill Point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me's musical conscience is screaming for justice! He leaves the country music section and begins to show the customer a great variety of music that is better, much better, than the \"Love, Forever, Now and Then\" album. However, the customer only becomes increasingly annoyed as $me shows him yet another album that isn't \"Love, Forever, Now and Then\" and finally he demands to speak to a manager. $me's boss isn't too happy to hear the customer complaint and he is fired for harassing customers."
+          }
+        },
+        "choice_a": "Sell the Album",
+        "choice_b": "Recommend Something Else",
+        "prompt": "$me is daydreaming while lazily reorganizing the country music section of the store when a man walks in and asks to buy a copy of \"Love, Forever, Now and Then\", a critically panned album that sold well amongst the masses. $me really doesn't want to sell the album to anyone, but then again, the store owner would be furious if he let his opinion ruin a sale. All eyes are on $me - should he dig up the copy of \"Love, Forever, Now and Then\" or recommend something else?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Piano Tuner",
+      "description": "A finely tuned piano is music to your ears. Keep honing your Mechanical skills -- they'll pay off in the long run for your musical career.\rcertainly is.",
+      "description_female": "A finely tuned piano is music to your ears. Keep honing your Mechanical skills -- they'll pay off in the long run for your musical career.\r",
+      "pay": 75,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -96,
+        "bladder": -48,
+        "energy": -120,
+        "fun": -48,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me takes pride in his work, but he also enjoys the fame and respect that comes with working alongside Arito Mippaloti. The piano is tuned to Mippaloti's specifications quickly enough and $me is allowed to sit back and watch the show. Unexpectedly, the chords emanating from the piano are strangely beautiful -- $me's tuning has revolutionarily changed the sound of the piano into something great - not bad at all! Mippaloti knows a good thing when he hears it, even if it wasn't what he expected, and he asks $me to work at his coffee shop -- $me is promoted to Coffee Shop Sound Engineer!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "The threat of a ruined reputation is overshadowed by the thought of working alongside Arito Mippaloti, so $me gets to work tuning the piano. The concert comes and goes with the crowd showing little interest due to the sub par sounds emanating from the stage. Mippaloti, quick to save his career, convinces one reviewer after the show that the piano wasn't tuned properly and places blame squarely on the shoulders of $me. The reviews aren't kind and $me's career suffers from Mippaloti's treachery - he is fired!"
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Tuning the piano for the Arito Mippaloti concert is a huge deal, but being paid to do it improperly just doesn't sit well with $neighbor. Mippaloti is furious to see his request denied, but he has great respect for $neighbor's integrity and agrees to let him tune his piano properly. The ensuing concert is fantastic and the fans are once against stunned by Mippaloti's brilliant performance. Meanwhile, $neighbor's name is being passed around the musical circles as someone whose integrity and skill is without question! $me earns a Logic Skill Point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me is confident his integrity will take him further than a quick job with Mippaloti, so he declines the job and returns to his daily tuning duties. Mippaloti does not like having his offer refused and he sends his cronies off at once to make short work of $me's reputation. By the afternoon, $me cannot find a job anywhere and nobody will let him near their piano. $me's boss isn't pleased and she demotes him back to Record Store Clerk until Mippaloti cools off."
+          }
+        },
+        "choice_a": "Tune the Piano",
+        "choice_b": "Decline the Job",
+        "prompt": "$me finishes tuning a piano to perfection when his cell phone rings - the Sim City concert hall is in need of an expert piano tuner to tweak their classic grand piano for the concert of the world renowned tenor, Arito Mippaloti. As always, special considerations must be taken into account. Mippaloti demands the piano be improperly tuned to make his voice sound better in comparison. The task is simple enough for $me, but could damage his reputation in the long run. Should $me tune away or is it time to say arrivederci?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Coffee Shop Sound Engineer",
+      "description": "Customers sipping hot java need great tunes to soothe their souls -- it's your job to engineer the music so that it plays just perfectly. \r",
+      "pay": 98,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": 96,
+        "comfort": -168,
+        "hygiene": -168,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -48,
+        "social_public": 48,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 115,
+            "text": "$me knows he messed up by letting others borrow the amplifier, so he heads to the local music store and buys an amp to replace the broken one. Things get a little complicated when the coffee shop owner pulls up behind $me in line - she knows $me isn't paid enough to afford an amp for himself and she demands an explanation. $me comes clean and his boss, impressed with his honesty, decides to cover the cost of the amp and gives $me an additional $115."
+          },
+          "a_bad": {
+            "money": -175,
+            "text": "$me heads to the store to buy a new amp for the coffee shop. Later that afternoon with the new amp safely in place in the storage room, $me's boss, thinking the amp is still the old amp, throws it away and replaces it with yet another amp. A victim of unfortunate timing and taking care of things himself, $me is forced to pay $175 Simoleons to cover the cost of the new amp sitting in the garbage."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$neighbor feels bad about not buying a new amplifier for the coffee shop, but he doesn't make enough money to replace it. A few hours pass without incident until the coffee shop owner enters the storage room and finds the broken amp. $me braces for anger and accusations, but the supervisor merely shrugs, takes the amp out to the garbage, and orders a new one on the phone. $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me cycles through the mental list of options and ultimately decides to just put the broken amp in the storage room and hope for the best. Most of the day passes without incident until the coffee shop owner announces a surprise inventory assessment to appease the company accountants. $me has little choice but to explain the broken amp when the inspection comes across it. $me's boss is furious with him for not telling anyone about the busted amp and she fires him for dishonesty!"
+          }
+        },
+        "choice_a": "Buy a New Amp",
+        "choice_b": "Look the Other Way",
+        "prompt": "$me let some of his co-workers borrow the Coffee Shop's sound equipment for their rock concert at a local club. Unfortunately, they blew out one of the more expensive amplifiers and don't have the money to replace it. The amplifier is $me's responsibility and there are only a few options. $me could simply replace the amp on his own, or put it in storage and hope nobody notices."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

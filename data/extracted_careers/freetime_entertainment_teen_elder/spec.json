@@ -1,0 +1,213 @@
+{
+  "name": "Entertainment",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x53E09494",
+  "upgrades_to_guid": "0xB3E09417",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Stand up Comedian",
+      "description": "From open mic nights to low-paying gigs at coffeeshops and pubs, you're making the rounds and paying your dues. Stick with it and work on that ever-important charisma to move up the entertainment food chain.",
+      "pay": 51,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -96,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 168,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me picks up the corn and throws it back at the heckler, hitting him right in the forehead. The low-brow audience finds the mild violence beyond hilarious. $me decides it's time to take his career to the next level and begins work as a Birthday Party Mascot."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me picks up the corn and throws it back, but unfortunately ends up missing the heckler and barely misses the old woman behind him, who becomes so shocked that she faints. The owner of the comedy club is furious and fires $me on the spot!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me picks up the corn and makes a brilliant quip about corn, elephants, and a one-legged monkey with a surly disposition. The audience finds it hilarious, and even the heckler laughs so hard he turns red in the face. $me gains a Creativity skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me picks up the corn and delivers a one-liner about corn, motorcycles, and a blind chihuahua. The joke is followed by twenty seconds of really awkward silence, until people start standing up to leave. $me loses a Creativity skill point!"
+          }
+        },
+        "choice_a": "Throw It Back",
+        "choice_b": "Make A Joke",
+        "prompt": "$me is in the middle of a somewhat amusing joke about airplane food when a heckler from the audience hurls a half-eaten ear of corn onto the stage. Knowing that this could make or break the whole act, $me has to make a quick choice. Should he throw the corn back at the heckler or pick it up and make a \"corny\" joke?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x14213218",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Birthday Party Mascot",
+      "description": "To gain a little job stability, you have to give up a little dignity. Sure, you have to paint your face each day and perform lame magic tricks, but add a little creativity to your routine and you'll find room to grow.",
+      "pay": 82,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -168,
+        "energy": -216,
+        "fun": -72,
+        "social_public": 168,
+        "social_family": 168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me quickly explains that it's just a trick and that he still has both thumbs. The children are relieved. $me gains a Charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me explains that it's just a trick. The children are relieved that he still has his thumbs, but are now more upset by the realization that magic isn't real. $me loses a Charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me whips out a balloon and makes a pretty red kangaroo. The child quickly forgets about the magic trick, enamored with his new toy. $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me whips out a balloon and makes a lovely purple giraffe. As he's handing it to the child, the balloon pops. The children are not amused. $me loses a Charisma skill point!"
+          }
+        },
+        "choice_a": "Explain The Trick",
+        "choice_b": "Distract With Balloon Animal",
+        "prompt": "$me is performing a magic trick where he appears to remove his thumb when one of the children becomes frightened by the illusion and begins to cry. Should $me explain that magic isn't real or try to distract the child with a balloon animal?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xD4631857",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Mime",
+      "description": "Speaking is for those who cannot entertain in silence. With your whimsical pantomimes and wide array of facial expressions, your silence speaks volumes. Just don't do that being blown away by the wind thing too many times.",
+      "pay": 105,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -96,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 96,
+        "social_public": -240,
+        "social_family": -240
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me whips out an invisible broadsword. What ensues is an epic battle, invisible sword clashing against invisible sword, each sweeping strike bringing them closer to misfortune. Finally, $me gains the upper hand and forces the rival to forfeit. $me wins the day and gains a Body skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me whips out an invisible scimitar and the two circle around one another, clashing silently in an epic duel. Eventually, the rival manages to knock the scimitar away and $me is forced to forfeit the duel and the corner. $me loses a Body skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me mimes a dove of peace. The rival is so touched that he mimes a goose of kindness in response and the two come together in harmony. $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me mimes a dove of peace that flies in a friendly circle around the rival. The rival, unimpressed, brandishes his sword and the scared dove flies away. $me loses a Charisma skill point!"
+          }
+        },
+        "choice_a": "Fight Back",
+        "choice_b": "Offer Peace",
+        "prompt": "$me is miming on a street corner when a rival mime arrives with the intent of taking over the corner. The rival whips out an invisible ninja sword. Should $me produce a sword to fight back or mime a dove as a gesture of peace?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB423AD59",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

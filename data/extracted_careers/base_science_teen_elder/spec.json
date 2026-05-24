@@ -1,0 +1,188 @@
+{
+  "name": "Science",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xECA07BB0",
+  "upgrades_to_guid": "0x0C9EBD47",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Lab Glass Scrubber",
+      "description": "What makes being a Lab Glassware Scrubber different from your ordinary everyday run of the mill dish washer? Why that's easy! The fact that neither the word dish nor washer appear anywhere in your job title, only in your job description!",
+      "pay": 64,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -192,
+        "comfort": -144,
+        "hygiene": -48,
+        "bladder": -168,
+        "energy": -168,
+        "fun": -168,
+        "social_public": -72,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Dr. Finkelstein has seemed a bit more careless as of late - no doubt stress brought on by recent legislation against \"mad\" scientists. $Me knows this was a mistake - so he quickly turns off the flame and returns the head-in-a-jar to its normal resting place in the refrigerator. When $Me tells Dr. Fink about his discovery the next day, the Doc is overjoyed - apparently heads in jars are somewhat hard to come by. $Me gains 1 Logic point for rescuing the experiment."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Dr. Finkelstein has seemed a bit more careless as of late - no doubt stress brought on by recent legislation against \"mad\" scientists. $Me is quite sure that this was an accident on Dr. Fink's part, so he quietly shuts down the contraption and returns the head-in-jar to the fridge. $Me comes to work the next day expecting accolades, but finds instead a VERY angry Dr. Fink, who hands him a pink slip for his \"destructive meddling.\" $Me is fired!"
+          },
+          "b_good": {
+            "money": 170,
+            "text": "$Me knows Dr. Finkelstein - and while he might be classified as a bit \"mad\", he's certainly not stupid. $Me simply checks the flame, makes sure there's enough power, and finishes his scrubbing tasks at the sink. Sure enough, Doc comes in the next day and is positively overjoyed at the results of his mysterious experiment. Whatever his head-in-a-jar did, it earned the laboratory a good deal of money, and $Me finds a nice §170 bonus in his paycheck. Good thing he didn't turn that flame off..."
+          },
+          "b_bad": {
+            "money": -320,
+            "text": "$Me doesn't like to mess with Dr. Fink's experimental work, so he simply ignores the contraption and finishes scrubbing that particularly nasty test tube. Alas, $Me arrives the next morning to find Dr. Fink, clutching his head in one hand and his ruined head-in-a-jar in the other. Doc didn't mean to leave the experiment running - and now all of his work for the month is ruined! Things will eventually look up, but Dr. Fink can't afford to pay $Me his wages for the week."
+          }
+        },
+        "choice_a": "Dismantle",
+        "choice_b": "Don't Touch",
+        "prompt": "Working late one night, $Me catches a fright when he notices that his boss Dr. Finkelstein has left one of his head-in-a-jar experiments over the Bunsen burner. Doc doesn't normally leave floating heads in jars above flames overnight, as a general rule. Should $Me dismantle the experiment or leave it be?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Test Subject",
+      "description": "While earning a science degree, you're picking up a mediocre salary as a \"human guinea pig\" at a local kinetics lab. It's a way to introduce yourself to the scientific community, but it's tough to be charming after several hours in a wind tunnel.",
+      "pay": 105,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -168,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me looks over the stark and sterile testing room, the single cold steel table, and the two stems of malleable licorice each in their own little paper cups. He takes the Red licorice, chews it up, and shows his empty mouth to the observation mirror. A solemn voice comes on over the buzzing loud-speaker informing $Me that he has made the correct choice. Not really understanding why, $Me is thanked for his time and sent on his way with a $500 simoleon bonus."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$Me surveys the brightly lit testing room, noting the oddly shaped glass table strangely reminiscent of dental equipment. Lost in thought, a soft voice comes on over the crackling loud speaker reminding $Me that the choice is simple: the red licorice or the blue licorice. $Me turns a blank stare to the one-way mirror, picks up the red licorice and tosses it into his mouth. A few seconds pass and there's still no answer from the scientists behind the mirror. $Me gets up to leave, but the wall speaker hums to life and informs him that he's made the wrong decision and will no longer be needed in the experiment. $Me's lost his job."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me stares blankly into the one-way mirror, listening to the instructions coming over the monaural wall speaker hung next to the digital wall clock eternally blinking 12:00 am. Not really understanding the test, $Me trusts in the scientific method, picks up the length of blue licorice and chomps it down. The wall speaker hums back to life, and a low voice thanks him for his time, adding that he's done very well. $Me takes this as his cue to go, and heads out to the lounge for a cup of coffee. As he's walking his head begins to tingle, and though he doesn't know it, $Me's earned 1 Logic skill point."
+          },
+          "b_bad": {
+            "money": -127,
+            "text": "$Me takes a lap around the strangely bifurcated glass display table and surveys the two paper cups each containing his choice of seemingly tasty licorice. Besides the table the room is empty except for a one-way mirror and a small monaural wall speaker. $Me doesn't see much choice, or reason why he should even worry about making a choice, so he picks up the blue licorice, chews it and swallows without any trouble. He waits for word from the wall speaker, and when he doesn't hear any, walks out and down the corridor to the lounge. As he's pouring himself a cup of coffee he slips on a banana peel and crashes to the floor taking the coffee machine with him. $Me's okay, but has to replace the coffee machine he's broken, forking over 127 Simoleons."
+          }
+        },
+        "choice_a": "Red",
+        "choice_b": "Blue",
+        "prompt": "Having grown nearly immune to the electroshock stimulus, the ESP research team is finally convinced that $Me has absolutely no psychic powers whatsoever. So, he's been moved on to the Theoretical Color Research division, where his first test involves nothing more than sitting in a sterile test room, selecting one of two colored lengths of licorice and ingesting it. Should $Me eat the red licorice or the blue licorice?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Lab Assistant",
+      "description": "Cleaning rat cages, fixing delicate lab equipment for minimum wage—how's your mood today? A lot of logic-skill-building time is needed at home to advance. And guess what? You're on the graveyard shift. Work all night, sleep all day.",
+      "pay": 115,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "logic": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "thirst": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me sets Wiki up with a ball point pen, taking extra care to explain the inherent dangers of pens with regards to visual impairment and to being \"mightier than the sword in the hands of chimpanzees entirely great.\" He lets Wiki out of his cage, hands him the stack of test suites, explains how to fill them in and promises him some extra bananas later. Tasks in hand, $Me takes the afternoon off to catch up on some of the latest scientific journals, earning himself 1 Logic skill point."
+          },
+          "a_bad": {
+            "money": -867,
+            "text": "$Me sets Wiki up with a ball point pen, taking extra care to explain the inherent dangers of pens, and puts Wiki at his desk with the stack of test suites. $Me makes himself a cup of coffee and snuggles up in the lounge area with a throw blanket and the latest scientific journals, but just as he's flipping to an article outlining the ever shrinking distinction between objective and subjective observation, Wiki comes storming down the hallway in a flurry of broken pens and test suites. $Me gives chase, but the chimpanzee makes it out the front doors and into the surrounding forest before $Me even has time to sound the alarm. It looks as though the repetitive nature of the simple tests was too much even for Wiki, and $Me is forced to pay for a replacement chimpanzee, costing him 867 simoleons."
+          },
+          "b_good": {
+            "money": 700,
+            "text": "$Me marches down the long hallway of test subjects, past the cubicles of lab assistants, all crammed together, sometimes 2 or 3 Sims per cube, and right into his boss's office. Without even waiting for her to look up from her latte, $Me launches into his tirade, explaining that he is a valuable research asset, and that he considers it a waste of his time, as well as an insult, that he has to spend five minutes of his day, every day, verifying that gravity does in fact still function in SimCity and then checking off the appropriate check box on his long list of test suites. The Lead Researcher looks over the list and tosses it into her circular filing drawer, informing $Me that the whole process was just a test to measure his capacity for independent thinking.  $Me gains an unexpected §700 bonus for seeing through the charade."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me grabs up the test suites and marches down the corridor to the Lead Researcher's office. He goes to open the door, but stops short and pauses in thought. He tears the pages to shreds, dumps them unceremoniously on the floor, produces a book of matches, and lights them ablaze. Content that he's made his point, $Me returns to the laboratory and goes about fixing the focal lens on a malfunctioning microscope. It isn't long before the Lead Researcher appears, still coughing, and asks if $Me had anything to do with the small bonfire recently constructed outside of her office door. $Me stands his ground, explains his issues with the test suites, and is immediately demoted to Test Subject. "
+          }
+        },
+        "choice_a": "Let Wiki",
+        "choice_b": "Speak Mind",
+        "prompt": "$Me's been given a large amount of test suites to run. Normally he's used to having a bit of free rein in the lab, fixing up some of the machinery, playing with the mice and with Wiki the signing chimpanzee, but now all of a sudden the lead researcher has $Me running these simple and formulaic tests that even Wiki could do, and $Me's not so happy about it. Then it occurs to him that Wiki the signing chimpanzee COULD run the test suites! After all, all they are is a bunch of checkboxes, one after the other. $Me never pays much attention to them anyway. Should $Me let Wiki do the test suites, or take a stand for himself and tell his boss what he thinks?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

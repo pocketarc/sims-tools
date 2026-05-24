@@ -1,0 +1,541 @@
+{
+  "name": "JobData -  Owned Business - Teen - New Mimic",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x316BD91F",
+  "career_reward_guid": "0xB9F59100",
+  "career_top_memory_guid": "0x0EB8B70D",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Employee",
+      "description": "You're taking a risk and working at a fledgling small business. If you keep up the hard work and impress your boss you might be running the place someday!",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "level 1 not used",
+        "choice_b": "level 1 not used",
+        "prompt": "level 1 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "level 1 not used"
+          },
+          "a_bad": {
+            "text": "level 1 not used"
+          },
+          "b_good": {
+            "text": "level 1 not used"
+          },
+          "b_bad": {
+            "text": "level 1 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Manager",
+      "description": "You've shown the shop owner that you know your stuff and now the business is left in your capable hands while the owner is away.  Make sure you keep up the good work and show everyone that this level of trust is well-deserved.",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "level 2 not used"
+          },
+          "a_bad": {
+            "money": -357,
+            "text": "level 2 not used"
+          },
+          "b_good": {
+            "money": 3000,
+            "text": "level 2 not used"
+          },
+          "b_bad": {
+            "money": -357,
+            "text": "level 2 not used"
+          }
+        },
+        "choice_a": "level 2 not used",
+        "choice_b": "level 2 not used",
+        "prompt": "level 2 not used"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Unused 3",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "level 3 not used",
+        "choice_b": "level 3 not used",
+        "prompt": "level 3 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "level 3 not used"
+          },
+          "a_bad": {
+            "text": "level 3 not used"
+          },
+          "b_good": {
+            "text": "level 3 not used"
+          },
+          "b_bad": {
+            "text": "level 3 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Unused 4",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "level 4 not used"
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "level 4 not used"
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "level 4 not used"
+          },
+          "b_bad": {
+            "money": -630,
+            "text": "level 4 not used"
+          }
+        },
+        "choice_a": "level 4 not used",
+        "choice_b": "level 4 not used",
+        "prompt": "level 4 not used"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Unused 5",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "level 5 not used",
+        "choice_b": "level 5 not used",
+        "prompt": "level 5 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "level 5 not used"
+          },
+          "a_bad": {
+            "text": "level 5 not used"
+          },
+          "b_good": {
+            "text": "level 5 not used"
+          },
+          "b_bad": {
+            "text": "level 5 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Unused 6",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "level 6 not used"
+          },
+          "a_bad": {
+            "job_level": -6,
+            "text": "level 6 not used"
+          },
+          "b_good": {
+            "money": 10000,
+            "text": "level 6 not used"
+          },
+          "b_bad": {
+            "money": -1000,
+            "text": "level 6 not used"
+          }
+        },
+        "choice_a": "level 6 not used",
+        "choice_b": "level 6 not used",
+        "prompt": "level 6 not used"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Unused 7",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "level 7 not used",
+        "choice_b": "level 7 not used",
+        "prompt": "level 7 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "level 7 not used"
+          },
+          "a_bad": {
+            "text": "level 7 not used"
+          },
+          "b_good": {
+            "text": "level 7 not used"
+          },
+          "b_bad": {
+            "text": "level 7 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Unused 8",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "level 8 not used"
+          },
+          "a_bad": {
+            "money": -50,
+            "text": "level 8 not used"
+          },
+          "b_good": {
+            "money": 50,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "level 8 not used"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "level 8 not used"
+          }
+        },
+        "choice_a": "level 8 not used",
+        "choice_b": "level 8 not used",
+        "prompt": "level 8 not used"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Unused 9",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "level 9 not used",
+        "choice_b": "level 9 not used",
+        "prompt": "level 9 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "level 9 not used"
+          },
+          "a_bad": {
+            "text": "level 9 not used"
+          },
+          "b_good": {
+            "text": "level 9 not used"
+          },
+          "b_bad": {
+            "text": "level 9 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Unused 10",
+      "description": "DESCRIPTION",
+      "pay": 0,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "level 10 not used"
+          },
+          "a_bad": {
+            "money": -10,
+            "text": "level 10 not used"
+          },
+          "b_good": {
+            "money": 100,
+            "text": "level 10 not used"
+          },
+          "b_bad": {
+            "money": -10,
+            "skills": {
+              "charisma": -2
+            },
+            "text": "level 10 not used"
+          }
+        },
+        "choice_a": "level 10 not used",
+        "choice_b": "level 10 not used",
+        "prompt": "level 10 not used"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

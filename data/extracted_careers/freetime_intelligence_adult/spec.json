@@ -1,0 +1,623 @@
+{
+  "name": "Intelligence",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x33E0940E",
+  "career_reward_guid": "0xFEC1B600",
+  "career_top_memory_guid": "0xD4221C09",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Gumshoe",
+      "description": "Not much more than an assistant to a low-level detective, you'll often just be taking orders and jotting down notes. Prove your worth doing the menial tasks and show your quick thinking to move up in the organization.",
+      "pay": 225,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -192,
+        "social_public": -72,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "As $me digs through the wet cat food, he notices a small trail of food leading into the bathroom. When he opens the toilet, he discovers that Buster managed to climb into the toilet and pull the lid down, trapping himself in the bowl. $me returns a rather wet Buster to a relieved family. Back at headquarters, $me is given a promotion for cracking the case!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "With no further instructions, $me spends the entire afternoon digging around the cat food and looking around the bowl to no avail. His partner turns up a few leads with the family and back at headquarters, tells the commissioner that $me was \"practically useless\" on the case. With no one to back him up, $me is told to pack up and find a new job!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "When talking to the family, $me notices that something is wrong with the youngest boy right away. Pressing further, the boy reveals that he is adopted and used to get much more attention, but recently the family seems to be placing more affection on the cat. Understanding the situation, $me finds the cat in the boy's closet but tells the family that it had wandered into the yard. For finding the pet and tactfully handling the situation, $me is given a promotion!"
+          },
+          "b_bad": {
+            "money": -225,
+            "text": "Brand new to interrogation, $me doesn't know the right questions to ask. He comes away from each conversation more and more confused, and eventually stops writing down notes. Back at headquarters, when comparing notes, his partner becomes exasperated with $me's sloppy note-taking and dock's his day's pay to teach him a lesson!"
+          }
+        },
+        "choice_a": "Breakfast",
+        "choice_b": "Family",
+        "prompt": "With his veteran detective partner, $me is sent to investigate a missing pet. A local family says that their cat, Buster, has disappeared before finishing its breakfast, which it usually eats very quickly. $me's partner decides the first two things to do are question the family further and investigate the cat's breakfast. Which should $me volunteer to do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Private Eye",
+      "description": "You're now able to afford your own office and assistant, but you're still trying to solve cases with grit and gumption. Pound the pavement and show your stuff. Work on your logic and your cleaning (crime scenes can get messy!) and getting the attention of the senior agents shouldn't be too hard.",
+      "pay": 310,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Using the handkerchief, $me is able to confirm that B.O.G. is indeed the husband and is indeed missing. Using his connections and training, $me quickly finds Bill and reunites him with his wife. Everyone ends up happy and $me ends up with a promotion!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "It turns out $me isn't the only person who was hired to find B.O.G. When $me runs into a bounty hunter named Ice, he ignores Ice's warning only to find himself being watched and followed himself. Intimidated into submission, $me gives up the case but keeps the money.  His agency later finds out and revokes his detective license!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me follows her and discovers that her missing husband is not only not her husband but also not missing at all. It seems $me was being set up all along as a patsy to take the fall for a heist the two were planning. $me informs the local law enforcement of the plan and earns kudos all around for seeing through their ruse. To top it off, $me earns a promotion!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "After following her for a while, $me sees her take off a wig. He confronts her about the deception to find out that she is a high-profile actress. Cameras appear out of nowhere, and her missing husband case makes the front pages - exactly what she was trying to avoid. For his lack of discretion and poor handling of the case, $me is demoted!"
+          }
+        },
+        "choice_a": "Find the spouse",
+        "choice_b": "Follow the client",
+        "prompt": "A beautiful woman walks into $me's office and asks if he can help her find her husband. Although his gut tells him the woman is lying, $me is tempted by the large bundle of cash she tosses onto his desk. On her way out, she drops a handkerchief with the initials B.O.G. on it. Should $me look for the husband or follow her to see if she's being honest?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Crime Scene Investigator",
+      "description": "Every day is a new adventure as a Crime Scene Investigator. Each crime scene is a mystery to dissect, and each potential arrest requires the quick thinking and solid decision making of a confident investigator. Are you that investigator?",
+      "pay": 325,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -24,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -240,
+        "bladder": -168,
+        "energy": -120,
+        "fun": -168,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "With the Banana still frozen, the prosecution has an easy time with the case. Witnesses speak freely, the Banana is unable to spin facts, and his usual charisma is lost in the frost. Having him tried while frozen is a brilliant move that nets $me a worthy promotion."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me proudly presents the Banana, still frozen, over to the DA. When the DA attempts to put the Banana on the stand, though, the judge laughs. Discovering that the DA is serious, the judge calls for a  mistrial and drops all charges. The entire office is furious at $me for the misstep and he is demoted."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "While thawing the Banana, $me is able to interrogate him in a state unlike any other. The Banana seems to respond truthfully to any questions put to him and $me is able to quickly get multiple confessions. The case never even reaches trial and as lead investigator, $me is rewarded with a promotion!"
+          },
+          "b_bad": {
+            "money": -325,
+            "job_level": -1,
+            "text": "With no official thawing chamber at the lab, $me is forced to make do with the sauna. As the steam fills the room, $me loses sight of the Banana and when the steam clears, the Banana is nowhere to be seen. Held responsible for his escape, $me is reprimanded harshly for not handing over the Banana sooner and is demoted while losing the day's wages."
+          }
+        },
+        "choice_a": "Frozen",
+        "choice_b": "Thawed",
+        "prompt": "While investigating a large industrial freezer,  $me finds that notorious organized crime boss the Banana, currently wanted on several charges, frozen in a block of ice. It seems the Banana wanted to prevent himself from having to appear in court. Should $me have the frozen Banana stand trial or should he attempt to thaw him out first?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Surveillance Operator",
+      "description": "Listening has always been a strong suit of yours, and now you're finally being paid to do it. Keep your wits about you and your concentration sharp. The hours are a bit later, but a little extra work on your intelligence skills can catapult you into the local intelligence limelight.",
+      "pay": 395,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "logic": 3,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -96,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Making an executive decision, $me takes his team onto the boat to make the arrests before the window of opportunity closes. The criminals are caught off guard and $me's small team is able to arrest all of them without any fuss. His quick decision making is praised by the entire department and $me is offered a promotion to Reconnaissance Communicator, where he'll have to make such important decisions on a daily basis."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "Making an executive decision, $me takes his team onto the boat to make the arrests before the window of opportunity closes. The surveillance team - without formal field training - is unable to board the boat secretly, however, as Pop's guards see them approaching and ask for identification. By the time they make it topside, the criminals are gone and $me has blown the cover of his entire team. $me is chastised by his boss for the poor decision and loses a logic skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me decides to play things by the book and wait for the on-call boat-boarding  team to board the ship. It turns out to be a good call as the Seaward Bound has supersonic defenses that the surveillance team would never have been able to breach. The other team and his supervisor congratulate $me on his good surveillance work. $me gains a logic skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me decides to play things by the book and wait for the on-call boat-boarding team to board the ship. As they wait, Pop begins to get suspicious of the surveillance boat and the Seaward Bound begins to move. By the time the other team arrives, the Seaward Bound is in international waters and no longer within their jurisdiction. $me is called into his supervisor's office the next day and must take the fall for his mistake with a very public demotion."
+          }
+        },
+        "choice_a": "Rush in",
+        "choice_b": "Wait for backup",
+        "prompt": "$me is on a weeklong surveillance job, listening in on several discreet meetings occurring on the luxury liner Seaward Bound. The boat is owned by known criminal mastermind Pop Pop Pauly. When Pop incriminates not only himself but his other meeting-mates, $me needs to make a quick decision. Does he rush onto the boat to make some quick arrests or play it by the book and wait for backup?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB4214669",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Reconnaissance Communicator",
+      "description": "If the Intelligence field had middle management, you've reached it. The grunt work of interviewing witnesses and long overnight stakeouts is over. You now oversee the poor saps who have to do that! Manage those saps well and the national branch will be sure to notice.",
+      "pay": 490,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "logic": 4,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -144,
+        "social_public": -96,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me decides it's now or never and orders his squad to bring in Mr. F and search his premises. What they find points definitively to a dastardly scheme of robot army domination. With Mr. F under wraps and the robots deconstructed, the populace can go about their days in peace.  $me gains a mechanical skill point for his role in the robot caper!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me's team moves in on Mr. F's mansion only to find that he was planning a large all-metal birthday bash for his mother. Ever the polite man, Mr. F invites the team to stay and celebrate with them, but $me is too ashamed. The team feels like they've wasted six months and $me is that he is being demoted to Surveillance Operator in order to work on his decision-making skills."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Not wanting to endanger their long months of work without some solid evidence, $me decides to be patient. The decision pays off within the week as Mr. F, getting careless with time, visits a local warehouse. Investigation of the warehouse discovers Mr. F's secret - a robot army! - and the team moves in swiftly. Mr. F is sent to an asylum and the robots are recommissioned as local police officers. For an excellent job on this lengthy case, $me is promoted!"
+          },
+          "b_bad": {
+            "job_level": -5,
+            "text": "A few more suspicious moves are made by Mr. F in the upcoming weeks, but nothing solid emerges. $me continues to wait, only to awake one morning to devastating headlines. Mr. F's secret robot army has risen up and Mr. F has claimed several cities as his own personal domain. No one is able to stand up against the machines and nothing can be done now. As the head of the team in charge, this disastrous result costs $me his job and he is fired!"
+          }
+        },
+        "choice_a": "Now",
+        "choice_b": "Wait",
+        "prompt": "After half a year of tracking the activities of a mysterious Mr. F, who has been financing several large-scale metalworking operations around town, $me notices a large withdrawal in Mr. F's bank account. While he doesn't have any hard evidence, $me has to make the decision of his career. Mr. F might be planning something catastrophic that can't be stopped once in motion. Does $me move to bring in Mr. F now or wait for better evidence?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB4214669",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Rookie Field Agent",
+      "description": "This is it. The national stage. The pros. You've made it. As a Rookie Field Agent, you're out there with the best of the best, working for the SCIA on operations you can't even tell your grandma about. Stay with your mentor, learn quickly, and it won't be too hard to work your way up the SCIA ladder.",
+      "pay": 650,
+      "start_hour": 15,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "logic": 5,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -96,
+        "bladder": -96,
+        "energy": -168,
+        "fun": -72,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "There's no time to spare. $me takes off after the man on foot. The two are about evenly matched in speed, but the man, intimidated by $me's continued footsteps behind him, trips and falls. $me apprehends the spy single-handed and is praised for his quick feet. The head of the SCIA himself congratulates $me and offers him a promotion to field agent!"
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "There's no time to spare. $me takes off after the man. Though the speed of the two men seems about equal, the man clearly knows the area better than $me. Slowly, $me falls behind as the man hops over fences and walls, until he is no longer in sight. Panting, $me returns to the house, where his partner chews him out for taking off on his own. $me is assigned to trash cases for a while and loses a logic skill point!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me starts up the car and pulls up to the front door, just in time to catch his partner barreling out of the house. With the car, they quickly catch up with the man and are able to trap him in a ditch on the side of the road. They make the arrest together and share the credit. Back at headquarters, their boss congratulates them on excellent teamwork. He thinks that it's about time for $me to take some more responsibilities and gives him a promotion to Field Agent!"
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "$me starts the car and pulls up to the front door, only to realize that his partner has already taken off on foot down the road. Both men are running down the center of the road, and $me can't make tight enough turns with the car without endangering his partner. $me finally stops the car, gets out, and joins the footrace. Seeing that he is no longer being pursued by vehicle, the spy quickly ducks off the main road into the nearby corn fields and easily eludes them. $me loses a mechanical skill point!"
+          }
+        },
+        "choice_a": "On Foot",
+        "choice_b": "Take the car",
+        "prompt": "$me's been out on assignment a few times with his partner now and starting to get the hang of things. When storming a potential safehouse of a known spy, his partner tells $me to cover the front door while he goes around back. After a few minutes of covering the front door, a man runs out and takes off down the road. Should $me attempt to catch him on foot or wait for his partner and take the car?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xF42149C7",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Field Agent",
+      "description": "No longer the freshest fish in the SCIA, you've dropped the Rookie from your title and added responsibilities to your plate. Not only do new agents look up to you as a teacher, your skills will be challenged each day with new situations and obstacles.",
+      "pay": 1070,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 6,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 4,
+        "logic": 6,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -96,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The majority of the squad begins going through the case history and interviewing old victims. It's slow going, but $me makes a breakthrough when several of the victims mention seeing a delivery van. A quick scan of delivery trucks in the area narrows down the possible suspects to two. The team is able to move in quickly and make the arrest of the year. $me's good work is rewarded with a secret promotion to Double Agent."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "The majority of the squad begins going through the case history and interviewing old victims. It's slow going and the day wears on. With nothing to show by dinner time, $me's boss loses patience and takes him off the case. He is assigned to another lower-profile case and loses his confidence and a logic skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "After sending junior agents to canvas the town, $me sits in the control center, attempting to watch for suspicious or desperate activity. He notices a delivery truck moving around town, making frequent stops but no deliveries. Reports from the field tell of a suspicious driver and when the team moves in on the truck, the identity thief quickly gives up and turns himself in. $me's quick thinking has won the day and he gains a logic skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "After sending junior agents to canvas the town, $me sits in the control center, attempting to watch for suspicious or desperate activity. It seems the thief is one step ahead of them, though. $me's agents begin reporting tons of false reports of suspicious activity and it's impossible to tell which are decoys and which are actual crimes. The day ends in a disaster, with three new identity victims, and no new information on the thief to show for it all. $me is demoted for his poor performance on the case."
+          }
+        },
+        "choice_a": "Victims",
+        "choice_b": "Locations",
+        "prompt": "The largest identity thief in recent history has been elusive and wily for several years when the case ends up on $me's desk. The chief knows for a fact that the thief is in town for one day only. With a full squad to control, $me has to determine where the thief will strike next. Should he send his agents to past victims to look for a pattern or spread the team across town in an attempt to canvas all possible locations?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x94214B24",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Double Agent",
+      "description": "You've been entrusted with some of the most dangerous and exciting missions at the SCIA. Each day will bring travel, adventure, and espionage. While the SCIA may disavow you if you fail, succeeding just may save the world.",
+      "pay": 1540,
+      "start_hour": 16,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 5,
+        "logic": 7,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -216,
+        "fun": 96,
+        "social_public": 48,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "After mastering the basic phrases and some advanced grammar, $me is ready to hit the town. He soon discovers that although certainly not fluent, most of the locals find his broken speaking charming and point him toward the research facility. Once inside, $me's knowledge of local customs makes the scientists think he's one of them and they gladly hand over their research. For succeeding without confrontation, $me gets a promotion!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "After mastering the basic phrases and some advanced grammar, $me is ready to hit the town. He soon discovers, however, that his basic phrasebook is woefully out-of-date and that the locals instantly notice his broken speaking and incorrect accent. His cover as a new scientist for the research facility is laughed at and he travels back home empty-handed. The boss is furious with $me and demotes him!"
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me studies the research facility blueprint, but learns even more about vampire lore. He arrives at the foreign town just in time to witness a flock of vampires descending on the town center. Having just read about it, he is able to take command of the town's vampire defense mechanisms and repel the vampires. As a show of gratitude, the townspeople voluntarily hand over a bit of research. $me gains a mechanical skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "$me studies the research facility blueprint, but learns even more about vampire lore. However, upon arriving at town, he realizes he doesn't know how to communicate with the locals nor how to pose as a local scientist. His attempts to fit in by operating machines in the research facility end up breaking the research instruments and everyone begins to distrust him. He is forced to withdraw before any further damage is done. $me loses a mechanical skill point!"
+          }
+        },
+        "choice_a": "Study language and culture",
+        "choice_b": "Study vampirism research",
+        "prompt": "Given an urgent top secret mission to bring home some foreign research on cures for vampirism, $me has little time to prepare. With the few hours he spends on the jet en route, should he study the local language and culture, or look into the information on vampirism and the antidote?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0xF4214C7B",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Elite Operative",
+      "description": "The cream of the crop. The best of the best. The heart of the artichoke. None of these affectations can truly describe how much you've risen through the ranks at the SCIA. As an Elite Operative, you're given the missions that no one else dares to do. You succeed where others fail. Just make sure you keep your missions quick, clean, and efficient.",
+      "pay": 3225,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 60,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 7,
+        "logic": 8,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -216,
+        "fun": 72,
+        "social_public": 72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "Breaking into the facility through the roof proves easy, and $me glides through the hallways until he reaches the llama's pen. He vaults into the enclosure, silently picks up the llama with his LRT and calls for copter pickup. Before any of the crusaders notice, both $me and llama are back in safe hands. $me gains a mechanical skill point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Breaking into the facility through the roof proves easy, and $me glides through the hallways until he reaches the llama's pen. He vaults into the enclosure only to find that he didn't notice the security field, which locks down the pen. $me is released after a large ransom and the llama is taken to a secret location elsewhere. The agency is disappointed and demotes $me back down to Double Agent."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Stealing the llama back, $me argues, will only make the crusaders angrier. Instead, $me calls up the lead crusader and proposes a deal: they release the llama and the agency promises to no longer use llamas in dangerous secret ops. Hearing reason, the lead crusader agrees. The SCIA head is very impressed and, considering retirement, offers $me the job!"
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "Stealing the llama back, $me argues, will only make the crusaders angrier. Instead, $me calls up the lead crusader and proposes a deal: they release the llama and the agency promises to no longer use llamas in dangerous secret ops. The lead crusader laughs at $me, saying that the crusaders do not make deals and that the llamanapping will continue. $me is disheartened and loses a logic skill point!"
+          }
+        },
+        "choice_a": "Secret entry",
+        "choice_b": "Use diplomacy",
+        "prompt": "The head of the SCIA hands $me a mission of critical importance: retreiving a national security llama from a detention facility, currently being guarded by the Llama Crusaders. $me must decide whether to attempt to enter surrepititiously and grab the llama before anyone notices or use diplomacy in an attempt to work out a bargain. Which should he choose?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0x946C3EB4",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Head of SCIA",
+      "description": "All the intelligence resources of the SCIA now lie at your feet. Thousands of agents are at your beck and call. Your daily decisions may save lives and tear down dictatorships. In many ways, you are now a god. Just a very secretive one.",
+      "pay": 3750,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 12,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 8,
+        "logic": 9,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -168,
+        "fun": -72,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 30,
+            "text": "$me decides the public can handle the harsh truth and admits that some RLB occurs but that the entire SCIA will be cracking down internally on employees who think they can get away with it. The public applauds the brave endeavor and employees at the SCIA are happy to be working in an agency they can be proud of. $me gains a goverment bonus of $30000!"
+          },
+          "a_bad": {
+            "money": -4,
+            "text": "$me decides the public can handle the harsh truth and admits that some RLB occurs but that the entire SCIA will be cracking down internally on employees who think they can get away with it. The public is appalled that the agency does indeed consort in RLB and calls for immediate agency-wide reforms. The reforms leave the agency with a lean budget and $me is fined $4000!"
+          },
+          "b_good": {
+            "money": 25,
+            "text": "$me blasts the New Sim Times for their story and categorically denies that any RLB occurs within the SCIA. The public seems mollified and the press intimidated enough that things continue on as normal. As RLB continues in the deeper halls of the SCIA, $me reaps the profits with a bonus of $25000!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me blasts the New Sim Times for their story and categorically denies that any RLB occurs within the SCIA. When the Times publishes a leaked photo of a bleating llama, however, the public outcry over the scandal reaches a fever pitch and $me is forced to step down as SCIA Head and return to being only an Elite Operative."
+          }
+        },
+        "choice_a": "Crack down",
+        "choice_b": "Deny it",
+        "prompt": "The New Sim Times publishes an expose on the SCIA, stating that they have been known to use repeated llama bleating as a tactic to extract information from informants who are not entirely forthcoming. Repeated Llama Bleating (RLB) is illegal but $me knows that not all employees of the SCIA agree with the law. Should $me state he is cracking down on internal RLB or deny that RLB ever happens at the SCIA?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x14214E8E",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "name": "Law",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x12428B19",
+  "career_reward_guid": "0x4E313800",
+  "career_top_memory_guid": "0x525781A0",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "File Clerk",
+      "description": "It's time to clean up society. But first, you'll need to clean up the files. You'll need to have good reasoning, organization, and people skills to get to the top of this industry.",
+      "pay": 148,
+      "start_hour": 8,
+      "hours_per_day": 8,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -192,
+        "comfort": -96,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -168,
+        "fun": -240,
+        "social_public": -48,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me's alphabetizing skills may be a bit rusty, but his common sense isn't. Alphabetical order is obviously the way Mr. Vanderseaux wants his files, because he's always yelling at his employees to \"keep it simple!\" $me delivers the files just as Vanderseaux is leaving - perfect timing! He takes one quick look at the files, lets forth a satisfied grunt, and utters a \"good job.\" $me earns a Logic Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Mr. Vanderseaux's receptionist phones $me and demands the files immediately. $me is still busy trying to figure out the best way to organize the files, but time is running out and he decides alphabetization seems to be the simplest, most obvious fit. In his haste $me made the wrong decision. The receptionist, furious at the improperly organized files, throws them back in $me's face and tells him it may be best if he works elsewhere. $me is fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me was always a visual person, so he decides colors would be the best way of organizing the files. When he arrives in Mr. Vanderseaux's office with the files, he takes one look at the files and excitedly exits his chair to greet him. He wasn't used to receiving files organized by color, but his recent memo indicated he wanted File Clerks to begin doing just that - apparently, $me was the only one to read the memo. Mr. Vanderseaux is so pleased with $me that he decides to promote him to Law Firm Receptionist!"
+          },
+          "b_bad": {
+            "money": -125,
+            "text": "$me hates to see multi-colored papers scattered about, so he organizes the files by color, hoping Mr. Vanderseaux approves. He doesn't, which $me quickly discovers after delivering the file stack to him. Apparently, a concentration of color makes his head hurt quite a bit. $me's mistake keeps him from working the rest of the day and he loses his case before the Grand Court of Sim City! Vanderseaux aims to appeal the courts decision, but for the meantime, he fines $me $125 Simoleons to purchase headache medicine."
+          }
+        },
+        "choice_a": "Alphabetical Order",
+        "choice_b": "Order by Color",
+        "prompt": "$me quickly gathers the files for Mr. Vanderseaux's big case. He will be arguing before the Grand Court of Sim City and his paperwork must all be ready and in perfect order, else he may lose the case. Just before $me plans to turn in the files, he realizes that Mr. Vanderseaux will only accept his files if they are ordered in a particular way. But how? There's the obvious choice, alphabetical order, but $me also seems to remember something about Mr. Vanderseaux preferring his files to be ordered by color. How should $me organize the files?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x926475B2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Law Firm Receptionist",
+      "description": "Clients are instantly put at ease by your calm and professional demeanor as you effortlessly juggle telephone calls. Don't lose your cool.\r",
+      "pay": 215,
+      "start_hour": 8,
+      "hours_per_day": 8,
+      "family_friends": 1,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -192,
+        "bladder": -96,
+        "energy": -144,
+        "fun": -192,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 320,
+            "text": "Mr. Vanderseaux is extremely busy, but $me would hate to see him pass up a potentially good case like Allison Bersowitz. After a bit of convincing, Vanderseaux agrees to take on Bersowitz v. Sim City, only to find he may have the biggest case of his career before him! It appears Bersowitz is the victim of an elaborate repoman scam where the civil servants would remove household items, even though she had been paying her bills. Vanderseaux presents her case and wins, earning the law firm a healthy portion of the settlement. Vanderseaux feels obligated to reward $me and he gives him a check for $320 Simoleons. "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me figures the law firm may be able to earn some money from the Bersowitz case, so he convinces Vanderseaux to finally take it. After a brief consultation, the law firm realizes it won't earn anything from Bersowitz, as she is suing the snow for killing her garden. Greatly peeved at the waste of an afternoon, Vanderseaux summons $me into his office to yell at him, after which he tells him to head back to the file room -- $me has been demoted!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has been listening to Allison Bersowitz for weeks, and frankly, he just wants to be rid of her. $me grabs the phone book, flips to the Lawyers section, and randomly chooses an attorney named Sam Hogan. Bersowitz, thrilled somebody finally spent a minute to help her, thanks $me and hangs up the phone. Later in the day, the phone begins ringing off the hook - apparently, Bersowitz recommended the Vanderseaux office to all of her friends in need of legal representation. Vanderseaux is delighted to have the new business and he promotes $me to Legal Secretary to deal with all of his new clients."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me is so tired of Allison Bersowitz that he opens the phone book and gives her the number of the first lawyer he finds. Bersowitz thanks him and hangs up the phone. Later during break, $me and Mr. Vanderseaux see Bersowitz and her new lawyer on television, announcing their victory in a landmark court case. The settlement is huge, which means big money and prestige for the law firm. Vanderseaux is so angry with $me that he fires him without even asking for an explanation. "
+          }
+        },
+        "choice_a": "Convince Vanderseaux ",
+        "choice_b": "Recommend Another Lawyer",
+        "prompt": "$me picks up the phone, only to hear Allison Bersowitz on the other line. She's been calling for weeks asking for legal representation, but $me's boss, Mr. Vanderseaux, has no interest in representing her. $me is sick of dealing with the lady every day, so he thinks of two possible ways to handle the situation. He can convince Mr. Vanderseaux to represent her, though he may not be happy about it. Or, $me can find Bersowitz another lawyer, though Vanderseaux may not appreciate him helping his competition. How should $me get Allison Bersowitz out of his hair?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x926475B2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Legal Secretary",
+      "description": "Your skill at writing in shorthand is so good you could fit a novel on a single grain of rice. Rapid multitasking under pressure is a necessity.\r",
+      "pay": 365,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -192,
+        "fun": -192,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me knows Mr. Vanderseaux won't be happy to hear from his wife, but he also knows angering his boss is the lesser of two evils. He patches the woman through and hears the expected sounds of grief emanating from Mr. Vanderseaux's office, followed by a call for him to enter his office. He explains to $me that he made the right choice, as much as it pains him to speak with his wife, and that he is doing an excellent job. $me earns a Charisma Skill Point! "
+          },
+          "a_bad": {
+            "money": -410,
+            "text": "$me quickly patches Mrs. Vanderseaux through to her husband, because he has no desire to speak to the woman. Mr. Vanderseaux is none too happy to hear from his wife and he immediately forwards her back to $me. This passing game continues for the remainder of the morning, tying up the phone systems and ultimately causing the computers to crash. Mr. Vanderseaux is furious with $me's behavior and he chargers him $410 Simoleons to repair the phone system."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me decides to take one for the team and distract Mrs. Vanderseaux long enough to let his boss do his job. The evil wife wastes no time in being mean to $me, but he expected as much and easily pushes the comments to the back of his mind. Mr. Vanderseaux finishes his meeting just in time to rescue $me from the onslaught and he immediately picks up the line. At the end of the day, Mr. Vanderseaux apologizes to $me for having to deal with his wife, and to make up for it, guarantees he will never have to speak to the woman again, because $me is now a Legal Biller!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Mrs. Vanderseaux calls to yell at her husband daily, so $me figures it won't hurt to stall her a bit and give his boss a chance to finish his meeting. Meanwhile, Mr. Vanderseaux is patiently stalling his client, because he's eagerly awaiting his wife's phone call - she has important information for him regarding the case! After quite some time, the client leaves the meeting frustrated and Mr. Vanderseaux leaves his office to find $me stalling his wife on the phone. Needless to say, he's furious that $me would tamper with his business and personal life and he fires him immediately!"
+          }
+        },
+        "choice_a": "Patch Her Through",
+        "choice_b": "Keep Her on the Line",
+        "prompt": "The day is proceeding quietly and smoothly until $me receives a phone call from his boss's wife - Mrs. Vanderseaux. The woman has zero patience for others and demands her husband be put on the phone immediately. $me is about to comply, until he remembers Mr. Vanderseaux is currently meeting with a very important client and he doesn't need the stress from talking to his wife. Should $me patch Mrs. Vanderseaux through, or keep her on the line until her husband is finished?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x52647657",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Legal Biller",
+      "description": "No business expense nor hour of work billed shall go unnoticed when you're on the job. Meticulous bookkeeping will keep both the firm and the clients happy.\r",
+      "pay": 422,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "logic": 2,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -24,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -192,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 560,
+            "text": "$me is sure the Landgraabs merely overlooked the fees for their case, so he gives them the benefit of the doubt and leaves them a friendly message that they owe the firm. The Landgraab's personal assistant immediately calls back, clearly embarrassed for forgetting about the fee. He does have good news - the money was set aside in an investment fund and the amount has grown to quite a bit more than the original 25%. He explains to $me that the Landgraabs feel obligated to make amends, so they transfer the entire fund over to the firm. Mr. Vanderseaux, feeling extra benevolent and giving, rewards $me with $560 Simoleons!"
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "$me places a call to the Landgraab office and is placed on hold. Meanwhile, Mr. Vanderseaux pages him and asks about the 25% the Landgraabs owe him. Not wanting to admit he overlooked the billing, $me lies to him with a cover story. However, Vanderseaux senses something fishy is up and he heads down to talk to $me in person, only to find him discussing the 25% fee with the Landgraabs. Before he can explain, Vanderseaux accuses him of stealing from him and orders him out of his office -- $me has been fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "It isn't right that the Landgraabs \"forgot\" to pay Mr. Vanderseaux, so $me files a claim at court. The Landgraabs immediately counter-sue, but the judge, who is trying to leave for vacation, settles in $me's favor because it's the first argument that landed on his desk. Vanderseaux, impressed with $me's incredible luck, decides it's best if he works more closely with him and promotes $me to Paralegal!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has wanted to flex his admittedly limited legal muscle and the Landgraab issue is the perfect case. He carefully files all the paperwork and drops off the claim at court. Upon his return to the office, $me is greeted by a very angry Mr. Vanderseaux who demands to know why $me would sue his business partner. Apparently, Vanderseaux asked the Landgraabs to hold onto his 25% fee for taxation purposes and $me's lawsuit will trigger an investigation into the whole matter. Vanderseaux appreciates $me's cutthroat initiative, but ultimately thinks it's best if he is demoted to Legal Secretary. "
+          }
+        },
+        "choice_a": "Ask for 25%",
+        "choice_b": "Sue for More",
+        "prompt": "$me is busy collecting money his boss earned in various legal settlements when an oddity on one billing statement catches his eye. It appears his boss, Mr. Vanderseaux, was never compensated for his work on the Landgraab v. Sim City case. Vanderseaux is entitled to 25% of the settlement, but a bit of time has passed and that money is most definitely worth more. $me can give the Landgraabs a call to demand the 25%, or take the risk and sue them for more. What's his move?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x52647657",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Paralegal",
+      "description": "Working on important cases behind the scenes, you work with the efficiency and speed of a law ninja. Making smart surgical strikes is the path to glory.\r",
+      "pay": 488,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 80,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "logic": 3,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -48,
+        "bladder": -168,
+        "energy": -192,
+        "fun": -168,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "cleaning": 1
+            },
+            "text": "Facts and instincts are two things a good paralegal should never ignore, so $me grabs his telephone, obtains a court order, and brings Carmen Eggers back into the office for questioning. Though a bit standoffish at first, Carmen soon warms up and provides $me with all the answers he was seeking. All the gaps in the case aren't filled, but they are getting that way, thanks to $me's instincts and ability to clean up the evidence. $me earns a Cleaning Skill Point. "
+          },
+          "a_bad": {
+            "money": -750,
+            "text": "$me is convinced Carmen Eggers is hiding something, so he receives a court order and calls the woman back into his office. Eggers isn't pleased with her treatment and she refuses to offer any new material. $me refuses to back off and the two end up in a fairly rowdy shouting match. Eggers leaves the office, only to return later with a lawsuit in her hands -- $me is being sued for \"Undue stress and personal frustration\" and he is forced to settle out of court for $750 Simoleons! "
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me thinks about placing a call to Eggers, but thinks better of it and digs deeper into the evidence before him. No further clues emerge, until $me's eyes focus on a comment made by another witness - there were security cameras observing the whole crime scene! $me makes the phone call and has the camera tapes on his desk within hours, effectively answering all of the unanswered questions with the case. The firm is quite impressed with $me's analysis of the evidence - things are looking up! $me earns a Logic Skill Point! "
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The idea of calling Carmen Eggers for another interview crosses $me's mind, but he casts the thought aside in favor of looking into the other pieces of evidence first. Hours pass by with nothing new popping up and $me is ultimately awaken by a phone call. It's the police - Carmen Eggers has fled the country! $me can't believe he misjudged the situation so badly, and apparently, neither can his boss. $me is demoted back to Legal Biller!"
+          }
+        },
+        "choice_a": "Subpoena Carmen",
+        "choice_b": "Look Elsewhere",
+        "prompt": "$me is reviewing the statements obtained in a series of witness interviews, but one of them seems to be a bit strange. The witness, Carmen Eggers, refused to answer many of the questions asked to her. In fact, based on her reported location at the time of the crime, some of the answers may fill in some of the gaps in the case. Of course, she might also not know anything. Should $me subpoena her for additional questioning, or look elsewhere for the answers? "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x72647706",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Personal Injury Attorney",
+      "description": "Citizens injured on the job need a champion, and so you live to win the most difficult cases. Powers of persuasion will get you ahead.\r",
+      "pay": 725,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 80,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 4,
+        "logic": 3,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -144,
+        "social_public": -120,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me's client is a clumsy fool and he would hate to punish the company for his client's mistakes. The company is more than willing to settle for the medical costs, and just to be good sports, they offer to cover $me's legal expenses as well. $me is delighted and he is quick to exchange business cards and keep up contacts with the company. $me earns a Charisma Skill Point! "
+          },
+          "a_bad": {
+            "money": -1125,
+            "text": "The client is mostly at fault for the glue accident and $me isn't interested in pursuing compensatory damages. However, $me probably should have put up a more threatening claim, like the defense was expecting. The company's lawyers sense weakness in $me's case due to his bare minimum demands and they counter-attack with full force. $me finds himself ill-prepared to present what he assumed was an open/shut case and the defense rolls over his case. $me's client isn't amused - he demands $me can pay $1125 Simoleons to cover his medical expenses!"
+          },
+          "b_good": {
+            "money": 1350,
+            "job_level": 1,
+            "text": "$me can smell the large pile of Simoleons to be earned by winning the case, so he files a claim demanding compensatory damages. The company lawyers weren't quite expecting such an aggressive case from their injured employee and they quickly seek a settlement. Though $me doesn't receive quite as many Simoleons as he initially demanded, the amount offered in the compromise is more than enough for all recipients' \"needs\". Satisfied, $me heads home for the day with a bonus of $1350 Simoleons! "
+          },
+          "b_bad": {
+            "job_level": -6,
+            "text": "$me is overcome temporarily by the thought of the increased legal fee he would receive if compensatory damages were awarded and he files the claim. The company's lawyers are not amused by $me's bold demands and they quietly forward a videotape to his office showing $me's client completely and utterly at fault. $me realizes he has no case and he rescinds the lawsuit. Word soon spreads around town that $me doesn't know what he is doing and, unable to obtain new clients, is summarily fired! "
+          }
+        },
+        "choice_a": "Medical Costs",
+        "choice_b": "Compensatory Damages",
+        "prompt": "$me's latest client has a particularly nasty injury - his foot is stuck to his head after messing with some industrial glue at work. $me can settle for the cost of his client's medical expenses, or sue his client's employers for the medical expenses plus compensatory damages. $me's client is mostly at fault for the accident, so the evidence is shaky at best. Then again, it is quite a lot of Simoleons. Which settlement should $me pursue?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x92647699",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Family Law Attorney",
+      "description": "Dealing with sensitive family matters takes the kind of tact and professionalism that few have. Luckily, you're one of those few, but you'll need to tread lightly to stay successful.\r",
+      "pay": 865,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "charisma": 5,
+        "logic": 4,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -48,
+        "thirst": -144,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -72,
+        "energy": -168,
+        "fun": -72,
+        "social_public": 120,
+        "social_family": 192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The easiest way to get the case out of the way is to settle quickly and out of the public eye. $me calls Greg McPear and invites him to his office to see if they can come to an agreement. Greg arrives with his mother, both of them sporting huge grins. Unbeknownst to $me, the McPear's pull a prank on one of their lawyers every year and it just so happens to be $me's turn. $me doesn't exactly find it amusing, until Greg McPear invites him to start working on his international cases -- $me has been promoted!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me decides to settle the case with Greg McPear outside of court and he gives McPear a call. His client's son promptly arrives and immediately demands his mother come at once to apologize to him. $me calls his client, but she refuses to apologize to her \"sniveling son\" and $me is left alone. After a few hours of pleading with Greg unsuccessfully the son stomps his feet on the floor and leaves the office. What a terrible waste of an entire day! $me loses a Charisma Skill Point."
+          },
+          "b_good": {
+            "money": 3,
+            "text": "$me has little patience for those who sue his clients so he quickly files a counter-suit. Greg McPear's office is a bit stunned at first, because Greg and his mother have been fighting for years and Mrs. McPear has never had a lawyer that fought back so decisively. Greg McPear rescinds his lawsuit and calls his mother to ask for an emotional settlement instead. Mrs. McPear, glad to finally be rid of the foolish quibble, rewards $me with the $3000 Simoleons he would have earned had he finished the case in court."
+          },
+          "b_bad": {
+            "job_level": -7,
+            "text": "$me has little interest in listening to Greg McPear whine about his mother, so he counter-sues, hoping that scares him enough to close the issue. Unfortunately, the opposite occurs and Greg ups the ante by offering evidence that his mother conducted illicit business dealings when he was but a boy, \"corrupting his ethics permanently\". Unaware of his client's business dealings, $me has little choice but to back down in the face of superior evidence. Mrs. McPear is less than pleased with $me's ineffectiveness and she informs him he can find a new client -- $me has been fired!"
+          }
+        },
+        "choice_a": "Settle out of Court",
+        "choice_b": "Counter-Sue for Slander",
+        "prompt": "$me scratches his head in confusion, unable to decide what course of action to take. Greg McPear is suing his mother, $me's client, for not raising him properly, even though he is a multi-millionaire businessman. $me's client simply wants the issue to go away and she has given $me free reign to resolve the issue. $me can settle with Greg, or counter-sue for slandering the mother. It's a difficult decision and McPear has more than enough money to hire a stellar legal team. "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x52647796",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "International Corporate Lawyer",
+      "description": "You travel the world with a fine leather briefcase that lets people know you mean business. The largest companies in the world are relying on you to protect them from bankruptcy.\r",
+      "pay": 1175,
+      "start_hour": 9,
+      "hours_per_day": 8,
+      "family_friends": 9,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "charisma": 6,
+        "logic": 6,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -48,
+        "thirst": -144,
+        "comfort": -120,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -240,
+        "fun": -72,
+        "social_public": 48,
+        "social_family": -192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me has little tolerance for those who tamper with the law of any country and he immediately agrees to aid the Mazovs. An investigation reveals the Mazovs were indeed robbed and the hotel, thinking it is invincible from foreign tourists, openly admits to the theft. $me places a call to the local magistrate and reminds her of the business his clients will bring to Hartson, then asks the magistrate to correct the current situation. The police sweep in, rescue the luggage, and return it to the Mazovs, who turn out to be movie stars by the names of Natalia Crenshaw and Nigel Seamus. They are looking for a new lawyer -- $me is promoted to Entertainment Attorney! "
+          },
+          "a_bad": {
+            "money": -8,
+            "text": "$me jumps into the legal fray and orders the local police chief take action against the hotel. The police chief, a member of the luggage theft ring, ignores the Mazovs and $me and calls the magistrate to have them evicted from the country. This is unfortunate for $me, as he is removed from Hartson before he can complete his business. The firm back in Sim City is not pleased to hear the news and they refuse to cover the cost of the trip -- $me must pay $8000 Simoleons out of his own pocket! "
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me feels bad about leaving the Mazovs without legal counsel, but he really needs to focus on his client's case instead. Some time later, a co-workers cracks a joke about the tourist con-artists, which grabs $me's attention. Apparently, the Mazovs are really locals who try to deceive foreign businessman with an elaborate scam about luggage. Relieved, $me heads home with all of his work completed, as well as the satisfaction of not being suckered into an elaborate luggage scam. $me earns one Logic Skill Point"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me fights with his conscience for some time and ultimately decides he must focus on his work instead. The Mazovs leave, furious, and return some time later with the ambassador at their side. The old diplomat is amazed at $me's selfishness and phones $me's clients back in Sim City - who just happen to be old friends of the ambassador. They are also displeased, so much that they immediately recall $me and order him off the case. $me is demoted to Family Law Attorney! "
+          }
+        },
+        "choice_a": "Help the Mazovs",
+        "choice_b": "Get back to Work",
+        "prompt": "While visiting the country of Hartson on business, $me meets a young couple - the Mazovs - who tell him that their hotel just stole their luggage and is holding it for ransom. They plead with $me, an international corporate lawyer of great renown, to help them in their time of need. $me is familiar with the laws of Hartson and could lend a legal hand, but then again, he also has work to do for his clients back in Sim City. Should $me help the Mazovs? "
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x52647796",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Entertainment Attorney",
+      "description": "You represent and protect the hottest and hippest celebrities, but don't let the glamour go to your head. You'll need to work hard to protect your clients from the most vicious scandals.\r",
+      "pay": 1572,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 11,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "charisma": 8,
+        "logic": 6,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -144,
+        "comfort": 72,
+        "hygiene": -120,
+        "bladder": -96,
+        "energy": -168,
+        "fun": 72,
+        "social_public": 192,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "$me opens his rolodex and places a call to the editors of The Weekend Star to plan a business lunch. The two parties meet at the cafe and enjoy their sandwiches before getting down to business. The editors claim they won't publish the false pictures if Natalia announces her relationship with Nigel. $me doesn't like anyone making threats, especially at his client's expense, so he threatens to leak information to The Weekend Star's competitor if they do not remove the images and story from their paper. The editors agree, after which $me goes back to work, leaving the editors with the bill. $me receives two Charisma Skill Points! "
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$me figures an intimate meeting with The Weekend Star's editors is better than a public trial where anything could go wrong, and a lunch meeting is arranged. The editors arrive armed with all sorts of tidbits about Natalia Crenshaw's personal life, little of which $me can deny. The editors soon realize they have $me backed into a corner and they force their hand -- $me will give them exclusive publishing rights to Natalia's life and they agree to be \"nice\" to her in the future. $me has little choice and he leaves the meeting humbled. $me loses two Charisma Skill Points! "
+          },
+          "b_good": {
+            "money": 37,
+            "text": "Plenty can go wrong in a public trial, but $me also knows it's the best way to bring The Weekend Star to their knees once and for all. $me pulls all sorts of favors and assembles a pile of evidence the editors at the Star have no chance of countering. The judge is far more impressed with Natalia and the trial is largely a breeze for $me. At the end, The Weekend Star agrees to no longer publish any articles about Natalia Crenshaw. Furthermore, they pay Natalia a settlement for damage done to her good name. As her lawyer, $me receives a fee of $37000 Simoleons for his victory in the case!"
+          },
+          "b_bad": {
+            "job_level": -9,
+            "text": "$me decides to let a court handle the case, as the editors at The Weekend Star are out of control. The initial proceedings go well, though the judge sides with portions of both sides' arguments. Just before $me presents decisive evidence, the judge passes his ruling in favor of The Weekend Star - the crooks over at the Star bought their victory from the judge! $me should have known the crooked editors would do anything to win the case and Natalia, publicly humiliated, has no choice but to seek alternative legal counsel. $me is fired! "
+          }
+        },
+        "choice_a": "Speak with the Editors",
+        "choice_b": "Sue for Libel",
+        "prompt": "$me's client, the world famous actress Natalia Crenshaw, was recently caught smooching her long rumored boyfriend, Nigel Seamus. $me received a tip that the tabloid that caught them, The Weekend Star, has doctored the photographs so that it looks like Natalia is slapping Nigel, not kissing him. After all, scandal sells more papers than love! Natalia asks $me to fix the situation and punish The Weekend Star before they can publish the photos, which he can do quietly by talking to the editors at their office, or by suing them publicly for libel. "
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xD26477D7",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "The Law",
+      "description": "You are the law! Criminals tremble in your presence. Dispense judgment with a firm but fair hand.\r",
+      "pay": 1912,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 13,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "charisma": 10,
+        "logic": 7,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -240,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -96,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 46,
+            "text": "$me thinks long and hard - it isn't every day that The Law is changed. Finally, he announces his decision to make the weather control devices illegal for the common Sim to use. Stating that they pose dangers to society that no mere mortal can face alone, $me offers the crowd protection of The Law. Everyone cheers, even those opposed to his decision initially and a great celebration breaks out in the rain. The city, grateful for $me's decision, pay him $46000 Simoleons as a consultation fee for amending the law!"
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$me ponders the implications of his decision, and ultimately decides weather control devices should not be legal for people to use. One furious gardener steps forth and explains to $me how the weather control device saved his crop, and therefore, his entire family. More gardeners and orchard owners come forth with similar stories, followed by those who own winter resorts. Simoleons sometimes overpower the judgment of The Law and $me is forced to back down for the public's financial well-being. $me loses 2 Logic Skill Points! "
+          },
+          "b_good": {
+            "money": 43,
+            "text": "Power used responsibly is best, so $me, putting utter faith in the civilians around him, announces the weather control devices will be legal. The crowd rejoices and celebrates by eating vegetables freshly grown by the rain storm. Perhaps because they are filled with delicious fresh fruits, the citizens march on city hall and demand they reward $me for putting people first in his administration of The Law. City hall, also familiar with common sense, writes $me a check to thank him amounting to $43000 Simoleons! "
+          },
+          "b_bad": {
+            "job_level": -10,
+            "text": "$me doesn't like to use The Law to restrict others, so he decrees weather control devices can be used by anyone at anytime. The crowd reacts well, until a few pranksters turn the rain into snow, causing several in the crowd to freeze over. $me tries to address the situation by reciting pages of The Law, but the crowd isn't interested and begins burning the pages for warmth. Chaos ensues and $me is forced to flee the scene. The city isn't pleased and they inform $me that he should seek other means of employment -- $me is fired!"
+          }
+        },
+        "choice_a": "Make them Illegal",
+        "choice_b": "Make them Legal",
+        "prompt": "$me is walking the city streets to make sure every citizen fully understands the laws, when the clouds darken overhead and a cry for help rings out. $me quickly moves into action and is beside the citizen within minutes. People are terrified of the storm clouds - rightfully so! - as they are not natural, but created with a weather control device. Some citizens are demanding the weather control devices be declared illegal, while others wish for them to be declared lawful. Only The Law -- $me - can decide!"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0x52647818",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    }
+  ]
+}

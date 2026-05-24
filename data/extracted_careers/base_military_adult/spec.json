@@ -1,0 +1,640 @@
+{
+  "name": "Military",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x6C9EBD32",
+  "career_reward_guid": "0x6C2979FB",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Recruit",
+      "description": "Buzz cuts and boot camp. I don't know but I've been told, scrubbing latrines gets mighty old. Better maintain prime physical shape to advance from the trenches. Not only will you be stronger, but your uniform will look even better on you than it does now.",
+      "pay": 350,
+      "start_hour": 7,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -120,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -240,
+        "fun": -120,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "cooking": 1
+            },
+            "text": "Glad for any relief from the heat, $Me enters the Drill Sergeant's quarters and stands at attention, awaiting permission to speak. The Drill Sergeant looks up from his desk and asks $Me if he's made the right decision. Knowing there'd be no point to over-thinking the matter,  $Me stands his ground and declares that the guilty recruit should be placed on Kitchen Duty until such a time as he can take control of his hunger and his weight. The Drill Sergeant pauses and informs $Me that he agrees with him, but that he thinks this struggling recruit would also benefit from some \"direct\" management. $Me is assigned to Kitchen Duty as well, and though it isn't the best time he's had, he does manage to earn a Cooking skill point in the process."
+          },
+          "a_bad": {
+            "money": -350,
+            "text": "$Me makes up his mind and wanders over to the Drill Sergeant's private quarters. He steels himself to all the possibilities that could arise from making the wrong choice and launches into his decision, as well as his long justification for why Kitchen Duty is the correct method of discipline for the errant recruit. The drill sergeant is not only not impressed with $Me's reasoning, but he is equally disturbed by his lack of protocol in not waiting for permission to speak. He places $Me on financial \"rationing\" and $Me loses a day's pay."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "Glad for any relief from the heat, $Me enters the Drill Sergeant's quarters and stands at attention, awaiting permission to speak. The Drill Sergeant looks up from his desk and asks $Me if he's made the right decision. Knowing there'd be no point to over-thinking the matter, and that the Sergeant would no doubt choose his response regardless of $Me's decision, $Me stands his ground and declares that the guilty recruit should be placed on strict rations until such a time as he can take control of his hunger and his weight. The Drill Sergeant is impressed with $Me's decisiveness, and $Me earns 1 Charisma skill point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "As $Me is crossing behind the Shrapnel Resistance Training Facility, on his way to see the Drill Sergeant, an announcement comes on over the loudspeakers. \"Mass rioting has broken out between SimCity and RedCity sports fans over which team's hospitality services make a better hot dog . . . and that the Mayor of SimCity is currently reviewing a bill which would declare war upon the Reds.\" Not wishing to be involved in any skirmish where he could possibly ever find himself beginning a story with \"Well kids, back at the beginning of the Wiener Wars,\" $Me decides it's time to make his exit: he quickly goes AWOL. The war begins, and although it only lasts for 7 hours, the toll on the processed meat industry is staggering. $Me is, of course, fired — but it was worth it to avoid months of picking wieners out of his hair."
+          }
+        },
+        "choice_a": "Kitchen Duty",
+        "choice_b": "Rations",
+        "prompt": "The sun has been relentless, and earlier in the day $Me's drill sergeant forced the squad to run ten miles in the sweltering heat without any laces in their standard issue swamp boots, because one of the recruits had been unable to do up his laces in the amount of time mandated by the field manual. Now $Me has been asked to choose the proper method of discipline for a recruit who has been caught sneaking donuts into his footlocker. $Me must decide between placing the soldier on kitchen duty, or restricting the soldier's rations to water and vitamin supplements."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Elite Forces",
+      "description": "Special training as a commando brings you more prestige, and as an added incentive you will be earning special hazard pay. Physical skills are important so get your body pumped up and strong.",
+      "pay": 455,
+      "start_hour": 7,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -48,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$Me surveys the scene, noting the various choke points and possible weaknesses in the enemy's line of defense, but it doesn't look good. $Me very well may have bitten off more than he can chew, and all in the name of potluck. His mind made up, $Me selects a target: a bowl of potato salad. With a quick step he blends into the wall and makes his way slowly toward the table that holds his victim. A few seconds later, he has successfully made it all the way to the table unnoticed. Now's the time to strike! He checks that no one is looking and quickly snatches up the potato salad, then executes a roll followed by a double backflip on one hand to return to his squadmates while evading capture.  His squad is delighted with the performance, and $Me gains 1 Body point for his adept sneaking skills."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$Me surveys the scene, noting the various choke points and possible weaknesses in the enemy's line of defense, but it doesn't look good. $Me very well may have bitten off more than he can chew, and all in the name of potluck. His mind made up, $Me selects a target: a handsome cookie jar. With practiced ease he slinks into the shadows of the wall and makes his way toward the target table. As soon as he gets close, he reaches out for the cookie jar, hoping that he'll be too quick to attract notice...only to find that another hand has beaten him to the cookies! Looking up he sees the Drill Sergeant's eyes staring at his own.  \"Soldier, I think you're looking for a little bit of discipline!\" he exclaims as he pushes $Me's hand away from the cookie jar. $Me is fined §100 for Attempting to Requisition Military Property."
+          },
+          "b_good": {
+            "money": 5,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "It's useless to outfox people with the same training - dancing, however, is $Me's secret weapon. His mind made up, $Me steps toward the dance floor. Shaking off his doubts, $Me lets the music wash over him as he starts to move. Closing his eyes, he lets the rhythm guide his body as he dances. He concentrates...he feels his body answer the music's call. Moving slowly now, then jumping suddenly and speeding up as the music wills. Now the music's stopping and the competition's over. $Me opens his eyes and finds the appreciative eyes of the crowd on him. They burst into applause, and grinning, $Me basks in his moment, knowing that he has redeemed himself. $Me gains 1 Charisma point and $5 in tips from cheeky observers."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "Realizing that there is no way he can sneak past 30 Elite Forces trainees without being noticed, $Me chooses the dance floor as his fate. As $Me makes his way to the dance floor, however, he inadvertently entangles his foot on the speaker cables next to the DJ's table. Frantically, $Me kicks and squirms at the rat's nest of cables until he is freed.  In his rush, he doesn't notice the speakers tipping over until the deafening crash fills the room! The awful noise and the ensuing quiet have drawn everyone's attention — and $Me realizes that all hope of gaining respect is gone, at least for tonight. $Me loses one Charisma point for his embarrassing display."
+          }
+        },
+        "choice_a": "Stealth",
+        "choice_b": "Dance",
+        "prompt": "The elite forces are having their annual punch and pie picnic cotillion at a local park just outside the city limits. $Me was asked to bring chips and dip for the potluck - but forgot and showed up empty handed. The rest of his squad is pretty disappointed in him, and he's thinking he should probably do something to make it up to them. He could draw upon his elite forces training and go on a stealth mission behind enemy lines to one of the other squad's potluck tables, with the hopes of \"occupying\" some much needed appetizers, or he could enter himself into the intersquad dance competition and try to earn his squad some much needed respect."
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Drill Instructor",
+      "description": "Now that you're an experienced vet, the base commander has \"volunteered\" you to impart your wisdom to a squad of green, malleable recruits. Charisma is important here, as you'll need to drill fear, loyalty, and discipline into those jar-heads.",
+      "pay": 560,
+      "start_hour": 7,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -72,
+        "hygiene": -96,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -48,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$Me musters the troops to attention and after a searing but well deserved scolding, the fatigues come off for a few hours of parading around in the rain. A few hours of this, and promises of more, result in a 75% reduction in complaints and free-thinking. Impressed with his quick results, the CO has personally commended $Me for his creative problem solving approach. $Me gains one Creativity point."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me musters the troops to attention and after a searing but well deserved beration, the fatigues come off for a few hours of parading around in the rain. To $Me's dismay, this seems to delight the soldiers, who parade around base as if wearing their best uniform. It seems that they view $Me's attempted discipline as a perfect outlet for their rebellious nature. Unchastised, they revel in their punishment. It seems $Me has a lot to learn about how to handle recruits. $Me's resulting loss in respect and command over his charges causes him to lose 1 Charisma point."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me musters the troops to attention—and after a searing but well deserved scolding, he collects all rifles and stores them in a secure locker. The chastised recruits are then sent to the kitchen where specially prepared baguettes are waiting for them. After their distribution, the recruits are instructed to drill with their rifles...err...baguettes. Off-duty soldiers gather around the unfortunate recruits and comment on their baguette technique. Thereafter the squad is dubbed \"The Baguette Brigade\" by the whole camp. The resulting atmosphere causes the recruits to work together and earn their rifles back. Impressed by $Me's unorthodox but effective approach, the CO personally promotes him to Junior Officer."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me decides that to shape up the troops, they must suffer the indignity of drilling with baguettes instead of rifles. He musters the recruits, and after a long lecture about military thinking, hands them their new baguettes. As he turns around and begins marching the recruits toward the drilling yard, he hears a lot of noise behind him. Turning around he finds that the unruly recruits have all eaten their baguettes! Furious, $Me places the whole squad on extended drilling schedules. Not only has $Me failed to discipline the recruits, but now they're acting worse than before! It doesn't take long before the CO notices the lack of order, and arrives to personally take charge of $Me's squad. As punishment, $Me is demoted to Recruit."
+          }
+        },
+        "choice_a": "Underwear",
+        "choice_b": "Baguettes",
+        "prompt": "$Me's been delivered a set of especially \"green\" recruits that are wetter behind the ears than a big-eared donkey in a rainstorm. He's had them for two days and most of them still can't lace up their boots. Half of them still complain about having to iron their pants, and at least a third of them still seem to be thinking for themselves. $Me's tried to teach them all the cadences he learned while he was a recruit. He's tried putting them on ration restrictions and kitchen duty, but the regular ways just don't seem to be working, so it's time for phase 2. $Me can either force the recruits to march in their underwear, or take away their rifles and make them carry around baguettes instead.\r"
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Junior Officer",
+      "description": "You finally gained entrance to the Officer's Club.  No resting on your laurels though, you must keep your body in top physical condition if you want to advance. ",
+      "pay": 630,
+      "start_hour": 7,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": 72,
+        "hygiene": -72,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me decides that an air drop, while possibly effective, might scare the already anxious city residents—he opts for a more low-key approach. He instructs his officers to don riot gear and swing around the back end of City Hall, where there is a sewer entrance a few feet from the rear entrance. They manage to quietly work their way unnoticed up to the main lobby, where the dignitaries are huddled together, wheezing from the smoke. The Mayor and his party are secreted out through the sewers and taken to a secure location, where they wait out the rioters. $Me's commanding officer is very impressed with his no-nonsense, stealthy approach to the rescue, and he awards $Me a §500 performance bonus."
+          },
+          "a_bad": {
+            "money": -1000,
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me doesn't have enough confidence in his younger recruits to justify an airdrop in such a complicated situation. Better to go in by foot and do things the old-fashioned way. But those same \"green\" soldiers are unprepared for such close contact with civilians, and one soldier inappropriately discharges a tear gas canister in a crowded street. The public is outraged, and $Me is the most convenient Sim for the fall. $Me is reprimanded for failure to control his troops, fined §1000, and loses 1 Charisma point in the process."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "The building's perimeter is surrounded by fire and rioters, and $Me fears that they'd waste too much time battling those obstacles. He boards an airlift with his 10 best soldiers, and they depart for the center of the city. Yet something's just not right about the situation - dignitaries trapped alone in City Hall? Suddenly, $Me remembers a bomb threat a few days prior, and the suspicious information discovered in the search. $Me places a few calls, and manages to reach a mayoral aide - who is greatly confused at all of the commotion. \"The Mayor is out of town visiting a neighboring county,\" he explains. $Me aborts the mission, sensing a trap - and indeed, 15 minutes later City Hall implodes under mysterious circumstances. $Me's superiors are highly impressed with his intelligent and life-saving reasoning under extreme pressure, and he receives a new commission as Counter-Intelligence."
+          },
+          "b_bad": {
+            "skills": {
+              "body": -2
+            },
+            "text": "$Me knows that they'll lose precious time if they go on foot - those crowds are dangerous and unpredictable. He prepares his troops and they board an airlift, preparing to parachute down to the roof of City Hall. As they approach, they are all shocked to see the Hall genuinely alight — the fires are quite persistent and there is real danger ahead. $Me jumps first, sailing through the air - but when he lands, he manages to land on a structurally unstable piece of roof that caves beneath his weight. $Me lands hard, and immediately senses that his leg is broken by the odd angle and the sharp pain. His well-trained group of soldiers manages to find the Mayor and rescue their leader too - but the injury keeps $Me off his feet, causing him to lose 2 Body skill points."
+          }
+        },
+        "choice_a": "Advance on foot",
+        "choice_b": "Use the parachutes",
+        "prompt": "$Me has been placed in command of a 30-soldier brigade of highly trained soldiers. Since it is peacetime, his unit enjoys a regimented yet regular life - that is, until rioting breaks out in his unit's deployment region. The Mayor of SimCity is trapped within City Hall along with several foreign dignitaries who were on a state visit, and rioters have set fire to the building. $Me is forced to think fast - he can direct his troops to storm the building by foot, or conduct an airdrop and have them infiltrate City Hall from above."
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0x8CCFA318",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Counter Intelligence",
+      "description": "Tracking the enemy with the latest equipment is your whole life right now. You know enough about the enemy strategy for them to really want to kill you—so you have to stay one step ahead of them for your sake and that of your troops. Work on your body and mechanical skills to keep those highly sensitive machines in top working order.",
+      "pay": 700,
+      "start_hour": 8,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 4,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -144,
+        "fun": 192,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 2
+            },
+            "text": "After spending some time with data collected by his network fetch-bots, $Me decides that it's time to try out his new firewall replicator network probes. He has designed them to be stealthy and leave no trace, so he's pretty sure that he can use them to disrupt the work of The Enemy, while at the same time leaving them guessing about what happened. Sure enough, as soon as he releases his tiny agents, he sees that they have located the point of attack. Without hesitation he sends his probes in and disrupts the attacker's code with a blast of binary logic. As the attacker had not been expecting such a counter-attack, $Me is able to neutralize the vulnerability that they were exploiting before they try again.  $Me gains 2 Mechanical skill points for this display of technical prowess. "
+          },
+          "a_bad": {
+            "job_level": -5,
+            "text": "$Me sees his chance to try out his brand new \"double-agent\" network probes to sniff out the root of the problem. Of course, he has to disable a few system security checks to get the probes to work, but $Me isn't worried — he can head off any intrusion at the pass himself. When $Me's commander asks to see him a few minutes later, $Me leaves his station unattended - and returns to witness a complete meltdown of the database server. Those disabled checks allowed some very malicious agents into the system, and they've lost days of unrecoverable classified data, some of which has leaked to outside sources. $Me's arrogance and disregard for protocol earns him a dishonorable discharge from the service - he's out of a job. "
+          },
+          "b_good": {
+            "money": 2000,
+            "text": "$Me has always been fascinated by cellular phone technology, and his days as a l33t hacker in his youth introduced him to several sophisticated ways of breaking into wireless conversations. Determined to trace the culprits, $Me obtains permission to execute a wide-range wireless sweep. When the next database attack goes down, $Me sweeps the local frequencies and manages to find a conversation about the attack on the airwaves! By using the phone number he retrieves, $Me is able to track the conversants through their service providers, which eventually enables warrants and arrests in the case. The department is ecstatic, and $Me reaps a windfall of §2000 thanks to an internal reward for the criminals' capture. "
+          },
+          "b_bad": {
+            "money": -3500,
+            "text": "Upon receipt of his orders, $Me decides the best approach is to immediately tap all communication lines that lead to the database, thereby catching the incoming transmission of the hack, and hopefully figuring out where it's coming from. If things go right, he'll have the whole thing wrapped up as soon as another hack attempt is made. Unfortunately for $Me things do not go right. A short time after the wire taps are in place, the telltale signs of a hack in progress start flashing on $Me's screen...but his wiretaps see no unusual traffic. It seems the hacker outsmarted him and must be physically tapping into the network somewhere within the building, rather than doing this long-distance! Before $Me has a chance to react, the hack is completed and some information is downloaded. Once word gets out that someone in the department is to blame, everyone, including $Me, is docked a week's pay."
+          }
+        },
+        "choice_a": "Network Probes",
+        "choice_b": "Wire-taps",
+        "prompt": "The enemy has made recent headway with its latest attempt to crack the SimCity Security Systems Database. $Me has been assigned to launch targeted counter-intelligence measures, but with the highly classified nature of all information within the agency, $Me finds himself in the embarrassing position of not knowing exactly who the \"enemy\" is. He tosses a few subtle questions out while in the lunch line, but begins to get the distinct feeling that no one in the bureau has any idea who or what it is that they are fighting against. However, orders are orders, and $Me is going to have to come up with something. He could play it new school, unleashing a horde of his newly coded \"double-agent\" firewall replicator network probes, or he could keep it old school and go with a barrage of wire taps and traces."
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0x8CCFA318",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Flight Officer",
+      "description": "Somebody has to drop those troops, deliver that cargo, and guard the air space over SimCity. There's a pay grade advance here, but earning your wings will require additional training with a flight simulator program at the base. Mechanical skill is a must and body skill is not far behind.",
+      "pay": 770,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 5,
+        "charisma": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": 72,
+        "hygiene": -120,
+        "bladder": -24,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -48,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 3000,
+            "text": "Knowing there is no time to lose, $Me activates his weapons system and locks onto the unidentified craft. Following standard operating procedure, he then duly warns the unidentified aircraft that it's about to be shot down unless it leaves…immediately. Receiving no reply, $Me decides to use his Mark 83 Radar Guided Homing Fire and Forget Exploding Missiles, or M83RGHFFEM for short. He fires a volley from 44 miles away, and waits for his computer while it confirms his kill. Only seconds later, $Me sees confirmation that he has hit his target. His radar also confirms that the target is going down. $Me notes the coordinates and returns home. Of course, none of this is official or on the record, and it never really happened...at least so says the SimCity Air Force. $Me is quietly rewarded for his service to his country with a §3000 bonus in his paycheck. "
+          },
+          "a_bad": {
+            "skills": {
+              "mechanical": -2
+            },
+            "text": "$Me hadn't really expected to meet up with any aircraft way out in the middle of nowhere—and in his panic, he completely forgets the firing sequence procedures. Desperately, he reaches for his flight manual, which he keeps handy for just such an emergency. Precious seconds slip away as $Me flips through the index looking for \"Firing Missiles\". After what seems like an eternity, he finds what he needs. Relieved and back in control, $Me grabs his controls and prepares to fire. It's right around that moment when he notices that his radar screen is blank. While he was scrambling to get his airplane ready to fire, his bogey spotted him and left the area in a hurry. Darn that index! $Me loses two Mechanical skill points for his dependence upon the manual."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$Me contacts the base and sets out for visual identification. Gleefully, $Me hits his afterburners and makes full use of his g-suit as he's hit by 7Gs of acceleration. It's not long before he sees his bogey. As $Me closes in for a better look, he describes what he sees: \"Base, looks like a cylinder from here... I can't tell what sort of jet it is. Wait, I think it sees me, it's moving. In fact....it's...incredible! It looks like it accelerated to well over Mach 10...holy cow, it disappeared! \" Hours later, $Me is welcomed back to home base, where he's immediately debriefed and sworn to secrecy. The SimCity Air Force quickly offloads all the recording hardware in his plane for study. While he gets no information from his debriefers, $Me knows he's seen something extremely unusual, and survived to tell the tale. $Me gains 1 Body Skill point for his expert flying."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me remembers how to handle contact with rogue aircraft: inform the base and get visual identification. After raising a radio alert, $Me hits the afterburners and quickly closes in on his bogey. As he moves in, $Me notices something rather unusual about his target: it's so slow that it can't possibly be any sort of normal aircraft. Straining his neck, $Me looks around, trying to spot it. As soon as he does, he understands what his instruments were telling him. It's a weather balloon! It seems some SimCity scientist's project has drifted way out of normal operating ranges. Fortunately for $Me there's nothing harmful about the balloon and he can continue his patrol. Unfortunately, it hardly calls for the level of alertness that he caused when he radioed in his alert. Although no harm was done, $Me gains a reputation for \"crying wolf\" and loses 1 Charisma point."
+          }
+        },
+        "choice_a": "Engage",
+        "choice_b": "Contact Base",
+        "prompt": "Growing weary of all the \"Peacetime\" restrictions—no dog-fighting with commercial airliners, no buzzing private control towers, no launching laser guided missiles into peaceful civilian protests—$Me and his fellow Flight Officers decide to make a little fun for themselves. They hop in a couple of fighter jets and head out to international waters, where the rules get a bit more \"fuzzy\" when it comes to 'who blew up who first with a heat-seeking computer aided anti-aircraft missile.' Within minutes, $Me spots a pair of bogeys who are clearly far from home, maybe even as far as RedCity—but wherever they're from, things are about to get a whole lot more interesting. Should $Me engage the enemy, or attempt to establish radio contact and warn the unidentified aircraft that they are trespassing in SimCity controlled air?"
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0x8CCFA318",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Senior Officer",
+      "description": "You survived your Airborne tour and made it to \"the brass\". You're well respected and your counsel is often sought. More charisma training will improve your speeches and working out will help you maintain your fitness level. Work on these areas if you want to move on to Commander.",
+      "pay": 812,
+      "start_hour": 8,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 5,
+        "body": 6,
+        "charisma": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": 72,
+        "hygiene": -96,
+        "bladder": -72,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 96,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1,
+              "charisma": 1
+            },
+            "text": "$Me's junior officers are visibly spooked, and he makes the call to do the search himself. Fortunately, $Me has spent training time in outdoor survival—and one basic technique taught to every survival student is the art of tracking amphibians in terrestrial environments. It's not long before $Me spots the frog and makes his move. Taking his field jacket off, he carefully uses it to scoop up the toad, making sure that no part of the frog touches his skin. He'll have to get a new jacket, but there's no helping that now. Quickly $Me radios for a EVAC and relays the frog to the hospital. A few days later, the poisoned soldier gratefully thanks him for the rescue, and good-naturedly sits through $Me's lecture about frog safety. $Me gains 1 Body point for his performance in the woods, and 1 Charisma point for the added respect he has gained from his troops. "
+          },
+          "a_bad": {
+            "skills": {
+              "mechanical": -1,
+              "charisma": -1
+            },
+            "text": "Frogs can be extremely poisonous, and $Me does not want to risk anyone else in his command looking for this potential killer—so he sets off on his own. The ground is quite dry, and there are hardly any signs visible to his trained eye. The woods seem devoid of life. $Me desperately tries to retrace his steps (and the frog's), but to no avail. It's not until half an hour later that he spots the bright colored miscreant hiding in the shade. He manages to capture it and send it back to the Hospital, but it's too late for the soldier. Although not enough poison was present to cause a fatal injury, the soldier sustained severe trauma to his nervous system and will likely be discharged from the service. Devastated by the news, $Me feels completely lost as guilt due to his failure destroys his self-confidence. $Me loses 1 Charisma and 1 Mechanical skill point due to his depression. "
+          },
+          "b_good": {
+            "money": 5,
+            "text": "This is no time to be a hero: every second counts! $Me orders his officers to help search for the missing frog. It's not long before the trail is found, as most officers are proficient in amphibian tracking in terrestrial environments (one of the most popular elective classes at the Academy).  They find the frog hiding under some leaves. Together, the officers fashion a makeshift cage and trap the frog without bringing it into contact with their skin. Once they have completed the capture, they rush off in an airlift to the hospital. The medical staff determines the poison as soon as they see the frog, and they quickly apply the antidote to the affected area. The doctors commend the team, as it turns out the poison would have been crippling for the soldier had they not administered the exact antidote as quickly as they did. $Me gains a performance bonus of $5000 for his role in the rescue. "
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "This is no time to be a hero: every second counts! $Me orders his officers to help search for the missing frog. It's not long before the frog is found, and the officers close in for the capture. Before $Me can react, several of them reach forward and grab the frog . . . only to fall senseless to the ground. In their haste, $Me's officers have forgotten their frog safety training! Frantically, $Me calls for an airlift for the stricken officers. The remaining soldiers help $Me capture the frog safely and deliver it to the hospital. While they arrive in time to administer an antidote to most of $Me's officers, the first victim is not so lucky: the frog's poison has done lasting damage to his nervous system. As senior officer present, $Me takes full responsibility for the improper toad safety procedures in the field, and is demoted for endangering the safety of his team."
+          }
+        },
+        "choice_a": "Search alone",
+        "choice_b": "Whole Squad",
+        "prompt": "While out on a routine inspection patrol in the rocky SimCity foothills, a lieutenant in $Me's division encounters a rare species of poisonous frog. $Me spots the danger immediately and calls out a warning, but is too late, and the soldier drops to the ground unconscious. The ailing Sim is rushed back to base camp. During the confusion, the frog manages to slip away unnoticed. $Me knows the importance of identifying the poison in order to improve the soldier's chance of recovery. As an experienced soldier, $Me is quite capable of finding and safely capturing the frog, but it might take too long. If he orders the rest of his unit to help him find the frog, he's not sure that they'll be able to capture it safely. Should $Me attempt a potentially lengthy search by himself, or should he have his squad help out?"
+      },
+      "vehicle_guid": "0x4C413B80",
+      "outfit_guid": "0x8CCFA387",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Commander",
+      "description": "Your great leadership accomplishments have brought you to the post of Commander. No more dodging bullets and crawling under barbed wire. But don't get all soft and flabby because it's been whispered that you're being considered as a potential candidate for astronaut. You'll have to show exceptional mechanical and body skills to get that honor.",
+      "pay": 840,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 5,
+        "body": 7,
+        "charisma": 5
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": 168,
+        "hygiene": -72,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me refuses to be bullied by someone just because they outrank him. Ignoring the veiled warnings, $Me arranges for a swift trial of the soldiers, and ensures that every protocol is followed to the letter.  As the date of the court marshal approaches, $Me finds himself receiving death threats and harassing phone calls and emails - yet he does not arrange for a pardon. During the trial, the General's son drops a bomb: he reveals that he was framed by his own father for attempting to expose his dad's scandalous traffic in government secrets. The evidence produced by the defense is overwhelming — the soldiers are acquitted, and the General is jailed for treason and removed from the Service. In the course of the proceedings, $Me is hailed for standing up to the General's pressure - so much so that the new General sees to it that $Me receives a promotion to Astronaut."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1,
+              "charisma": -1
+            },
+            "text": "$Me fears for his job safety, but at the same time he can't stand by and watch the General make a mockery of the military. He informs the appropriate individuals about the accusations and arranges for a court date. Almost immediately, life on the job becomes unbearable. \"Mysterious\" computer failures, thefts from his office, and threatening phone calls abound. $Me is astonished that his coworkers are willing to sit by and watch this happening to him. Eventually, one of $Me's mentors recommends that he take an extended leave until things cool off. Facing no other option, $Me takes a sabbatical. When he returns, $Me finds that he has lost 1 Body point and 1 Charisma point during his rest, but is otherwise left alone in the aftermath of the trial."
+          },
+          "b_good": {
+            "money": 30,
+            "text": "$Me is so close to Astronaut that he can taste it - and while it feels somewhat wrong, this seems like the perfect way to move up. An anonymous tipster informs $Me that a pardon would be \"amply rewarded.\" $Me heeds the whispered warnings and threats, and paves the way for a swift, silent pardon. He waits for his reward, and in a few days he is wired §30,000 from an anonymous donor \"for his continued silence.\" But the promotion $Me was hoping for never comes — and $Me later discovers that not only was the General's son guilty, but he continued to abuse his position after the pardon. $Me is left feeling betrayed, having only the §30,000 in \"dirty\" money to console him in shame and disappointment.   "
+          },
+          "b_bad": {
+            "money": -10,
+            "job_level": -1,
+            "text": "The General is an intimidating person, and $Me fears for his safety if he does not acquiesce to his wishes. $Me quietly admits defeat and pulls some strings in order to arrange for a full pardon in the matter. It is only a few weeks later that the news breaks: the division is being investigated by the government for allegations of corruption and wrongdoing. The General is charged and convicted of treason, but in the process he implicates $Me as a conspirator for his role in the pardons of his guilty son. $Me is reprimanded, fined §10,000, and is demoted to Senior Officer."
+          }
+        },
+        "choice_a": "Book 'em",
+        "choice_b": "Pardon 'em",
+        "prompt": "One dreary morning, $Me receives a confidential memo informing him that several recruits have been accused of leaking sensitive government information to enemy factions. While this would ordinarily be a cut-and-dry case (court marshal and dishonorable discharge, plus jail time), one of the accused is the son of a very high-ranking, powerful General. Over the course of the day, $Me is \"informed\" that perhaps it might be best if he quietly pardoned the offenders and let them off the hook. $Me's conscience is torn - should he stick to the rules and risk the General's wrath, or should he take the easy way out?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x8CCFA387",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Astronaut",
+      "description": "One of the highest achievements for a military lifer like yourself. Fame and fortune climb with each mission into space, and you're in the best physical shape of your life. Keep working on your skills if you want to become one of the most influential people in the country.",
+      "pay": 1094,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 6,
+        "body": 10,
+        "charisma": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -120,
+        "hygiene": -48,
+        "bladder": -24,
+        "energy": -96,
+        "fun": 240,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me finds Venus far more exciting than the bottom of our own ocean. At the moment, the SimSpace Program can use all the good publicity it can get, and winning the Venus challenge is worth a lot of media points. Before $Me really has time to think about it, the countdown has started and he's sitting at the Virtual Console, getting the feel of the probe. With practiced ease, he starts the landing procedures. He knows that the signal lag caused by the huge distance between Venus and Earth is so severe that if anything goes wrong, the probe will be history before he knows it. But $Me manages a perfect maneuver. Without so much as a single engine misfire, the sturdy SimCity Venus Probe sets down on the basaltic Venusian rocks. The weather today is very mild: only 894 degrees Fahrenheit. A very nice day on Venus, and a very good day for $Me and the SimSpace program. $Me is promoted to General."
+          },
+          "a_bad": {
+            "job_level": -9,
+            "text": "The decision is made to let $Me attempt the remote landing of the Venus probe. Very carefully, he guides the probe down - but $Me can't help thinking that there's something very wrong. He's not quite sure what the problem is, but the feeling won't go away. Unable to put words to his feeling of doom, he continues the landing procedure. Carefully, he watches the telemetry and applies thrust to brake the probe—but his stomach sinks as he sees that the probe is not responding! What's going on? Suddenly $Me understands: he'd completely forgotten about the time delay between when the signals are sent from Venus, and when he receives them on earth! The braking thrusters eventually fire, but too late — $Me watches in horror as the probe smashes onto the surface of Venus at a disastrous velocity. It seems that this mission is over, as is $Me's career in the military.\r"
+          },
+          "b_good": {
+            "money": 50,
+            "text": "Venus is an extremely harsh environment. $Me knows that there's nothing he can do to speed up the landing of the probe. If he wants praise for discovering uncharted territories, he's going to have to look to Earth's own oceans. Without any hesitation, $Me storms into the SimSpace board room and proposes his aquatic plan. Expertly avoiding the question about just how he funded his side-project, $Me convinces everyone that his project is exactly what they need. In a matter of minutes, activity bustles in $Me's office as scientists cram into it to hear his briefing. Just a few days later, word of the expedition \"leaks\" and anticipation is high. With such exciting explorations going on close to home, people forget about Venus and \"ocean-fever\" grows. $Me's plan succeeds beyond expectations, and $Me is awarded a §50,000 National Innovators Award for his project."
+          },
+          "b_bad": {
+            "money": -25,
+            "text": "Knowing that there is no purpose in attempting a haphazard Venus landing that could endanger the program, $Me decides to unveil his ocean exploration project and propose it as a solution. He prints out copies of his reports, gathers his pile of dusty proposals, and lugs them to the Space Director's office. After spending half an hour introducing his pet project, the generals convene for a short meeting. Quicker than he thought possible, $Me's office is ransacked of all material pertaining to his project so that SimSpace can fully develop the program. Unfortunately for $Me, he's deemed too important to the Venus project and he's permanently assigned to see it through. Meanwhile, development on the Oceanus probe continues—without $Me's help. To add insult to injury, $Me is fined §25000 for misappropriation of government assets for personal project use."
+          }
+        },
+        "choice_a": "Explore Venus",
+        "choice_b": "Explore Ocean",
+        "prompt": "$Me and his crew have been training to command the first remote probe to land on the surface of Venus, but recent satellite images have revealed what may be the final stages of a mobile launch platform in the heart of RedCity. This could be bad for $Me's career: it appears as though RedCity may beat him in the space race. But $Me has a secret weapon: It's a mission that would use very similar technology as the Venus lander, but would transform the module into a submersible to explore the vast uncharted depths of the ocean floor. $Me can put the Venus mission into overdrive and attempt to land the module prematurely, or $Me could scrap the mission and put \"Operation Unknown Ocean\" into full effect."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0CC8FB0A",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "General",
+      "description": "Your organizational genius has earned you the rank of general, the top of the top brass. Your day is filled with government officials requesting your wise counsel and a book deal for your memoirs is looking good. Is your home life as successful as your professional life?",
+      "pay": 1138,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 8,
+        "body": 10,
+        "charisma": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -144,
+        "comfort": 120,
+        "hygiene": -48,
+        "bladder": -168,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 20,
+            "text": "$Me doesn't want to lose that satellite, and he confidently informs the President that they should send up an intercept team immediately to correct the satellite's orbit, and to junk it if need be. $Me hand-picks the team and stations himself in Mission Control, ready to give commands to the team at a moment's notice. The astronauts were trained by $Me himself, and they skillfully maneuver the robotic arm to snag the delicate equipment and change its course—without knocking it into a collision course with the planet.  Several specialists go out and work on the satellite directly, correcting the navigational systems and repairing the broken reflector that started it all. $Me's leadership and his skilled team manage to save the billion-Simoleon satellite, and prevent any risk to the planet. $Me is awarded §20,000 as a performance bonus, and his team becomes the stuff of SimSpace legend."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "skills": {
+              "mechanical": -2,
+              "charisma": -2
+            },
+            "text": "$Me doesn't know much about the satellite, but it sounds easy enough to send up a spaceship and knock the satellite back into alignment. He informs the President that they should send up a crew to correct the situation—but in a fit of either heroism or egotism, he insists upon leading the crew personally into space. Despite protest from some of his colleagues, $Me makes good on his plans and launches into orbit with the rest of his crew. But $Me hasn't been up in space in ages. He becomes disoriented during a spacewalk at the satellite and accidentally damages a reflector with his umbilical cord. $Me's crew has to bail him out since his cord has become damaged, and he spends the rest of the mission onboard the spaceship, watching his team become heroes. $Me loses 2 Mechanical points and 2 Charisma points as a result of his stubborn \"heroics\", and is demoted to Astronaut to work on his spacewalking skills. "
+          },
+          "b_good": {
+            "money": 55,
+            "text": "$Me does a quick analysis and determines that it's safer and cheaper to neutralize the satellite than to try and salvage it. He gains authorization to use the national defense missile systems to shoot down the satellite over the ocean. It's a risky operation, and his aim needs to be perfect — there may not be a chance for a second shot. When the satellite is seen entering the atmosphere, $Me descends into a buried bunker that serves as the defense command center. With sweaty hands, he enters his command code, takes aim, and fires. The entire control room is silent as they watch the missile making its way — if this misses, they're in big trouble. Like clockwork, the missile makes its mark and destroys the satellite far from any signs of civilization, and the debris falls harmlessly over the ocean. $Me is commended and receives a §55,000 reward for averting a disaster."
+          },
+          "b_bad": {
+            "job_level": -10,
+            "text": "$Me considers the options, and decides that an outer space mission is too expensive. After talking it over with the President, $Me convinces him that a missile intercept is the best and most direct option. $Me spends the next few days in intense planning meetings. He begins to realize that perhaps the spaceship approach is the better plan, and that he's out of his league, but $Me never speaks up or asks for assistance, stubbornly wishing to complete this task on his own. When the day comes and the satellite falls to Earth, $Me descends into Defense Command, prepares, and fires - but his calculations were wrong! His missile barely grazes the satellite before self-destructing, and the military is forced to evacuate part of a coastal city. The resulting impact costs billions to repair and scares the public—and $Me loses his job due to his poor judgment."
+          }
+        },
+        "choice_a": "Intercept",
+        "choice_b": "Vaporize",
+        "prompt": "It's a quiet day in $Me's posh, oak-paneled office suite when his private phone springs to life. Picking it up, $Me is mildly astonished to recognize the President's voice on the other end of the phone line. Apparently, there is credible evidence that a major satellite may be breaking orbit irregularly, putting it at a crash risk with several highly populated areas. It's a serious concern, and the President wants $Me's advice as a veteran of land, air, and space.  Should they make an emergency shuttle launch to intercept the satellite, or should they attempt to use their sophisticated missile system to vaporize the falling satellite into harmless debris?"
+      },
+      "vehicle_guid": "0xAC43E058",
+      "outfit_guid": "0x8CCFA3D8",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

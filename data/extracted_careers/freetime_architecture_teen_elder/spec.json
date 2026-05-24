@@ -1,0 +1,194 @@
+{
+  "name": "Architecture",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x53E1C30F",
+  "upgrades_to_guid": "0xF3E1C301",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Cement Mixer",
+      "description": "Not exactly the most glorious job in the world, but someone needs to mix the cement. This entry level job requires no real skills other than a little attention to detail and the desire to keep going to a job where you mix cement all day long.",
+      "pay": 56,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -192,
+        "fun": -96,
+        "social_public": 24,
+        "social_family": -24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Luckily for $me, all the ingredients were already poured into the mixer. $me is able to meet the quota and is promoted to Brick Layer."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "At the end of the mixing process the cement fails to form and is unusable. $me fails to meet the quota and is fired from his job."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me begins to remake the cement batch and with little material lost he is able to make up the time and deliver the quota by the end of the day. $me is promoted to Brick Layer."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me begins to remake the cement batch but his boss is furious when he finds out that he wasted materials from the previous batch. $me is scolded and is fired from his job."
+          }
+        },
+        "choice_a": "Continue with this batch",
+        "choice_b": "Restart and make a new batch",
+        "prompt": "The factory receives a huge order of cement from a very prestigious company. The boss tells $me that this could be the break that the company needs to bring in more business in the future. $me is ordered to make twice the amount of cement he usually makes. So $me has a great idea of having two mixers going on at the same time, cutting his work time in half. As $me is pouring ingredients into the mixer he notices that his shoes are untied. He proceeds to tie them and forgets how much of the ingredients he has already poured in. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Brick Layer",
+      "description": "You've moved off the factory floor and onto lots where actual homes are being built! Doing your small part to help erect structures both residential and commercial, laying bricks and spreading that goop to make them stick together is only a bit tougher than mixing cement. Learn enough about bricks, though, and you might just get to supervise other people doing it.",
+      "pay": 76,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -72,
+        "bladder": -24,
+        "energy": -192,
+        "fun": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "By adding more bricks the sinking side of the wall, $me is able to complete building the wall with no sign of structural defects to the wall. Plus, it seems to look good on the uneven terrain. The foreman reviews $me's work and congratulates him on a job well done and his ingenious design. $me receives $100."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me begins to add more bricks to the falling wall hoping it will even out on the top. As $me begins layering bricks on the top, the wall begins to tilt forward slowly until, with a full crashing motion, it comes down. The once promising wall is nothing more than mere debris shattered like broken glass. Disappointed at $me's actions, his boss is forced to make him work back as a cement mixer until $me learns his lesson."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Not pleased with what has unfolded, $me begins to reconstruct the failing section of the wall. $me works diligently and quickly to catch up on lost time. Sweat pours down his face and his back muscles begin to ache from the uncomfortable bending over this job requires. His foreman came by to check on his progress and is surprised that $me was able to analyze his problem and decide the best approach while on the job. Admiring his ability to do things right, the foreman helps $me to complete the wall. $me receives a point of logic."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me begins to rebuild the section of the wall that is sinking. He makes sure the foundation is sturdy enough before he begins this time. Rebuilding that section of the wall, however, takes the entire rest of the day and $me is unable to complete the task that was assigned to him. Furious by his slow progress, $me's boss decides to demote him back to cement mixer."
+          }
+        },
+        "choice_a": "Add more bricks",
+        "choice_b": "Rebuild the wall",
+        "prompt": "$me is ordered to build a wall near the side of a road near an elderly home. This was due to a complaint that nearby traffic was disturbing the members of the home. As $me is building the wall, he notices part of the wall sinking into the ground. The incomplete wall can be seen to be deforming on the soft foundation leading to an imperfect wall structure. The wall must be complete by the end of the day. Should $me rebuild part of the sinking wall or add more bricks to it?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Foreman",
+      "description": "Finally in charge of more than just yourself, you've made foreman of the construction team! Your initiative has been noticed. Now put a little logic behind that mechanical knowledge of yours and someone might actually mistake you for an architect.",
+      "pay": 102,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "creativity": 1,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -120,
+        "bladder": -96,
+        "energy": -120,
+        "fun": -72,
+        "social_public": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 200,
+            "text": "The construction vehicles soon arrive and repair on the road begins. $me is able to direct each of the workers efficiently and gets the job done ahead of time. $me's boss is so impressed that $me is rewarded with $200."
+          },
+          "a_bad": {
+            "money": -102,
+            "text": "$me waits a couple hours for the vehicles to arrive. There is no sign of them when he receives a phone call. The person on the line says that the vehicles will not arrive today as they are scheduled for construction work at a nearby office and there are no extras he can use. After wasting three hours of company time and failing to deliver on the promised work, $me's pay for the day is cut."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$me starts shouting out orders to his fellow colleagues, directing them to repair this road. Through the long hard day, $me is able to keep his head up and stay focused. He is able to get the work done by the promised time and he is awarded with a $100 bonus."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "$me begins to order his colleagues around the damage areas, telling them what to do. The limited tools they have and the use of pure manual labor makes a few of the workers unhappy and impatient. One of his workers begins an argument with another co-worker and a fight breaks out. $me is able to stop the fight but is forced to send both of the involved workers home. The repair on the road is delayed and $me is unable to complete the work by the promised time. $me is scolded by his lack of leadership and loses a logic point."
+          }
+        },
+        "choice_a": "Call in the heavy machinery",
+        "choice_b": "Have the workers start with what they have",
+        "prompt": "$me receives an emergency road work request: there was a major car crash and the ensuing fire has destroyed part of a major roadway. $me is in charge of the repairs on the road and has to try and complete the work as soon as possible. When $me gets to the site, he surveys the damages and draws up a repair plan in his head. $me can either call in heavy machinery to help do the work or have all his workers there and use hand tools. What should he do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB420F1FF",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

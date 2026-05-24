@@ -1,0 +1,594 @@
+{
+  "name": "Demonology",
+  "description": "A scholarly career for the magically inclined Sim with a strong constitution and excellent handwriting. Demonologists combine historical research, comparative theology, and the very, very careful practice of contained summoning, advising governments and faith institutions on matters of contact and containment. Field work is rare, well-funded, and not for the easily startled.",
+  "age_range": "Adult",
+  "handle": "PocketArC",
+  "guid": "0xD3A65B0F",
+  "career_reward_guid": "0xAE8D50B2",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Footnote Hunter",
+      "description": "Every great demonologist starts in the stacks. You'll spend your evenings squinting at reference manuscripts, cross-checking translations, and waving away small clouds of book dust. Bring a thermos. Bring a flashlight. Try not to read the underlined bits out loud.",
+      "pay": 220,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -192,
+        "comfort": -240,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -240,
+        "fun": -144,
+        "social_public": -168,
+        "social_family": -96
+      },
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "Forge Slip",
+        "choice_b": "Ask Politely",
+        "prompt": "A senior demonologist has asked $Me to locate a particularly obscure translation of the Codex Veronaville before tomorrow's lecture. The library catalog suggests two paths: the restricted-access basement archive (which would require forging a permission slip), or the private collection of an eccentric retired professor across town who is rumored to lend things to anyone who asks nicely. The lecture is at nine. The library closes at ten.",
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me crafts a convincing slip and slips into the archive after hours. They find the codex, copy the passage, and are back at their desk before sunrise. The senior demonologist is impressed by the speed and quality of the research and $Me earns 1 Logic skill point."
+          },
+          "a_bad": {
+            "money": -220,
+            "text": "The night librarian recognizes the senior demonologist's signature and finds it suspicious. $Me is reported to the dean's office, the lecture is postponed, and $Me is fined §220 from their pay for misuse of departmental letterhead."
+          },
+          "b_good": {
+            "money": 300,
+            "text": "The retired professor is delighted to have a visitor, makes a proper pot of tea, and hands over a beautifully annotated copy of the codex along with three hours of commentary $Me hadn't asked for but is grateful to have. $Me leaves §300 richer in unexpected research stipend, and with the home phone number of a man who knows where the bodies are buried."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "The retired professor turns out to be in the middle of a long argument with the university and refuses on principle. $Me returns empty-handed, the lecture goes poorly, and $Me loses 1 Logic skill point trying to forget the whole afternoon."
+          }
+        }
+      }
+    },
+    {
+      "title": "Salt Apprentice",
+      "description": "Before they let you summon anything, they make you draw circles. Lots of circles. You'll learn the geometry of containment, the chemistry of the various salts, and how to pour at a steady rate while a senior practitioner watches you like a hawk. Whatever you do, don't sneeze.",
+      "pay": 340,
+      "start_hour": 17,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -216,
+        "thirst": -192,
+        "comfort": -192,
+        "hygiene": -144,
+        "bladder": -192,
+        "energy": -240,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -96
+      },
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "Finish It",
+        "choice_b": "Start Over",
+        "prompt": "$Me is alone in the practice room laying down a triple-banded protective circle for tomorrow's containment exam. Halfway through, they realize they've used the wrong grade of Himalayan salt — close enough that no instructor would probably notice, but technically not what the syllabus specifies. They could finish with the wrong salt and hope nobody checks, or start over from scratch and risk being late for their evening shift.",
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "cleaning": 1
+            },
+            "text": "The exam comes and goes, the instructor doesn't check, and $Me passes with high marks for their elegant circle work. The relief is enormous. $Me gains 1 Cleaning skill point and a private resolution to never, ever do that again."
+          },
+          "a_bad": {
+            "money": -340,
+            "text": "The instructor walks the perimeter with a salt scope, fails $Me on the spot, and sends them back to refresher week. $Me loses §340 in tuition for the make-up course and develops a recurring nightmare involving the salt scope."
+          },
+          "b_good": {
+            "money": 200,
+            "text": "$Me starts over, finishes late, gets to their shift sweaty but on time, and their redone circle passes the exam without comment the next morning. Integrity is its own reward — and a §200 bonus from the instructor, who saw the whole thing from the doorway."
+          },
+          "b_bad": {
+            "skills": {
+              "cleaning": -1
+            },
+            "text": "$Me starts over and the second attempt comes out shakier than the first. They pass the exam but their confidence is rattled, and $Me loses 1 Cleaning skill point double-checking everything for the rest of the week."
+          }
+        }
+      }
+    },
+    {
+      "title": "Junior Inscriber",
+      "description": "You've graduated from salt to ink, and now the master texts are open in front of you. Your job is to copy glyphs onto vellum, slate, and (occasionally) somebody's basement floor — perfectly, every time. A wobbly line isn't just embarrassing. A wobbly line is how Tuesday gets ruined for everyone.",
+      "pay": 510,
+      "start_hour": 13,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -144,
+        "hygiene": -120,
+        "bladder": -168,
+        "energy": -216,
+        "fun": -96,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "Use Wax",
+        "choice_b": "Use Ink",
+        "prompt": "$Me has been commissioned to inscribe a banishment sigil on the marble floor of a private collector's wine cellar — a paying gig, off the books. The collector wants the sigil drawn in red wax for aesthetic reasons, but the master text $Me studied specifies black ink only. The wax would look stunning. The ink would actually work.",
+        "outcomes": {
+          "a_good": {
+            "money": 700,
+            "text": "$Me uses the wax. The collector is thrilled, the wine cellar continues to behave, and nothing especially demonic happens for at least six months. $Me pockets §700 and a glowing recommendation that travels quickly through the collector's circles."
+          },
+          "a_bad": {
+            "money": -400,
+            "text": "The wax sigil holds for exactly three weeks before something in the wine cellar takes an interest. $Me is called back urgently to redo the work in proper ink — for free — and the collector requires that $Me cover the §400 cost of the rare bottles broken during the incident."
+          },
+          "b_good": {
+            "money": 900,
+            "text": "$Me politely insists on the ink, explains why, and the collector respects the professionalism. The sigil holds beautifully. $Me earns §900 and an introduction to the collector's much wealthier brother, who has an entire library that smells slightly of sulfur."
+          },
+          "b_bad": {
+            "money": -300,
+            "text": "The collector is offended and cancels the contract on the spot, paying $Me a kill fee but leaving a sharp note with the local inscribers' guild. $Me loses §300 of expected income and spends a week explaining themself in the back room of the guildhall."
+          }
+        }
+      }
+    },
+    {
+      "title": "Containment Technician",
+      "description": "You're in the room now, although not at the front of it. As Containment Technician you assist the senior demonologist by monitoring the circle, trimming the candles, and watching everyone's breathing — including your own. The job is mostly standing very still and looking very calm. The pay reflects the standing.",
+      "pay": 680,
+      "start_hour": 19,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 2,
+        "creativity": 3,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -240,
+        "energy": -216,
+        "fun": -96,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "Fix Quietly",
+        "choice_b": "Alert Senior",
+        "prompt": "During a routine evening summons, the senior demonologist asks $Me to top up the salt on the eastern arc of the circle. As $Me kneels to do it, they notice that one of the sigils on the inner ring has a small but real scratch in the wax — possibly from a wandering moth, possibly from something else. The summons is already underway. $Me can either quietly fix the sigil between syllables, or step outside the circle to alert the senior practitioner.",
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me works smoothly and unobtrusively, repairing the sigil with a steady hand. The senior demonologist notices and afterwards offers a long, careful compliment over coffee. $Me gains 1 Logic skill point and an unofficial mentorship that will pay off for years."
+          },
+          "a_bad": {
+            "skills": {
+              "cleaning": -1
+            },
+            "text": "$Me's hand wobbles slightly, the repair is noticeable, and the senior demonologist sees it during the closing. The senior is unhappy with the unsanctioned improvisation and writes a critical note in $Me's file. $Me loses 1 Cleaning skill point."
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$Me steps out of the circle and signals discreetly. The senior pauses, assesses, makes the repair themself, and afterwards thanks $Me publicly for noticing. $Me's reputation among the staff goes up two notches overnight, and the department adds a §500 alertness bonus to their next paycheck."
+          },
+          "b_bad": {
+            "money": -680,
+            "text": "Stepping out of the circle mid-ritual breaks a containment seal. The summoning collapses, the lights go out, and the cleanup takes most of the night. $Me is docked a full day's pay of §680 to cover replacement materials."
+          }
+        }
+      }
+    },
+    {
+      "title": "Lesser Summoner",
+      "description": "You've got your license, and you've got your first contract: probably a household imp, possibly the demon of always-cold soup. Either way, it's your circle, your incantation, and your paperwork in triplicate afterwards. Welcome to the field. Try not to look too pleased with yourself.",
+      "pay": 900,
+      "start_hour": 16,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 3,
+        "creativity": 4,
+        "charisma": 2,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "Honor Contract",
+        "choice_b": "Capture for Study",
+        "prompt": "$Me has been hired to dismiss a household imp from a quiet bungalow in Pleasantview. Upon arrival, they realize the imp is actually a relatively rare specimen — one that several research libraries would pay handsomely to study. The contract specifies dismissal. The imp is unaware of either option and seems to be reading a magazine.",
+        "outcomes": {
+          "a_good": {
+            "money": 1200,
+            "text": "$Me dismisses the imp cleanly, files the paperwork in triplicate, and pockets the full fee. The homeowners are delighted and recommend $Me to three neighbors, earning them §1,200 in referral fees over the following month."
+          },
+          "a_bad": {
+            "money": -900,
+            "text": "The dismissal goes by the book, but $Me realizes too late that the imp had been quietly holding back something far less pleasant. The bungalow now requires an emergency cleanse, and $Me has to refund §900 and absorb the bad review."
+          },
+          "b_good": {
+            "money": 2000,
+            "text": "$Me carefully captures the imp in a research-grade containment jar and delivers it to the university. The homeowners are puzzled but satisfied; the university is thrilled. $Me earns §2,000 and a co-author credit on a forthcoming paper they didn't write."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The capture goes badly, the imp escapes into the chimney, and the homeowners' bungalow now has a much louder problem than it started with. $Me is dropped by the agency and demoted back to Containment Technician."
+          }
+        }
+      }
+    },
+    {
+      "title": "Field Demonologist",
+      "description": "Out of the lab, into the world. As a Field Demonologist you'll travel to private residences, unsettled chapels, and the occasional unhappy office building, doing your level best to identify, contain, and dismiss whatever's making the lightbulbs hum like that. Per diem is generous. Bring your own salt.",
+      "pay": 1200,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 5,
+        "creativity": 5,
+        "charisma": 3,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -144,
+        "bladder": -168,
+        "energy": -192,
+        "fun": -48,
+        "social_public": 96,
+        "social_family": -120
+      },
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "Respect Refusal",
+        "choice_b": "Notify Diocese",
+        "prompt": "$Me is called to investigate strange occurrences at a small chapel three towns over. After two days of careful work, they determine that the chapel is fine — the priest, however, is in the early stages of a possession they haven't admitted to anyone. The priest is firm: they are fine, the chapel is the problem, and they do not consent to any procedure on themself.",
+        "outcomes": {
+          "a_good": {
+            "money": 1800,
+            "text": "$Me respects the refusal, writes a polite report, and leaves a discreet note with the church administration suggesting they check in. Two weeks later the priest seeks treatment voluntarily and credits $Me's tact for making it possible. $Me earns §1,800 in delayed referral fees."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The priest's condition worsens within days. The diocese learns about $Me's silence and lodges a formal complaint with the demonologists' board, and $Me is demoted back to Lesser Summoner pending review."
+          },
+          "b_good": {
+            "money": 2500,
+            "text": "$Me writes to the diocese against the priest's wishes. The diocese responds quickly and gratefully, the intervention is successful and discreet, and $Me earns §2,500 in commendation and a permanent spot on the diocese's preferred consultant list."
+          },
+          "b_bad": {
+            "money": -1500,
+            "text": "$Me notifies the diocese, who handle the matter clumsily and publicly. The priest is humiliated, the chapel loses parishioners, and $Me's reputation in the region costs them §1,500 in canceled contracts over the next month."
+          }
+        }
+      }
+    },
+    {
+      "title": "Ranking Demonologist",
+      "description": "You've got the title, the reputation, and a tiny office on the second floor with a real door. Most of your day is now spent on theory, peer review, and gently steering younger demonologists away from career-ending mistakes. You'll still take the odd case, but only the interesting ones.",
+      "pay": 1500,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "logic": 6,
+        "creativity": 6,
+        "charisma": 5,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 96,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -144,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -48
+      },
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "chance_card": {
+        "choice_a": "Reject",
+        "choice_b": "Help Privately",
+        "prompt": "A junior colleague has submitted a paper proposing a new banishment technique that, if it works, would dramatically simplify field work — but $Me has reviewed the math and identified one likely fatal flaw the colleague has missed. The deadline for peer review is tonight. $Me can either reject the paper outright with a sharp note, or quietly contact the colleague first and offer to help fix the flaw before submission.",
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me rejects the paper formally. The colleague rewrites it correctly over the following months, and the eventual published version credits $Me's review in the acknowledgments. $Me gains 1 Logic skill point and a reputation for rigor."
+          },
+          "a_bad": {
+            "money": -700,
+            "text": "The colleague is humiliated, leaves the field, and takes their (otherwise promising) research with them. $Me's department head writes a sharp note about collegiality and docks §700 from $Me's next discretionary bonus."
+          },
+          "b_good": {
+            "money": 3000,
+            "text": "$Me contacts the colleague privately, walks them through the problem, and the corrected paper is published to wide acclaim — with $Me listed as a co-author. $Me earns §3,000 in royalties and a lasting professional alliance."
+          },
+          "b_bad": {
+            "money": -1200,
+            "text": "The colleague feels patronized rather than helped, accuses $Me of taking credit, and the matter ends up before the ethics board. $Me is cleared but the proceedings drag on, costing them §1,200 in legal fees."
+          }
+        }
+      }
+    },
+    {
+      "title": "Diabolical Consultant",
+      "description": "When governments, archdioceses, and certain very large insurance companies have a problem they can't put in writing, you're who they call. You arrive, you observe, you recommend, and then you leave — and the file disappears into a drawer no one will open for forty years. The fee covers the silence.",
+      "pay": 1900,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "logic": 8,
+        "creativity": 7,
+        "charisma": 7,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 120,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -120,
+        "fun": -48,
+        "social_public": -48,
+        "social_family": -72
+      },
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "File Disclosure",
+        "choice_b": "Omit",
+        "prompt": "A government client has retained $Me to advise on a delicate matter: a senior official appears to have entered into a private agreement with an entity from below. The official is doing excellent work and the government would like to leave the arrangement intact. $Me's professional ethics, and the standard licensure terms, require them to file a disclosure. They could file the disclosure or quietly omit it.",
+        "outcomes": {
+          "a_good": {
+            "money": 5000,
+            "text": "$Me files the disclosure. The government acts on it discreetly, the official is quietly relieved (in both senses), and $Me's reputation for unflinching integrity earns them §5,000 in fresh retainers from clients who heard about the call they made."
+          },
+          "a_bad": {
+            "money": -3000,
+            "text": "The official's allies retaliate. $Me's name appears on an unflattering list, three contracts evaporate overnight, and $Me loses §3,000 in canceled work before the dust settles."
+          },
+          "b_good": {
+            "money": 8000,
+            "text": "$Me omits the disclosure. The government is grateful for the discretion, and $Me is paid §8,000 from a fund whose name no one can quite pin down on the wire transfer."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The omission is discovered during a routine audit. $Me's license is suspended for six months, the consultancy contract is voided, and $Me is demoted back to Ranking Demonologist while the board reviews the matter."
+          }
+        }
+      }
+    },
+    {
+      "title": "Demonological Envoy",
+      "description": "Congratulations, you're now the only sanctioned point of contact between the recognized Powers Below and the various ministries that would prefer to pretend none of this exists. Meetings are formal, infrequent, and always catered. Bring two languages. Bring better shoes.",
+      "pay": 2600,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 11,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "logic": 9,
+        "creativity": 8,
+        "charisma": 9,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": 120,
+        "thirst": 96,
+        "comfort": 144,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -144,
+        "fun": -24,
+        "social_public": 144,
+        "social_family": -96
+      },
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ],
+      "chance_card": {
+        "choice_a": "Proceed",
+        "choice_b": "Postpone",
+        "prompt": "A scheduled meeting with the recognized Powers Below has been moved up by two days, and the official translator is unavailable. $Me speaks the relevant language adequately but not perfectly. The agenda includes one item that is genuinely sensitive. They can either proceed with their own translation, or postpone the meeting and risk a formal protest from the other side.",
+        "outcomes": {
+          "a_good": {
+            "money": 6000,
+            "text": "$Me handles the translation with care and humility, asking for repetition where needed. The other side appreciates the effort, the sensitive item is resolved smoothly, and $Me earns §6,000 in diplomatic bonus from a grateful ministry."
+          },
+          "a_bad": {
+            "money": -4000,
+            "text": "A subtle mistranslation on the sensitive item creates a diplomatic incident that takes three months to walk back. $Me loses §4,000 in retainers and earns a reprimand from the ministry filed under their name in two languages."
+          },
+          "b_good": {
+            "money": 3000,
+            "text": "The other side accepts the postponement gracefully, and the rescheduled meeting goes well with the full translator present. $Me's caution is taken as a sign of professionalism, and they earn §3,000 in restored standing."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The other side takes the postponement as an insult. Relations cool, the ministry blames $Me, and a year of careful relationship-building is undone overnight. $Me is demoted back to Diabolical Consultant pending recovery of the channel."
+          }
+        }
+      }
+    },
+    {
+      "title": "Archdemonologist",
+      "description": "You're at the top. You preside over the annual symposium, you sign every licensure that goes out the door, and the demons themselves now mostly write ahead before dropping by. Your corner office has excellent ventilation and, for reasons no one will explain, windows that open inward.",
+      "pay": 4900,
+      "start_hour": 12,
+      "hours_per_day": 6,
+      "family_friends": 13,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "logic": 10,
+        "creativity": 10,
+        "charisma": 9,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": 192,
+        "thirst": 144,
+        "comfort": 192,
+        "hygiene": 96,
+        "bladder": -48,
+        "energy": 96,
+        "fun": 192,
+        "social_public": 192,
+        "social_family": 120
+      },
+      "work_days": [
+        "tue",
+        "thu"
+      ],
+      "chance_card": {
+        "choice_a": "Intervene",
+        "choice_b": "Let It Proceed",
+        "prompt": "The annual symposium is hours away, and $Me has just learned that the keynote speaker — a retired Archdemonologist with strong opinions and a famously fragile ego — intends to use the address to publicly attack a young researcher whose work $Me has personally championed. $Me can intervene quietly to redirect the keynote, or let the address proceed and trust the researcher's work to defend itself.",
+        "outcomes": {
+          "a_good": {
+            "money": 15000,
+            "text": "$Me speaks with the retired Archdemonologist privately, the keynote is revised into something gracious, and both parties leave the symposium with their reputations intact. $Me's reputation for steady leadership earns them a §15,000 honorarium from the symposium board."
+          },
+          "a_bad": {
+            "money": -10000,
+            "text": "The retired Archdemonologist takes offense at being managed, gives the original address anyway, and accuses $Me of trying to muzzle academic debate. The fallout drags through the journals for a year, costing $Me §10,000 in lost speaking engagements."
+          },
+          "b_good": {
+            "money": 20000,
+            "text": "$Me lets the address proceed. The young researcher gives a polite, devastatingly precise rebuttal from the floor, and the symposium becomes the most-discussed in twenty years. $Me earns §20,000 in fresh journal subscriptions and a quiet reputation as a leader who knows when to stay out of the way."
+          },
+          "b_bad": {
+            "money": -8000,
+            "text": "The young researcher is rattled by the attack, withdraws from the field, and $Me loses one of the most promising voices in modern demonology. $Me's reputation for protecting their people takes a serious hit, costing them §8,000 in declined symposium invitations the following year."
+          }
+        }
+      }
+    }
+  ]
+}

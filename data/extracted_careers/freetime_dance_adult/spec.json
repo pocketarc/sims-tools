@@ -1,0 +1,649 @@
+{
+  "name": "Dance",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xD3E09422",
+  "career_reward_guid": "0xEC6E0A00",
+  "career_top_memory_guid": "0x14221C29",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Aerobics Instructor",
+      "description": "And 1 and 2 and step and bend and move and slide and kick and stretch and 3 and 4�keep 'em moving and keep 'em guessing. Keep your own body in shape and maybe one day your dream of becoming an anaerobics instructor will come true�",
+      "pay": 215,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -72,
+        "thirst": -192,
+        "comfort": -120,
+        "hygiene": -168,
+        "bladder": -168,
+        "energy": -240,
+        "fun": 96,
+        "social_public": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me decides to soldier on. Although the ankle gives him some pain, $me channels it into one of the best aerobics classes he's ever taught. The gym supervisor, who happened to be monitoring this class, notices $me nursing his ankle afterwards and offers him a promotion for being such a hard worker!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me decides to soldier on. The step exercises begin well, but $me's ankle soon begins to hurt much more. Having aggravated the injury, $me is unable to even leave the room and collapses on the spot. The class is thrown into a panic and $me's boss tells him to take a permanent break from the job."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me decides to take care of his ankle before it gets worse. He explains the situation to the class and asks them to continue without him. Everyone is supportive of his decision and wishes him good luck. At the doctor's, it's revealed that his ankle is on the verge of a major injury. The doctor patches it up, saying that it will recover even stronger than before. $me gains a body skill point!"
+          },
+          "b_bad": {
+            "money": -215,
+            "text": "$me decides to take care of his ankle before it gets worse. He cancels the class and heads to the doctor, where he learns that nothing is medically wrong with his ankle. When $me gets back to the gym, his supervisor lets him know that he will go unpaid today for not finishing his class."
+          }
+        },
+        "choice_a": "Continue the class",
+        "choice_b": "Cancel the class",
+        "prompt": "$me is in the middle of a class, moving from group stretches to some step exercises, when he feels a slight twinge in his ankle. He's not sure whether it's a momentary thing or an actual injury. His class is excited and ready to go. Should $me continue the class or not?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x74224047",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Backup Dancer",
+      "description": "Here's your first opportunity to show your skills and hopefully hone your craft by working with veterans in the industry. It's still technically a starving artist position, but everyone has to start somewhere. Make sure you bring your 'A' game everyday because you never know when you'll be given that one opportunity to shine and impress someone.",
+      "pay": 275,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 60,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -216,
+        "fun": 72,
+        "social_public": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me steps up and says he'll go on for the sick Shakey. Whispers start running through the dressing room and everyone is speculating on how $me will do. The show starts, the lights go on, and $me rocks the crowd. After the standing ovation at the end of the show, Shakey's manager offers $me a unique position at a local celebrity fit club, teach Jazzercise to well-known influencers in the local dance scene!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me steps up and says he'll go on for the sick Shakey. Whispers start running through the dressing room and everyone is speculating on how $me will do. The show starts, the lights go on, and $me is clearly unprepared. There are steps and portions of Shakey's routine that are beyond $me's skill range. The show ends, $me leaves the stage with his confidence shaken, and loses a body skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me decides that the pressure of replacing Shakey - even for one night - is too much. He goes about preparing for his usual routine and lets another backup dancer volunteer. The show isn't nearly as good as it usually is with Shakey, but the audience seems to enjoy $me's performance, covering for the missing backup dancer. $me gains a charisma skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me decides that the pressure of replacing Shakey - even for one night - is too much. He goes about preparing for his usual routine and lets another backup dancer volunteer. The show goes off well. Too well. The other backup dancer is moved to the front and the group decides to move their weakest backup dancer down. $me is demoted!"
+          }
+        },
+        "choice_a": "Volunteer",
+        "choice_b": "Let someone else do it",
+        "prompt": "The dressing room is buzzing with excitement as $me arrives at work. It seems that lead dancer Shakey Shakum has fallen ill and one of the backup dancers will have to take over for tonight. This could be the big break $me needs or simply an embarrassing attempt at something outside of his league. Should $me volunteer to take over?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "SimJazzer Instructor",
+      "description": "Why you left backup dancing to teach a workout class based on a 20 year old out-dated fad, you'll never know, but the world of dance moves in mysterious ways. Dust off that unitard, warm up the hair crimper, darn up those leg warmers and hit the hardwoods: it's time for some creativity and some pizzazz!",
+      "pay": 375,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -120,
+        "energy": -240,
+        "fun": 96,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "\"Dang! You got some pretty sweet moves and excellent body control. What are you doing here leading a silly SimJazzer class? You and me, we're taking this on the road.\" It seems Mister Infinity just gave $me a promotion!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "\"Come on. Seriously. I came here to SimJazzer and you're looking to score some personal audition time with me or something? I thought this club was supposed to protect me from people like you. Guess I'll have to find another club!\" $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "\"You give SimJazzer a new meaning! I've never jazzed or exercised like that in all my life. I want to personally thank you and extend an invitation to join my Infinity Summer Tour. It looks like you have the body and dance skills to keep up.\" Mister Infinity has given $me a promotion!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "\"That was some pretty weak sauce there. I've done better SimJazzer routines in my house. You really need to add some character to your routines. Maybe I'll come back when this class has improved.\" $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Bust a move",
+        "choice_b": "Just SimJazzer",
+        "prompt": "Teaching SimJazzer at a celebrity club has it's advantages, especially when street dancing superstar Mister Infinity walks in. $me has been working on some moves of his own outside of work. Should he bust them out for Mister Infinity or just lead the SimJazzer class as usual?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Pop 'n Lock Performer",
+      "description": "It's taken you a while to perfect your popping, but you've been a natural locker since birth. Now it's time to bring the two together. Keep in time, hit the streets, the clubs, the art shows, anywhere you can show your stuff. Just remember to pop then lock, cause lockin' then poppin' is just as bad as frontin', which is almost as bad stackin' on stage.",
+      "pay": 450,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 3,
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -168,
+        "bladder": -96,
+        "energy": -216,
+        "fun": 144,
+        "social_public": 168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Staying true and loyal to those that taught him everything, $me decides to stay with Mister Infinity and the old-schoolers. For his definitive stand, the old-schoolers use their connections to boost $me's career to the next level with a promotion to Dance Video Star!"
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "Staying true and loyal to those that taught him everything, $me decides to stay with Mister Infinity and the old-schoolers. While the effort is noble, $me ends up missing out on a creative explosion from the new school and loses a creativity skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me thinks he's learned all he can from the old school and that it's time to try out some new things. It happens to be just the right time to switch, as the new school experiences a creative explosion and $me is in the center of it, popping and locking like never before. $me gains a creative skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me thinks he's learned all he can from the old school and that it's time to try out some new things. Unfortunately, the quick jump alienates $me from both schools, as the old school views him as a traitor and the new school views him as a hypocrite. Unaccepted by anyone, $me has to leave the scene and return to lowly jazzercise once again."
+          }
+        },
+        "choice_a": "Old school",
+        "choice_b": "New school",
+        "prompt": "Touring on the Infinity Tour with Mister Infinity has been eye-opening, to say the least. The entire dance world is on the cusp of a revolution. Mister Infinity and his cohorts are attempting to keep things old school while a group of young upstarts named New Dance Order are proposing a shift to new school. $me is going to have to pick a side. Which will he pick?"
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Dance Video Star",
+      "description": "Remember when you were the dancer standing with the other 8 dancers, behind that one dancer, who was standing behind all the famous people? Well, those days are long gone. Now you're the dancer standing in front of the other 8 dancers, behind all the famous people. Call your mom, cause you've made it to the middle!",
+      "pay": 520,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 4,
+        "charisma": 3,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -96,
+        "bladder": -72,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The video shoot goes well, and as the video hits screens everywhere, fans are ecstatic. Having all $me all the time gets his name on everyone's lips and gets $me a promotion to Interpretive Dancer, where he can dance on his own all the time."
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "The video shoot goes well, but as the video hits screens, fans are less than pleased. With the extra amount of time that $me is featured in the video, it's clear that he uses up all his moves in the first few minutes. $me is disappointed in himself and loses a creativity skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The video shoot goes well, and as the video hits screens everywhere, fans love it. The stock footage has a nostalgic touch to it and the limited amount of time that $me appears on-screen only heightens the public's anticipation of his next video. $me gains a charisma skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The video shoot goes well, but as the video is released, fans cringe at the excessive use of stock footage that they've seen in many videos before. Critics complain of very little dancing in the dance video, and the studio cuts their losses by demoting $me back down to Pop 'n Lock Performer."
+          }
+        },
+        "choice_a": "Feature $me",
+        "choice_b": "Stock footage",
+        "prompt": "$me is preparing for the biggest video shoot of his life when he finds out that all his backup dancers are stuck in an airport many miles away! With no way to get new dancers quickly, he has two choices: have the video feature $me as the only dancer or edit in lots of stock footage to cover for all the portions that would have featured backup dancers. Which one should he pick?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Interpretive Dancer",
+      "description": "There are many interpretive dancers who are very famous in the interpretive dancing community. Like that girl that does the one about the willow tree, and that other guy who pretends he's ribbons blowing on the breeze. Sometimes it can be difficult to interpret what a dancer is doing, but since it's pretty much all up to interpretation anyways who's to say you aren't really really good?",
+      "pay": 680,
+      "start_hour": 16,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 4,
+        "charisma": 4,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -168,
+        "comfort": -144,
+        "hygiene": -120,
+        "bladder": -144,
+        "energy": -168,
+        "fun": 96,
+        "social_public": -48,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me gives a short background on the dancing in that section and how it relates to emotional repression in his mind. The audience member thinks it over, then thanks $me. It turns out that the audience member is a critic and publishes a glowing review of a \"true dancing artist.\" $me gains a creativity skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me gives a short background on the dancing in that section and how it relates to emotional repression in his mind. The audience member snickers and leaves. $me feels artistically violated and loses a creativity skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me mentions that although there are inspirations for the dance, he prefers the audience take away their own interpretations. The audience member smiles and thanks him. The exchange makes $me feel good about the dance and he gains a charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me mentions that although there are inspirations for the dance, he prefers the audience take away their own interpretations. The audience member turns out to be a critic who calls $me a \"weak artistic soul.\" $me is crestfallen and loses a creativity skill point!"
+          }
+        },
+        "choice_a": "Emotional repression",
+        "choice_b": "Open to interpretation",
+        "prompt": "$me is finishing up his performance for the evening when he is approached by one of the audience members, who asks what a certain aspect of the performance is about. While $me thinks it is about emotional repression, he also wants audience members to make their own interpretations. What should $me tell the audience member?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x5422417F",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Tap Dancer",
+      "description": "No one laughs at tap dancers, they laugh with them, and with the whole stomp and smash crazes going on the demand for tap dancers is at an all time high. Top hat. Check. Cane. Check. Mock sequined half tux with tails. Check. Trashcan lids, drumsticks, empty paint cans, and faux graffitied concrete wall sections are all optional, but entirely more trendy. Bring the noise, also bring a decent amount of the funk, and don't forget the jazz hands.",
+      "pay": 815,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 6,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "body": 5,
+        "charisma": 5,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -216,
+        "fun": 144,
+        "social_public": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me has a little ballroom experience and decides to help his fellow dancer out. It turns out that the competition isn't too great and $me and his partner end up winning the competition. Several sponsors watching the competition notice $me as well and offer to help him reach the Ballroom Dancer level."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me has a little ballroom experience and decides to help his fellow dancer out. It turns out that the competition is tougher than expected and $me's experience is less than he remembers. He and his partner end up at the bottom and $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me is humbled by the offer, but thinks it would be better to stick to his tap. $me ends up winning the tap competition and the other dancer's partner ends up showing up in time. Playing it safe ends up being the right choice and $me gains a body skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me is humbled by the offer, but thinks it would be better to stick to his tap. The slight distraction is enough to throw his concentration, though, and he ends up underperforming. The entire night is a bust and when $me attempts to apologize to the dancer in search of a partner, she brushes him off. $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Help other dancer out",
+        "choice_b": "Stick to tap",
+        "prompt": "While attending a regional dance competition, $me is approached by another dancer outside the tap division. The dancer's partner hasn't showed up and she needs someone to dance with in order to compete. Unfortunately, it would be at the same time as the tap competition. Should $me help her out or stick to his own division?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x5423ABB9",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Ballroom Dancer",
+      "description": "Now's your time to prove your technical proficiency to the dancing world. Ballroom dancing is so technical that almost all forms of artistic expression have been removed, luckily all fashion sense has been removed as well. So, find the gaudiest outfit you can, slick back your hair, plaster a smile on your face, and let your feet do the talking while your competitors get to walking.",
+      "pay": 1380,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "body": 6,
+        "charisma": 7,
+        "creativity": 6
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -216,
+        "fun": 96,
+        "social_public": 96,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Supreme Dance Off is a rating success and soon households everywhere are tuning in. $me becomes a household name, and he is able to expand from entering competitions into a world where he truly feels he belongs: flamenco. $me has been promoted to Flamenco Master!"
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "Supreme Dance Off enjoys a few weeks with high ratings, but the viewers soon grow bored with the show. $me, stuck in a contract for the entire season, feels like he's wasting his talent. $me loses a creativity point!"
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "Supreme Dance Off tanks and $me pats himself on the back for not being a part of the disaster. Instead, he spends his spare time working diligently to get better. $me gains a body skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "Supreme Dance Off becomes a huge success and $me kicks himself for not being a part of it. Wading in self-pity, $me forgets to keep up his exercise routine and loses a body skill point!"
+          }
+        },
+        "choice_a": "Take offer",
+        "choice_b": "Decline offer",
+        "prompt": "$me has been dancing very well in competition when he is approached and offered a television gig. It's a reality show where $me will be dancing with a supreme court justice. The premise sounds shaky but televised exposure could give a big boost to $me's career. Should he do it?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xD4631C0C",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Flamenco Master",
+      "description": "You've nearly made it. You've blown away all the competition in ballroom, and have risen to the rank of master of the dance! You now perform to sold out crowds of adoring fans. Agents are talking to you about perfume and clothing lines, and you've personally brought flamenco back to the masses. Keep your eyes on the prize, don't forget your roots, and focus on your art. Nobody likes a sell out, well, except all the people you are selling out to, and they tend to be able to afford concert tickets...",
+      "pay": 2025,
+      "start_hour": 16,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "body": 7,
+        "charisma": 8,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -192,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -240,
+        "fun": 192,
+        "social_public": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me's dance goes off without a hitch and the audience loves it. The mayor himself congratulates $me on the artistic purity of his dance. $me spends the rest of the evening mingling with the town's elite and gains a charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me's dance goes off without a hitch, but the audience seems bored with it. The mayor thanks him for his \"solid, predictable\" performance and then shows him the door. $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me adds a few modern twists to his flamenco routine. The audience loves it. The mayor, afterwards, talks about how so few dancers are taking chances nowadays and praises $me for being so daring. $me gains a creativity skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me adds a few modern twists to his flamenco routine. The audience doesn't know what to make of it and the applause at the end of the performance is scattered and weak. The mayor thanks $me for his \"interesting\" performance and sends him home. $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Conservative",
+        "choice_b": "Modern",
+        "prompt": "The mayor's ball is coming up and $me has a very important and public performance there. Every audience is slightly different and $me is unsure whether to perform a more conservative dance, rooted in flamenco, or a more modern dance, borrowing from other dance styles. Which should he do?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xD42242AB",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "World Class Ballet Dancer",
+      "description": "You are now the pinnacle of dance; the ultimate combination of technical and artistic prowess. So what if half of the audience is asleep during every performance? You are an artist, and art for art's sake is just as important as art for the masses. You now dance for you and you alone, a fallen angel swirling majestically in a sea of frozen honey and swan down. You are nature. You are magic. You are light and dark and steel and softness, the embodiment of the human form...in tights.",
+      "pay": 2950,
+      "start_hour": 16,
+      "hours_per_day": 5,
+      "family_friends": 12,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "body": 9,
+        "charisma": 9,
+        "creativity": 9
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -144,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -240,
+        "fun": 120,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me wants everyone to see the entire dance off, and so reserves the local auditorium. The place is packed and the dance off is an amazing display of glissades and sissonnes. Both dancers are obviously very good, and the two agree on a tie. With a huge following, the two announce they will go on tour together. $me gains a charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me wants everyone to see the entire dance off, and so reserves the local auditorium. The place is packed and Mikey absolutely destroys $me with an amazing grand jete near the end of the routine. $me is embarrassed, storms off stage, and loses a charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me doesn't want a huge spectacle, so decides to host the dance off in a small private dance venue. A large standing-room crowd shows up and the show goes on for hours. The judges finally declare $me the winner. Mikey graciously accepts defeat and $me gains a body skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me doesn't want a huge spectacle, so decides to host the dance off in a small private dance venue. A large standing-room crowd shows up and there's clearly not enough room for everyone. The dance off begins, but the crowd soon turns rowdy because there aren't enough seats. The two dancers call the show off and everyone leaves upset. $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Public stage",
+        "choice_b": "Private venue",
+        "prompt": "$me has just finished performing when famous ballet dancer Mikey Birish challenges him to a ballet dance off to determine once and for all who the best ballet dancer in the world is. $me accepts and Mikey says that $me can determine the location. Where should the dance off be held?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x342242F4",
+      "work_days": [
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

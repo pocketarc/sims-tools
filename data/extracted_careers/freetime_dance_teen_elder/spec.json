@@ -1,0 +1,202 @@
+{
+  "name": "Dance",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xD3E094A5",
+  "upgrades_to_guid": "0xD3E09422",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Aerobics Instructor",
+      "description": "And 1 and 2 and step and bend and move and slide and kick and stretch and 3 and 4�keep 'em moving and keep 'em guessing. Keep your own body in shape and maybe one day your dream of becoming an anaerobics instructor will come true�",
+      "description_female": "And 1 and 2 and step and bend and move and slide and kick and stretch and 3 and 4...keep 'em moving and keep 'em guessing. Keep your own body in shape and maybe one day your dream of becoming an anaerobics instructor will come true...",
+      "pay": 62,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -72,
+        "thirst": -192,
+        "comfort": -120,
+        "hygiene": -168,
+        "bladder": -168,
+        "energy": -240,
+        "fun": 96,
+        "social_public": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me decides to soldier on. Although the ankle gives him some pain, $me channels it into one of the best aerobics classes he's ever taught. The gym supervisor, who happened to be monitoring this class, notices $me nursing his ankle afterwards and offers him a promotion for being such a hard worker!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me decides to soldier on. The step exercises begin well, but $me's ankle soon begins to hurt much more. Having aggravated the injury, $me is unable to even leave the room and collapses on the spot. The class is thrown into a panic and $me's boss tells him to take a permanent break from the job."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me decides to take care of his ankle before it gets worse. He explains the situation to the class and asks them to continue without him. Everyone is supportive of his decision and wishes him good luck. At the doctor's, it's revealed that his ankle is on the verge of a major injury. The doctor patches it up, saying that it will recover even stronger than before. $me gains a body skill point!"
+          },
+          "b_bad": {
+            "money": -62,
+            "text": "$me decides to take care of his ankle before it gets worse. He cancels the class and heads to the doctor, where he learns that nothing is medically wrong with his ankle. When $me gets back to the gym, his supervisor lets him know that he will go unpaid today for not finishing his class."
+          }
+        },
+        "choice_a": "Continue the class",
+        "choice_b": "Cancel the class",
+        "prompt": "$me is in the middle of a class, moving from group stretches to some step exercises, when he feels a slight twinge in his ankle. He's not sure whether it's a momentary thing or an actual injury. His class is excited and ready to go. Should $me continue the class or not?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x74224047",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Backup Dancer",
+      "description": "Here's your first opportunity to show your skills and hopefully hone your craft by working with veterans in the industry. It's still technically a starving artist position, but everyone has to start somewhere. Make sure you bring your 'A' game everyday because you never know when you'll be given that one opportunity to shine and impress someone.",
+      "pay": 85,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 60,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -216,
+        "fun": 72,
+        "social_public": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me steps up and says he'll go on for the sick Shakey. Whispers start running through the dressing room and everyone is speculating on how $me will do. The show starts, the lights go on, and $me rocks the crowd. After the standing ovation at the end of the show, Shakey's manager offers $me a unique position at a local celebrity fit club, teach Jazzercise to well-known influencers in the local dance scene!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me steps up and says he'll go on for the sick Shakey. Whispers start running through the dressing room and everyone is speculating on how $me will do. The show starts, the lights go on, and $me is clearly unprepared. There are steps and portions of Shakey's routine that are beyond $me's skill range. The show ends, $me leaves the stage with his confidence shaken, and loses a body skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me decides that the pressure of replacing Shakey - even for one night - is too much. He goes about preparing for his usual routine and lets another backup dancer volunteer. The show isn't nearly as good as it usually is with Shakey, but the audience seems to enjoy $me's performance, covering for the missing backup dancer. $me gains a charisma skill point!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me decides that the pressure of replacing Shakey - even for one night - is too much. He goes about preparing for his usual routine and lets another backup dancer volunteer. The show goes off well. Too well. The other backup dancer is moved to the front and the group decides to move their weakest backup dancer down. $me is demoted!"
+          }
+        },
+        "choice_a": "Volunteer",
+        "choice_b": "Let someone else do it",
+        "prompt": "The dressing room is buzzing with excitement as $me arrives at work. It seems that lead dancer Shakey Shakum has fallen ill and one of the backup dancers will have to take over for tonight. This could be the big break $me needs or simply an embarrassing attempt at something outside of his league. Should $me volunteer to take over?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "SimJazzer Instructor",
+      "description": "Why you left backup dancing to teach a workout class based on a 20 year old out-dated fad, you'll never know, but the world of dance moves in mysterious ways. Dust off that unitard, warm up the hair crimper, darn up those leg warmers and hit the hardwoods: it's time for some creativity and some pizzazz!",
+      "pay": 112,
+      "start_hour": 16,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -120,
+        "energy": -240,
+        "fun": 96,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "\"Dang! You got some pretty sweet moves and excellent body control. You deserve a bonus!\" It seems Mister Infinity just awarded $me a bonus of $100!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "\"Come on. Seriously. I came here to SimJazzer and you're looking to score some personal audition time with me or something? I thought this club was supposed to protect me from people like you. Guess I'll have to find another club!\" $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "money": 200,
+            "text": "\"You give SimJazzer a new meaning! I've never been so pumped or exercised in all my life. I want to personally thank you.\" Mister Infinity has given $me a reward of $200!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "\"That was some pretty weak sauce there. I've done better SimJazzer routines in my house. You really need to add some character to your routines. Maybe I'll come back when this class has improved.\" $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Bust a move",
+        "choice_b": "Just SimJazzer",
+        "prompt": "Teaching SimJazzer at a celebrity club has it's advantages, especially when street dancing superstar Mister Infinity walks in. $me has been working on some moves of his own outside of work. Should he bust them out for Mister Infinity or just lead the SimJazzer class as usual?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7422411E",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

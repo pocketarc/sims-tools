@@ -1,0 +1,193 @@
+{
+  "name": "Intelligence",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x93E094C0",
+  "upgrades_to_guid": "0x33E0940E",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Gumshoe",
+      "description": "Not much more than an assistant to a low-level detective, you'll often just be taking orders and jotting down notes. Prove your worth doing the menial tasks and show your quick thinking to move up in the organization.",
+      "pay": 48,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -192,
+        "social_public": -72,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "As $me digs through the wet cat food, he notices a small trail of food leading into the bathroom. When he opens the toilet, he discovers that Buster managed to climb into the toilet and pull the lid down, trapping himself in the bowl. $me returns a rather wet Buster to a relieved family. Back at headquarters, $me is given a promotion for cracking the case!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "With no further instructions, $me spends the entire afternoon digging around the cat food and looking around the bowl to no avail. His partner turns up a few leads with the family and back at headquarters, tells the commissioner that $me was \"practically useless\" on the case. With no one to back him up, $me is told to pack up and find a new job!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "When talking to the family, $me notices that something is wrong with the youngest boy right away. Pressing further, the boy reveals that he is adopted and used to get much more attention, but recently the family seems to be placing more affection on the cat. Understanding the situation, $me finds the cat in the boy's closet but tells the family that it had wandered into the yard. For finding the pet and tactfully handling the situation, $me is given a promotion!"
+          },
+          "b_bad": {
+            "money": -48,
+            "text": "Brand new to interrogation, $me doesn't know the right questions to ask. He comes away from each conversation more and more confused, and eventually stops writing down notes. Back at headquarters, when comparing notes, his partner becomes exasperated with $me's sloppy note-taking and dock's his day's pay to teach him a lesson!"
+          }
+        },
+        "choice_a": "Breakfast",
+        "choice_b": "Family",
+        "prompt": "With his veteran detective partner, $me is sent to investigate a missing pet. A local family says that their cat, Buster, has disappeared before finishing its breakfast, which it usually eats very quickly. $me's partner decides the first two things to do are question the family further and investigate the cat's breakfast. Which should $me volunteer to do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Private Eye",
+      "description": "You're now able to afford your own office and assistant, but you're still trying to solve cases with grit and gumption. Pound the pavement and show your stuff. Work on your logic and your cleaning (crime scenes can get messy!) and getting the attention of the senior agents shouldn't be too hard.",
+      "pay": 85,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Using the handkerchief, $me is able to confirm that B.O.G. is indeed the husband and is indeed missing. Using his connections and training, $me quickly finds Bill and reunites him with his wife. Everyone ends up happy and $me ends up with a promotion!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "It turns out $me isn't the only person who was hired to find B.O.G. When $me runs into a bounty hunter named Ice, he ignores Ice's warning only to find himself being watched and followed himself. Intimidated into submission, $me gives up the case but keeps the money.  His agency later finds out and revokes his detective license!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me follows her and discovers that her missing husband is not only not her husband but also not missing at all. It seems $me was being set up all along as a patsy to take the fall for a heist the two were planning. $me informs the local law enforcement of the plan and earns kudos all around for seeing through their ruse. To top it off, $me earns a promotion!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "After following her for a while, $me sees her take off a wig. He confronts her about the deception to find out that she is a high-profile actress. Cameras appear out of nowhere, and her missing husband case makes the front pages - exactly what she was trying to avoid. For his lack of discretion and poor handling of the case, $me is demoted!"
+          }
+        },
+        "choice_a": "Find the spouse",
+        "choice_b": "Follow the client",
+        "prompt": "A beautiful woman walks into $me's office and asks if he can help her find her husband. Although his gut tells him the woman is lying, $me is tempted by the large bundle of cash she tosses onto his desk. On her way out, she drops a handkerchief with the initials B.O.G. on it. Should $me look for the husband or follow her to see if she's being honest?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Crime Scene Investigator",
+      "description": "Every day is a new adventure as a Crime Scene Investigator. Each crime scene is a mystery to dissect, and each potential arrest requires the quick thinking and solid decision making of a confident investigator. Are you that investigator?",
+      "pay": 106,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "logic": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -24,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -240,
+        "bladder": -168,
+        "energy": -120,
+        "fun": -168,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "With the Banana still frozen, the prosecution has an easy time with the case. Witnesses speak freely, the Banana is unable to spin facts, and his usual charisma is lost in the frost. Having him tried while frozen is a brilliant move that nets $me a bonus of $100!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me proudly presents the Banana, still frozen, over to the DA. When the DA attempts to put the Banana on the stand, though, the judge laughs. Discovering that the DA is serious, the judge calls for a  mistrial and drops all charges. The entire office is furious at $me for the misstep and he is demoted."
+          },
+          "b_good": {
+            "money": 150,
+            "text": "While thawing the Banana, $me is able to interrogate him in a state unlike any other. The Banana seems to respond truthfully to any questions put to him and $me is able to quickly get multiple confessions. The case never even reaches trial and as lead investigator, $me is rewarded with a bonus of $150!"
+          },
+          "b_bad": {
+            "money": -106,
+            "job_level": -1,
+            "text": "With no official thawing chamber at the lab, $me is forced to make do with the sauna. As the steam fills the room, $me loses sight of the Banana and when the steam clears, the Banana is nowhere to be seen. Held responsible for his escape, $me is reprimanded harshly for not handing over the Banana sooner and is demoted while losing the day's wages."
+          }
+        },
+        "choice_a": "Frozen",
+        "choice_b": "Thawed",
+        "prompt": "While investigating a large industrial freezer,  $me finds that notorious organized crime boss the Banana, currently wanted on several charges, frozen in a block of ice. It seems the Banana wanted to prevent himself from having to appear in court. Should $me have the frozen Banana stand trial or should he attempt to thaw him out first?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xB4214544",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

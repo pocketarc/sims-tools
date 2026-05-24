@@ -1,0 +1,633 @@
+{
+  "name": "Slacker",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xEC77620B",
+  "career_reward_guid": "0xCC58DF85",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Golf Caddy",
+      "description": "Spending your sunny days carrying someone else's clubs for a round of 18—what could be easier? Early morning tee times call for early work hours, but it's a terrific opportunity to schmooze with the wealthy at the local country club. ",
+      "pay": 126,
+      "start_hour": 5,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "Just as $Me's shrugging and looking at his feet, Mr. Landgraab's cell phone rings.  Wrightway Toys has just been acquired by Landgraab Industries, making Malcolm Landgraab the third richest man in SimCity. He celebrates the good news by buying everyone a round of drinks and tipping $Me an extra §50."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Malcolm Landgraab isn't pleased, but $Me didn't take this gig to answer stupid questions about some boring game.  When he gets back to the clubhouse, his boss is waiting for him with a pink slip in hand. $Me's lost his job."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "While $Me stares apathetically at his shoes and tries to formulate an answer that will make the land baron stop asking him such ridiculous questions, he notices something stuck to the cleats of one of his thrift store golf shoes. It turns out to be §20 simoleons!"
+          },
+          "b_bad": {
+            "text": "Landgraab pulls out the nine iron, and $Me begrudgingly follows him to his ball. Mid backswing, the sky turns dark . . . There is a blinding flash, followed by a thunderous crash. $Me is thrown to the ground, and it looks like Landgraab has been struck by lightning. $Me shrugs, lays the man's golf bag next to him, and heads back to the clubhouse for a corn dog."
+          }
+        },
+        "choice_a": "\"I dunno\"",
+        "choice_b": "\"Whatever\"",
+        "prompt": "$Me is caddying for Malcolm Landgraab, head of Landgraab Enterprises, who has just hit his second shot into the rough about 65 yards from the green. The business tycoon leans over and asks $Me whether he should use a nine iron or a wedge. $Me debates how to respond:"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Gas Station Attendant",
+      "description": "The hours are doable. The pay is pretty lousy. On occasion you find yourself with odd headaches which result from the fumes. But hey, you've got all the delights of the snack cake and magazine racks right at your fingertips! Enjoy!",
+      "pay": 154,
+      "start_hour": 22,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me grabs a magazine and some snacks and leans down against the warm generator at the base of the Frozen Treats Cooler. As he takes his first bite of delicious YumCo Tiny-Cake, he notices a golden ticket stuck to the wrapper with creamy gelatinous frosting. $Me's won 4th prize in the YumCo instant win sweepstakes! He cashes in his ticket for a cool §500 smackers."
+          },
+          "a_bad": {
+            "money": -50,
+            "text": "$Me grabs a magazine and goes to pour himself a cup of house blend, but the built-up grease from countless Tiny-Cakes and cheese food products causes the carafe to slip from $Me's hand, splattering him with steaming hot gas station coffee. The carafe explodes as it hits the linoleum, and $Me is forced to shell out 50 big ones to replace it."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$Me swivels his stool to face away from the pesky customer and looks over the kiosk's bounty of candy, cakes, and pies. To combat his boredom, he decides to scratch off a few instant win lottery tickets. The fifth one pays off, and $Me cashes it in for a quick and easy §100."
+          },
+          "b_bad": {
+            "money": -154,
+            "text": "The hot head in the sports car, finally, after like 10 minutes of non-stop honking, pulls away in a cloud of smoke and burnt rubber. A few minutes later $Me's boss calls, and it looks like she's angry about something, though $Me has no idea what she's saying through her nearly unintelligible accent. $Me hangs up on her, but discovers later that he's been docked a day's pay."
+          }
+        },
+        "choice_a": "On break",
+        "choice_b": "Pretend",
+        "prompt": "$Me is sitting in his tiny sales kiosk listening to the sound of the rain beating against the bullet-proof glass. He has just begun to debate whether he should eat a YumCo Tiny-Cake or try one of the new flavors of Mystery Cheese Food, when a racy new sports car pulls up to the full-service pump and honks for service. Should $Me go on break, or just pretend not to notice?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x0CCFB4F4",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Convenience Store Clerk",
+      "description": "The customers are considerably less wealthy than those in your last job, but there is plenty of free soda pop and candy bars—not a bad trade. Besides, all your friends can hang out at the store late in the evening and read the comics while you pretend to work.",
+      "pay": 210,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "Thinking like all the quick thinking actors he's seen on television, $Me grabs a roll of duct tape from the Hardware/Baby Food aisle and tapes the corrugated anti-drip nozzle guard to the primary gasket seal. To $Me's amazement, it works! $Me earns 1 mechanical skill point and pours himself and Crazy Bill a Friggly on the house."
+          },
+          "a_bad": {
+            "money": -210,
+            "text": "$Me grabs a roll of duct tape and attempts to stick the metal s-shaped thingy to the part that sort-of looks like a swan, but he gets the sticky and smooth sides of the tape twisted. He tries to fix the tape, but only succeeds in getting his sleeve stuck in the intake vent.  While he's stuck, three bored teenagers swipe some candy and magazines from the store. The theft comes out of $Me's paycheck, and costs him a day's pay."
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 1
+            },
+            "text": "$Me crams wad after wad of MintyTooth Dental Gum into the spout of the Friggly Machine, and not only does the gum stop the leak, but it leaves the Frigglies with a fresh minty aftertaste recommended by 4 out of 5 dentists. $Me earns 1 Cooking skill point."
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "$Me crams wad after wad of MintyTooth Dental Gum into the spout of the FrigglyFreeze Machine. The gum seems to stop the leak, but just as $Me begins crafting a reason for why he shouldn't have to mop the floor, there's a shuddering groan from somewhere behind him. $Me looks over at Crazy Bill, then at the FrigglyFreeze Machine, then back at Bill who yells \"Set the Table!\" as the machine explodes in a shower of fire and Friggly flavored ice. $Me loses 1 Mechanical skill point and spends the rest of his shift mopping off the ceiling."
+          }
+        },
+        "choice_a": "Duct Tape",
+        "choice_b": "Gum",
+        "prompt": "The store is empty, except of course for Crazy Bill (who just hangs out in the canned goods section talking about how he used to work for some big company that invented apricots), so $Me decides to walk around the store with a broom and pretend he's sweeping. He spots a coin beneath the FrigglyFreeze machine and jams the broom back behind the compressor to try to get it out. The machine goes haywire and starts spewing frozen Friggly liquid everywhere. Should $Me try to fix it with duct tape or with chewing gum?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB5BA",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Record Store Clerk",
+      "description": "Nothin' but tunes all day long, man . . . While you'll need to boost your charisma to maintain this cushy job, there's no easier way to get paid to listen to your favorite music all day long.",
+      "pay": 252,
+      "start_hour": 10,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "The Naughty Llamas are offered a record deal barely an hour after agreeing to play at $Me's Store. The store sells out of the Llamas' debut album, and $Me gets to say he discovered them first, earning him 2 charisma skill points."
+          },
+          "a_bad": {
+            "money": -849,
+            "text": "A few hours later, The Naughty Llamas play their first show at the store.  Who knew that they used real llamas on stage? $Me is forced to pay for the structural damage to the store totaling §849."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "The Reticulated Splines are offered a record deal barely an hour after agreeing to play at $Me's Store. The store sells out of the Splines' debut album, and $Me gets to tell every single customer that he discovered them first, earning him 2 charisma skill points."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "The Reticulated Splines completely suck. No doubt about it. Their lead \"guitarist\" is playing a bass, and the drummer has ended up playing with his hands after botching a drumstick twirl. No one buys their records, and $Me's boss fires them midway through their first show. $Me loses 1 charisma skill point for showing up to work in one of the band's tee shirts."
+          }
+        },
+        "choice_a": "Naughty Llamas",
+        "choice_b": "Reticulated Splines",
+        "prompt": "$Me's boss puts him in charge of choosing a house band for the store. The first two bands to audition are the Naughty Llamas and the Reticulated Splines. Both bands are good enough, so $Me decides to pick from the two and take the rest of the afternoon to alphabetize the store's vinyl collection by drummers' last names."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Party D.J.",
+      "description": "Those contacts you made at the record store certainly paid off—now you're spinning tunes at the best parties in town. Late nights and lots of mechanical skills are needed to keep those turn tables spinnin'.",
+      "pay": 385,
+      "start_hour": 23,
+      "hours_per_day": 5,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": 48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 200,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The gig turns out to be at a trendy downtown nightclub. $Me's beats keep the dance floor moving to the break of dawn, and gain him 1 charisma skill point and §200 in tips."
+          },
+          "a_bad": {
+            "money": -578,
+            "text": "The gig turns out to be at the SimCity Senior Society. The old folks do their best to enjoy $Me's techno, house, jungle, semi-synth, and world rhythm beats, but after the first two tracks, they are having a difficult time keeping up. Amuh Bakhid, 68, breaks her hip while trying to mosh, and $Me is stuck with the hospital bills to the tune of §578 simoleons."
+          },
+          "b_good": {
+            "money": 200,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "The gig turns out to be at the SimCity Senior Society, and $Me knows he's brought the right tunes when the old folks form the longest conga line SimCity has ever seen.  $Me gains 1 charisma point and §200 in tips."
+          },
+          "b_bad": {
+            "money": -385,
+            "skills": {
+              "charisma": -1
+            },
+            "text": "The gig turns out to be at a trendy downtown nightclub. $Me leafs through what records he has, but the situation doesn't look good. $Me throws on some classic crooners and spins and scratches like the pro that he is. But before he's even made it through the first song, he's booed out of the booth and sent packing. $Me is fined a day's pay and loses 1 charisma skill point."
+          }
+        },
+        "choice_a": "Hits",
+        "choice_b": "Oldies",
+        "prompt": "$Me gets a call to spin at, what the party promoter only describes as, a \"big gig going down tonight,\" but in his excitement, $Me forgets to ask what type of music to bring, and has failed to get a contact number. He can't possibly bring all of his vinyl, so he needs to make a decision and bring either the latest hits or the golden oldies:"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Projectionist",
+      "description": "Show the finished product to the world, press a button here and there, and presto!—you're not working very hard for that tidy little paycheck, are you? Good thing you're a night owl. ",
+      "pay": 392,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me splices the errant segments of \"The Color of Simoleons\" back together, but not having ever seen the movie, he can't be sure if he's got them in the right order . . . but the show must go on! $Me's version turns out to be better than the original! A studio rep meets $Me after the screening and informs him that the studio is planning to release it on DVD as the \"director's cut\", but will want $Me's final approval. $Me promotes himself to Home Video Editor."
+          },
+          "a_bad": {
+            "money": -392,
+            "job_level": -6,
+            "text": "$Me splices the errant segments of \"The Color of Simoleons\" back together, but not having ever seen the movie, he can't be sure if he's got them in the right order. Needless to say, Hugh Martin is not pleased with the dog $Me's spliced into the middle of the plot-driven love scene and threatens to sue the theatre. The quick thinking manager offers instead to fire $Me and donate his final day's wages to the local theatre for the arts. Martin agrees, and that, as they say in show business, is all folks."
+          },
+          "b_good": {
+            "money": 2200,
+            "skills": {
+              "creativity": 1
+            },
+            "text": "The crowd of Studio Town socialites goes into the screening expecting to see a Hugh Martin film, and ready to rave about it regardless of their personal opinions. So, of course, they love $Me's film! Never before have they seen pathos and wit combined in such a stark and insightful manner. $Me gets two thumbs up, 1 creativity point, and §2,200 in royalties."
+          },
+          "b_bad": {
+            "job_level": -6,
+            "skills": {
+              "creativity": -1
+            },
+            "text": "The crowd of Studio Town socialites goes into the screening expecting to see a Hugh Martin film, and ready to rave about it regardless of their personal opinions, or so $Me hopes. But, alas, even the shallow minions of the studio town machine are able to discern a high school art project from a major motion picture. Ten minutes into the movie the theatre is empty, and Hugh Martin is demanding somebody's head. $Me's is quickly provided, and he loses 1 creativity point, as well as his job, but luckily gets to keep his head."
+          }
+        },
+        "choice_a": "Splice",
+        "choice_b": "Substitute",
+        "prompt": "On the opening night of Hugh Martin's latest film \"The Color of Simoleons,\" $Me discovers that the reels have arrived damaged. Most of the film is fine, but a few sections won't run cleanly through the projector unless they're reattached. Should $Me splice the film back together, or take the chance and substitute the art film he made in high school?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Home Video Editor",
+      "description": "The best part of your job? Seeing all the blunders those mega-stars make when filming. Making them look good can help to earn you friends, though you'll want to concentrate on making plenty of them yourself—never hurts to know the right people when you're looking to just be comfortable.",
+      "pay": 613,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "charisma": 2,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 7,
+            "skills": {
+              "creativity": 3
+            },
+            "text": "$Me finds a scene of Sonny dropping some juggling pins, and one of the clown staring listlessly at his own self-portrait, as well as a rare segment of laughing children poignantly juxtaposed with Sonny quietly sobbing to himself. $Me makes some quick cuts to tie the three scenes together, but allows Sonny's subtle strength of character to be the driving force of the 37 second musical montage. $Me delivers the footage, and the director is floored. She gives $Me co-director credit for the video, and $Me earns §7,000 and 3 creativity skill points."
+          },
+          "a_bad": {
+            "money": -1,
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$Me is watching his footage of Sonny, when inspiration strikes, and $Me realizes exactly what he needs to do. With only a few minutes before his deadline, he trims all the footage into 37 jarringly sparse one second clips, recolors Sonny's hair blue, and plays the entire segment backwards. His vision complete, he hand delivers the 8mm reel to the director. She queues it up, and the two of them sit in silence as the footage rolls. Afterwards, the director is speechless. She informs $Me that not only is his 37 second mini-film the stupidest thing she's ever seen, but that it has nothing to do with being frantic or youthful. $Me loses 1 creativity skill point and a day's pay.\r"
+          },
+          "b_good": {
+            "money": 75,
+            "text": "$Me is watching the rabbit footage when inspiration strikes, and $Me realizes exactly what he needs to do. With only a few minutes before his deadline, he trims all the footage into 37 jarringly sparse one second clips, recolors all the carrots blue, and plays the entire segment backwards. His vision complete, he hand delivers the 8mm reel to the director. She queues it up, and the two of them sit in silence as the footage rolls. Afterwards, the director is speechless. She informs $Me that she no longer has need of material goods and signs over her net worth of §75,000 simoleons to him, before heading off to live amongst the furry woodland creatures."
+          },
+          "b_bad": {
+            "money": -1,
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$Me finds a scene of rabbits dropping carrots too big for their mouths, and one of a rabbit staring listlessly into a head of lettuce, as well as a rare segment of laughing children dancing around a group of terrified rabbits who have been caught in the garden off-guard. $Me makes some quick cuts to tie the three scenes together, but allows the rabbit's understated terror to be the driving force of the 37 second musical montage. $Me delivers the footage, and the director is appalled. The mini-movie is horrifying, if not out-right traumatic, and $Me loses 1 creativity skill point and is fined a day's pay."
+          }
+        },
+        "choice_a": "Tragic Clown",
+        "choice_b": "Bunny Rabbits",
+        "prompt": "A local Studio Town music video director has asked $Me to cut together some stock 8mm footage she needs to round out the transitions for a video. $Me only has a few hours, so he doesn't have time to shoot any new footage, but his stock of 8mm reels isn't very extensive. The director has asked for a single theme that will fit with the \"frantic, but youthful\" nature of the video. $Me searches through his archives and settles on two options: a reel he has of Sonny, SimCity's own tragic clown, or some old footage of bunny rabbits sneaking carrots out of a small residential garden."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Freelance Photographer",
+      "description": "That time in the editing room taught you well—you know how to get a good shot the first time around. Go everywhere, see everything, take gorgeous pics on someone else's dime, and look good doing it. It's a free-and-easy way to live, but requires lots of travel, as well as the connections to finance it.",
+      "pay": 788,
+      "start_hour": 14,
+      "hours_per_day": 5,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "charisma": 3,
+        "creativity": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 4,
+            "skills": {
+              "logic": 1
+            },
+            "text": "ALlamaInEveryHome.com launches a nationwide advertising campaign the minute $Me's pictures hit their site. Within hours the website has had close to a million unique visitors, and on the basis of those statistics alone, Sims start buying shares in ALlamaInEveryHome.com like they were going out of style. Even though many of the new investors are purchasing stock with no idea what the company actual does, the stock price doubles. $Me sells his shares and pockets §4,000 and 1 logic skill point."
+          },
+          "a_bad": {
+            "money": -3,
+            "text": "ALlamaInEveryHome.com doesn't get a single visitor during its first day, and the company's venture capital firm decides to withdraw their backing; claiming lack of business model, intangible product plan, and confusing corporate mission statement as their primary reasons for withdrawal. ALlamaInEveryHome.com folds, and $Me's stock certificates aren't even worth the paper they're printed on. $Me loses a week's pay."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "ALlamaInEveryHome.com doesn't get a single visitor during its first day, and the company's venture capital firm decides to withdraw their backing; claiming lack of business model, intangible product plan, and confusing corporate mission statement as their primary reasons for withdrawal. ALlamaInEveryHome.com folds, but $Me's experience with the company has left him pretty familiar with basic HTML and the Internet. $Me takes the plunge and promotes himself to Freelance Web Designer."
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -2
+            },
+            "text": "ALlamaInEveryHome.com launches a nationwide advertising campaign the minute $Me's pictures hit their site. Within hours the website has had close to a million unique visitors, and on the basis of those statistics alone, Sims start buying shares in ALlamaInEveryHome.com like they were going out of style. Even though many of the new investors are purchasing stock with no idea what the company actual does, the stock price doubles. $Me gets to keep his regular paycheck, but loses 2 mechanical skill points for reasons unknown to him."
+          }
+        },
+        "choice_a": "Take Stock",
+        "choice_b": "Demand Cash",
+        "prompt": "In exchange for taking some digital pictures for their corporate web presence, ALlamaInEveryHome.com offers $Me 1000 shares of their stock in lieu of his usual fee. Word on the street is that tech stocks are good investments again, but $Me doesn't want to get burned like he did in the last dot com bubble burst with those four different online pet food delivery sites he bought into."
+      },
+      "vehicle_guid": "0xEC860630",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Freelance Web Designer ",
+      "description": "The move from Freelance Photographer to Freelance Web Designer isn't a big step in responsibility, but to the Internet illiterate, who don't know that your word processor does all the HTML layout for you, it's still pretty impressive. Play it cool, convince as many friends as you can that you're on the cutting edge of everything hip, and you might find yourself invited into SimCity's elite inner circle.",
+      "title_female": "Freelance Web Designer",
+      "pay": 933,
+      "start_hour": 10,
+      "hours_per_day": 5,
+      "family_friends": 10,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "charisma": 4,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 20,
+            "text": "$Me finds some digital snapshots he's had lying around, whips up a web page with his word processor, and uploads all the content (private nightlife and all) to AsIfWeNeedAWebsite.com. The site is a runaway success. $Me's friends think the site's hilarious and are pretty pleased with all the flattering pictures he's used. $Me is contacted by a major publisher about the possibility of doing an anonymous \"Tell All\" book about the nightlife in SimCity. $Me agrees and signs a deal for §20,000."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me finds some digital snapshots he's had lying around, whips up a web page with his word processor and uploads all the content (private nightlife and all) to AsIfWeNeedAWebsite.com. The site is a runaway success. However, the Sims who've had their private lives and destinations put on display for anyone with an internet connection to see, are not so happy. $Me's social standing takes a dive, and he loses 2 charisma skill points."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2,
+              "creativity": 2
+            },
+            "text": "The website never even gets off the ground, but the obviously tongue and cheek nature of the site makes it an immediate favorite amongst SimCity socialites. $Me's \"parody of the popular crowd\" becomes the talk of the town, earning him 2 charisma and 2 creativity skill points."
+          },
+          "b_bad": {
+            "job_level": -9,
+            "text": "The website never even gets off the ground, but the obviously tongue and cheek nature of the site makes it an immediate favorite amongst SimCity socialites. However, the marketing rep is not quite as pleased. She threatens to sue $Me for what she deems \"malicious negligence\", but says she's too busy duping another venture capital firm into backing her next revolutionary web site, so opts just to fire him instead. But she promises to tell everyone what $Me's done–death for a freelancer. $Me has lost his job."
+          }
+        },
+        "choice_a": "Reveal All",
+        "choice_b": "Erroneous Info",
+        "prompt": "A marketing rep $Me met while working for ALlamaInEveryHome.com is starting up a new website dedicated to SimCity's social scene. Knowing that $Me is pretty well connected, she's asked him to design the website, but she also wants him to update the site with all the \"coolest parties, and trendiest places.\" $Me's willing to take the job and design the website, but he isn't sure about publishing the inner circle's social itinerary. He could go ahead and reveal all he knows, or protect the fragile private lives of SimCity's elite and fill the site with erroneous information."
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "Professional Party Guest",
+      "description": "This is it, the ultimate lap of luxury, at no cost to you! Living the good life, partying and living at someone else's house, surrounded by more artificial friends than the best politicians in town. Enjoy it while you can . . . ",
+      "pay": 1400,
+      "start_hour": 22,
+      "hours_per_day": 4,
+      "family_friends": 13,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "charisma": 5,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 40,
+            "text": "$Me heads over to the stereo, finds a copy of Bill Cameron's greatest hits and sets it to repeat. As \"Glabe Glarn\" queues up, $Me leaps onto the drink laden coffee table and sings his heart out. By the time he's finished the eighth chorus of \"Chedaboo\" he's clearly the life of the party. Afterwards, $Me's approached by the drummer of Blue Inca Pilot, who asks him to come and lay down some backup tracks for their upcoming album. $Me jumps at the chance and earns a tidy §40,000 for the two hour session."
+          },
+          "a_bad": {
+            "job_level": -10,
+            "text": "$Me heads over to the stereo, finds a copy of Bill Cameron's greatest hits and sets it to repeat. As \"Glabe Glarn\" queues up, $Me leaps onto the drink laden coffee table and sings his heart out. Glasses of fruit punch explode as $Me stomps his feet to the exhilarating beat. The area around the coffee table begins to look like a war zone as party guests dive for cover, but still $Me sings on. Before $Me even realizes what's happened, he's been dragged to the floor, out the door, down the elevator, and kicked to the curb. It looks like even rich Sims still care about carpet stains. Words gets around, and $Me's name is moved from the A-list to the Blacklist. $Me's lost his job."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "$Me adjourns to a side room and strips down to his birthday suit. He throws back the last of his party punch and bolts through the living room yelling \"Set the Table! Go Llamas!\" all the way. The spectacle certainly gives everyone something to talk about for the rest of the night, and earns $Me the title of \"Life of the Party\", and the party promoter signs him to a §20,000 exclusive attendance contract."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me adjourns to a side room and strips down to his birthday suit. He throws back the last of his party punch and bolts through the living room yelling \"Set the Table! Go Llamas!\" all the way. Out of nowhere $Me is tackled by one of the Celebrity Sim's personal bodyguards, who has mistaken him for some crazy party crasher protesting the wearing of fur. $Me gets the wind knocked out of him, but manages to explain to the large bodyguard the motivation for his actions. $Me loses 2 charisma skill points, and is demoted to freelance photographer for his prolonged public nudity."
+          }
+        },
+        "choice_a": "Sing",
+        "choice_b": "Streak",
+        "prompt": "$Me's at a party for some famous Sim he's never met, but the party's pretty uneventful, and there aren't even any photographers from the society column, so he's debating ducking out. But before he can make up his mind, the party promoter makes her way over to him and asks him if there's anything he can do to liven up the place. Not wanting to be taken off the A-list, $Me figures he better do something to spice up the party. $Me could start up one of his patented sing-alongs, or grab another drink and streak the living room."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "work_days": [
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

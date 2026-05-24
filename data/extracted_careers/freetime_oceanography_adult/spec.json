@@ -1,0 +1,606 @@
+{
+  "name": "Oceanography",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x73E09404",
+  "career_reward_guid": "0xEDA12F00",
+  "career_top_memory_guid": "0xB4221A51",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Fish Chummer",
+      "description": "When Sims, or sharks, desire something other than clean cut fish, that's when the Fish Chummer steps in. Clean it? Cut it? Why bother when squeezing and smashing will just as easily do the job?",
+      "pay": 185,
+      "start_hour": 4,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": 96,
+        "thirst": 192,
+        "comfort": -144,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me runs out and quickly buys as much fish as he can, then returns to chumming. Emergency averted! Upon hearing about the potential disaster, $me's boss appreciates his extra effort and gives him a promotion!"
+          },
+          "a_bad": {
+            "money": -150,
+            "text": "$me runs out and quickly buys as much fish as he can, then returns to chumming. Emergency averted! Upon hearing about the potential disaster, however, $me's boss points to the extra fish warehouse that is used for just such a purpose. The extra fish have gone bad now, and $me is forced to pay $150 for the unnecessary fish he bought out of his pocket."
+          },
+          "b_good": {
+            "money": 200,
+            "text": "$me figures that this situation is exactly what the artificial fish food is for. He begins chumming the artificial food until it looks pretty much like natural fish chum. The small variety in their diet drives the performing animals to jump even higher than normal the rest of the day and $me gets a small bonus of $200 as a result!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me figures that this situation is exactly what the artificial fish food is for. He begins chumming the artificial food until it looks pretty much like natural fish chum. The small variety in their diet ends up making most of the performing animals sick and the afternoon performances need to be called off. For causing this disaster, $me is fired!"
+          }
+        },
+        "choice_a": "Buy some fish",
+        "choice_b": "Use artificial food",
+        "prompt": "It's just another day on the job when $me suddenly realizes that he doesn't have any more fish to chum. The current amount of chum will probably feed the animals for half a day, and $me was never given instructions on what to do if he ran out of fish. Should $me go out and buy more fish to chum or use artificial fish food instead?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x7463142E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Dolphin Tank Cleaner",
+      "description": "It's been suggested that Dolphins are the most intelligent species on the planet. So rightly so, they need people to clean up after them. Thoughts of calculus, wave form particle physics, and balancing beach balls on one's nose, leave little time to tidy up a tank. You've got mechanical skills, they don't, so use 'em.",
+      "pay": 215,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 35,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": 120,
+        "comfort": -144,
+        "hygiene": -216,
+        "bladder": -72,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 300,
+            "text": "$me has developed a bond with this dolphin and really feels its urge to be free. He decides to open the cage door and the dolphin swims out. While $me wonders how to explain to his boss what happened, the dolphin suddenly swims back with what appears to be a small satchel. $me looks inside to find undersea treasure that the dolphin has dug up! $me gets $300!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me has developed a bond with this dolphin and really feels its urge to be free. He decides to open the cage door and as he does so, the entire group of dolphins makes a break for it. $me is only able to contain one lone dolphin. When his boss finds out about the loss of all the dolphins, he is furious and fires $me."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me doesn't take orders from dolphins, even clever charming ones. He refuses to let the dolphin go. When the dolphin continues to bump its head against the gate, though, $me senses something is wrong. He calls the medic, who treats the dolphin and thanks $me for the diagnosis. For saving the dolphin, $me ends up with a promotion!"
+          },
+          "b_bad": {
+            "money": -215,
+            "text": "$me doesn't take orders from dolphins, even clever charming ones. He refuses to let the dolphin go. The dolphin is clearly upset with him and refuses to do the stunt show later that day. $me's boss is angry with him and withholds his pay for the day."
+          }
+        },
+        "choice_a": "Obey the dolphin",
+        "choice_b": "Keep it in",
+        "prompt": "While going about his daily routine, $me comes across an especially strange dolphin. It nuzzles up to him and quickly seems to form a friendship. It then swims to the cage entrance which leads to the ocean and gently bumps its head on the glass. It seems to want to be free. Should $me obey its wishes or keep it in?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xD462FA32",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Sea Lice Research Assistant",
+      "description": "You're finally out of the dolphin tank and into the fire. Assisting a real live Medical Researcher with a Bona Fide degree from SimCity U's underwater telenovela department. And what a drama those sea lice are! Where the food chain meets the road they say, and how! Stay the course, get out of the lab every once in a while and get some exercise, and you'll be on your way.",
+      "pay": 295,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 70,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1
+      },
+      "motives": {
+        "hunger": -24,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -120,
+        "fun": -168,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me doesn't want to get into further trouble and confesses that he took his attention off the sea lice for a while. His boss chuckles a bit and points to some of the fish in the tank. The sea lice have moulted and attached themselves to the fish. His boss is glad to be alerted of the sea lice moulting and gives $me a promotion to help kick-start his potential."
+          },
+          "a_bad": {
+            "money": -295,
+            "job_level": -1,
+            "text": "$me doesn't want to get into further trouble and confesses that he took his attention off the sea lice for a while. His boss looks around the tank and is unable to find the sea lice. Weeks of research are lost, but his boss respects $me for telling the truth. $me loses his pay for the day."
+          },
+          "b_good": {
+            "money": 300,
+            "text": "$me quickly takes half of the sea lice from another tank and dumps them into the original tank, hoping that no one will be the wiser. Later, his boss is surprised to see unexpected movement from sea lice so young. This surprising research results in more grant money, and $me pockets a small bonus of $300!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me quickly takes half of the sea lice from another tank and dumps them into the original tank, hoping that no one will be the wiser. Later, when his boss examines the tank, he's appalled that all the fish inside are dead. It turns out that young sea lice and fully mature sea lice are very different. Forced to tell the truth, $me reveals what he did. His boss then promptly fires him!"
+          }
+        },
+        "choice_a": "Tell the truth",
+        "choice_b": "Replace sea lice",
+        "prompt": "Bored of watching sea lice do nothing hour after hour, $me decides to take a short break and play solitaire on the office computer. He looks back after finishing the game and the sea lice are gone! Where could they have gone? More importantly, what is $me going to do? Tell his boss the truth or replace the sea lice and pretend nothing happened?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x14213218",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Dive Master",
+      "description": "You're not just a diver anymore, and you're through with the constant itchy scalp. You are a master of diving and divers alike. Explore the deeps for long lost relics, or shave some Simoleons off your monthly oyster bill. Remember to keep your own life clean and orderly as you still have to live in the real and dry world sometimes. But never forget, the world is your oyster! Oysters are your oysters!",
+      "pay": 325,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -192,
+        "bladder": 72,
+        "energy": -192,
+        "fun": 192,
+        "social_public": 120,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "It's an incredible discovery and $me is vaulted into fame and fortune instantly. To go along with the news story of the year, $me is promoted!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "It's an incredible discovery!  Or at least, it would be if anyone believed $me. Instead, the media and everyone $me tells laughs at him and his boss demotes him until he can tell the difference between real and fictional sea creatures."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me decides to let sleeping mermaids lie, but his boss is a bit more eager and reports the mermaid against $me's wishes. It turns out to be a bad move on his boss's part as he is disgraced and ridiculed in the public eye. $me gladly steps up into his boss's role with a self-made promotion after his boss is forced to resign."
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me decides to let sleeping mermaids lie, but his dive partner is a bit more eager and reports the mermaid against $me's wishes. Credit goes to his partner for the discovery, and $me - in anger - kicks his boat and injures himself. $me loses a body skill point!"
+          }
+        },
+        "choice_a": "Report it",
+        "choice_b": "Leave it",
+        "prompt": "$me surfaces from an uneventful dive to find a lovely mermaid sleeping on the rocks near his boat. Up until this moment, $me had never believed in mermaids but his eyes don't lie. Should he report this beauty to the media or should he leave the creature in peace?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xD462FA32",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Underwater Demolitionist",
+      "description": "What could be more fun than blowing stuff up? Blowing stuff up under water is what. You did the diving for ancient treasures, now it's time to set the charges and literally blow them out of the water.",
+      "pay": 450,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "body": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -144,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 168,
+        "social_public": -120,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$me decides to use C4 and sets off a charge. The rocks crumble away, revealing the treasure and $me and his crew successfully recover all of it. $me gets a large bonus of $500 with today's pay!"
+          },
+          "a_bad": {
+            "money": -450,
+            "text": "$me decides to use C4 and sets off a charge. The rocks begin to crumble, but the charge isn't enough to open a path to the treasure. The crew is running out of air and so must surface for the day. For failing to get the treasure, $me receives no pay today."
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me decides to use dynamite and explode a few sticks to clear the rubble. The rocks explode perfectly, leaving the treasure unharmed and easy to retreive. $me gains a mechanical skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "$me decides to use dynamite and explode a few sticks to clear the rubble. Not knowing the right amount to use, $me overcompensates and explodes not only the rocks but also the treasure behind it. The crew comes up empty and $me loses a mechanical skill point."
+          }
+        },
+        "choice_a": "C4",
+        "choice_b": "Dynamite",
+        "prompt": "An underwater treasure awaits behind a grouping of sturdy rock and $me needs to decide what the best way to demolish the rock would be. Should he use C4, which is controlled but weaker, or dynamite, which is stronger but more volatile?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xD462FA32",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Marine Biologist",
+      "description": "Marine Biology. No longer just a fish squeezer or a hired hand spending all your free time trying to get the water out of your ears. Now you're in the big leagues, studying all types of strange, exotic, bioluminescent, poisonous-barbed, ink-secreting, spear spitting sea life...maybe you should invest in some goggles.",
+      "pay": 585,
+      "start_hour": 5,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 3,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": 72,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 96,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Having found it, $me decides to name the algae after himself. After publishing his findings, a large marine corporation is encouraged by his research and offers him a promotion to a position in their company, tracking whales!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Having found it, $me decides to name the algae after himself. After publishing his findings, his head of research is furious at $me for his vanity. $me is demoted for this political misstep at work."
+          },
+          "b_good": {
+            "money": 1000,
+            "text": "His head of research deserves to be recognized and this algae is just the way to do it. The findings are published and $me's head of research is surprised and grateful for the nod. Grant money begins rolling in and $me gets a hefty bonus of $1000!"
+          },
+          "b_bad": {
+            "money": -800,
+            "text": "His head of research deserves to be recognized and this algae is just the way to do it. After a little more research, it turns out that the algae is a parasite and feeds off sickly fish that fall within its reach. $me's head of research is somewhat ashamed of having his name attached to it and forces $me to spend $800 of his own money to officially rename the species."
+          }
+        },
+        "choice_a": "Self",
+        "choice_b": "Head of research",
+        "prompt": "During a research expedition, $me discovers a new species of algae under some rocks. It's a great find and the new algae must be named. Should $me name it after himself or after his head of research?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xD462FA32",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Whale Tracker",
+      "description": "Whales are really really big, but the oceans are even bigger, and that's where you come in. Your stint as a marine biologist left you longing for the smell of salt in your nose and the spray of sea in your face. So get out your galoshes and your GPS, and hit the high seas.",
+      "pay": 860,
+      "start_hour": 6,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 6,
+        "body": 4,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -120,
+        "energy": -168,
+        "fun": 120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me isn't about to let this one get away. He's never seen a whale so white or so big before and he sets sail after it immediately. Before the day is out, the boat has caught up with the whale, and $me shoots a tag onto the whale. $me's hunch that the whale is a new species pans out with the data they collect from it and $me is promoted for his excellent find!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me isn't about to let this one get away. He's never seen a whale so white or so big before and he sets sail after it immediately. The day is long and the waters are rough. After many fruitless hours, $me admits that the whale - if it ever existed - has gotten away. The long, arduous chase has left him exhausted and $me loses a body skill point!"
+          },
+          "b_good": {
+            "money": 2,
+            "text": "$me chalks up the large white whale to poor vision and long hours. The team instead begins to head back to port and manages to tag several more calves on the way back, making it a record-breaking day. The extra research gained from today alone is invaluable and $me gets a bonus of $2000 for his good work!"
+          },
+          "b_bad": {
+            "money": -1,
+            "text": "$me chalks up the large white whale to poor vision and long hours. The team instead begins to head back to port. When $me reaches the lab with his new tags, the room is abuzz with talks of the enormous white whale that another tracking team tagged. The other team gets the funding that was going to go to $me's team and due to budget cuts, $me loses $1000."
+          }
+        },
+        "choice_a": "Chase the whale",
+        "choice_b": "Forget it",
+        "prompt": "It's a calm, crisp day on the high seas, yet $me feels anxious for some strange reason. He's tagged seven calves today, which is close to a record, but still finds himself scanning the horizon for the intangible source of his anxiety. Out of nowhere, a massive white whale comes abow to the ship and, just as quickly, speeds off into the horizon and disappears. $me searches for any other crew members who might have witnessed the anomoly, but none are on deck. Should he set sail in pursuit, or chalk the vision up to exhaustion?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x346C3F64",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Deep Sea Fisherman",
+      "description": "Your experience with diving, demolition, marine life cycles, and migratory whale patterns, have put you in the perfect position to now reap the seas of all her plentiful bounties. Who cares about over-fishing, or dolphin safe tuna, you know where the fish are and you're going to get them.",
+      "pay": 1320,
+      "start_hour": 3,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 5,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": 192,
+        "thirst": -120,
+        "comfort": -168,
+        "hygiene": -240,
+        "bladder": -48,
+        "energy": -216,
+        "fun": -72,
+        "social_public": -48,
+        "social_family": -192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The talking fish is too much for $me, and he decides to give up fishing. Asked by his boss to give his reasons for the sudden change, $me attempts to articulate the feelings of the fish. His boss is moved and promotes him to Protector of Whales, where he will no longer have to harass the fish but protect them."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The talking fish is too much for $me, and he decides to give up fishing. Asked by his boss to give his reasons for the sudden change, $me attempts to articulate the feelings of the fish. His boss is confused and disappointed and tells $me that the only option he can think of is to demote him to Whale Tracker."
+          },
+          "b_good": {
+            "money": 4,
+            "text": "$me knows one thing: a talking fish equals big money. $me captures the fish and calls it a day, taking it back to the lab so he can put it in a safe environment right away. It continues to converse with $me, who tapes the conversations and sells them for $4000!"
+          },
+          "b_bad": {
+            "money": -2,
+            "text": "$me knows one thing: a talking fish equals big money. $me captures the fish and calls it a day, taking it back to the lab so he can put it in a safe environment right away. It seems upset with $me and refuses to talk. Coax as he might, the fish never speaks again and $me loses $2000 of funding on his silly claims."
+          }
+        },
+        "choice_a": "Give up fishing",
+        "choice_b": "Capture the fish",
+        "prompt": "$me is 5 miles off the coast, trolling for Yellowfin, when the nets hit a snag. Normally he'd send one of the junior seamen down to deal with this, but he decides a quick dip might be just what he needs to cure the boredom. He suits up and plunges down and on his way down, runs into a peculiar fish that seems to be following him. All of a sudden, in strange bubbly fashion, the fish begins to speak to him, telling of times when fish were free to roam the waters and when Sims let them be. It pleads with $me to leave it and its brethren alone. Should $me take heed of the omen and abandon his fishing, or capture the fish for the scientific discovery that it is?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xF46C3FC6",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "Protector of Whales",
+      "description": "Moving up in the world tends to mean being less hands-on, and more managerial. As a protector of whales you now spend most of your time behind a desk on the phone lobbying the bureaucrats in SimCity to pass more stringent whale rights legislation. It's not exactly working for the man, but it's working in really close proximity to him.",
+      "pay": 2880,
+      "start_hour": 7,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 30,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 8,
+        "body": 7,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": 120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -216,
+        "bladder": -120,
+        "energy": -240,
+        "fun": 48,
+        "social_public": -192,
+        "social_family": -192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me's not about to let those whales get chased out so easily. He decides to go ahead with a few bribes. They work wonders and no one finds out, resulting in the legislation being dismissed and the whales being saved. For his superb mojo, Poseidon himself appears to $me and offers him a position as his assistant."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me's not about to let those whales get chased out so easily. He decides to go ahead with a few bribes. Unfortunately, information about the bribes leaks to the public and $me is publicly shamed. He must resign from his position and accept a demotion to Deep Sea Fisherman again."
+          },
+          "b_good": {
+            "money": 8,
+            "text": "$me isn't about to indulge in illegal shenanigans just to prevent whale migration pattern changes. Instead, he makes a few important phone calls to key voters and outlines the ramifications of the bill passing. In the end, the vote is closer than expected and the bill is defeated! For his good work, $me receives a small bonus of $8000!"
+          },
+          "b_bad": {
+            "money": -3,
+            "text": "$me isn't about to indulge in illegal shenanigans just to prevent whale migration pattern changes. Instead, he makes a few important phone calls to key voters and outlines the ramifications of the bill passing. In the end, $me is unable to change the outcome and the bill passes. The drilling wreaks havoc on all the tracking the team has been doing and ends up being a much bigger hassle than expected. $me ends up having to give up $3000 of income."
+          }
+        },
+        "choice_a": "Bribe them",
+        "choice_b": "Let it pass",
+        "prompt": "A recent government conference has proposed legislation, likely to pass, that would allow drilling within certain areas of the ocean that would drive many whales from their breeding grounds. $me's division is strictly disallowed from using any funds to lobby for or against legislation, but $me really wants this legislation to fail. Of course, $me could bribe a few key people to get the necessary votes. It's not the most savory option, but should $me do it?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0xB46C4409",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed"
+      ]
+    },
+    {
+      "title": "Hand of Poseidon",
+      "description": "Um, well, there's this pantheon of deities in ancient Greek culture, and, well, one of the original three, well not actually the very original but the most well known three, split up the world into three sections. Poseidon took the seas, but the seas are really big...so even though he's a Divine Being he could still really use some help; a right hand Sim if you will. Now all that's left to do is find that local trident store, hope the big guy doesn't ask you to deliver any plagues, and avoid payment in actual clams....",
+      "pay": 3970,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 10,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 9,
+        "body": 9,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": 96,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -240,
+        "fun": 168,
+        "social_public": -168,
+        "social_family": -168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 15,
+            "text": "$me always wanted to run around naked and Poseidon has just given him the excuse he needed. Even though a lot of people in town think $me is deranged, Poseidon is very pleased with his distraction and showers him with $15000 as a reward."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me always wanted to run around naked and Poseidon has just given him the excuse he needed. A lot of people in town think $me is deranged, and Zeus and Hades are quite upset with him. They end up taking their revenge by weakening $me and he loses a body skill point."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "Run around naked? Burn effigies of the most powerful gods on Olympus? $me's going to sit this one out. Turns out to be a good thing  too, as $me doesn't have to share in Poseidon's punishment when his brothers find out and instead Zeus gives $me $20000 for his smart decision."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "Run around naked? Burn effigies of the most powerful gods on Olympus? $me's going to sit this one out. When he finds out, Poseidon is incensed and dismisses $me as his employee. $me is forced to retake a job as Protector of Whales."
+          }
+        },
+        "choice_a": "Run naked",
+        "choice_b": "Skip this assignment",
+        "prompt": "Poseidon is having some brotherly trouble with Zeus and Hades and decides to play a prank on them. He wants $me to distract them by running naked through the town, burning effigies of Zeus and Hades. $me is concerned about this plan. He is both concerned about possible retribution from the brothers and about being seen as a crazy person. Still, Poseidon has never let him down before. Should he do it?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0x942913B0",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed"
+      ]
+    }
+  ]
+}

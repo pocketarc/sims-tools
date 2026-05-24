@@ -1,0 +1,644 @@
+{
+  "name": "Business",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x45196555",
+  "career_reward_guid": "0xCC20426A",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Mailroom Technician",
+      "description": "Minimum wage, but you're on the ground floor of one of SimCity's mega-corps. Keep the copier and coffee machine in working order. Be organized, prompt, and friendly when you push that cart through the halls—maybe some sharp-eyed company officer will consider you for a kick upstairs.",
+      "pay": 168,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1000,
+            "text": "$Me buys 100 shares of Wrightway Toys for §100. Within the hour, news of the takeover hits the street, and the stock goes through the roof. $Me sells off his shares and earns §1,000!"
+          },
+          "a_bad": {
+            "money": -200,
+            "text": "Before the acquisition goes through, SimCity’s Consumer Protection Group publishes their findings that Wrightway’s new robotic ant toys pose a choking hazard to toddlers. Wrightway orders an immediate recall, and Landgraab Enterprises decides not to purchase the toy company. The stock plummets and $Me loses §200."
+          },
+          "b_good": {
+            "job_level": 1,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me's boss is impressed with his presentation and informs the CEO of $Me's investment plans. When news of the takeover spreads to the public, the investment in Wrightway Toys makes the company a small fortune. $Me receives 1 Charisma skill point and is promoted to Executive Assistant."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "Convincing his boss to invest in Wrightway Toys proves to be far more difficult than $Me ever imagined. It takes him most of the day just to arrange the meeting. $Me's boss is not impressed with his stock purchase proposal, and before he is able to convince her, news of the takeover hits the street, tripling the stock's value. Disappointed and dejected, $Me decides that the business world isn't for him and resigns his position."
+          }
+        },
+        "choice_a": "Invest",
+        "choice_b": "Tell Boss",
+        "prompt": "While sorting the mail, a letter falls out of an envelope and lands on the ground. It says that Landgraab Enterprises is about to buy Wrightway Toys. $Me could act quickly and take the investment opportunity himself, or arrange a meeting with his boss to pitch the stock purchase proposal to the company."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Executive Assistant",
+      "description": "Longer hours, but an opportunity to work the phones, increase people skills, and keep the Boss happy.  Start developing your speaking skills now: you might be able to impress the Boss with a creative new business proposal.",
+      "pay": 252,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 750,
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me walks across the street to London Charms and heads to the antique coin section. There he finds two small coins each bearing an insignia of a llama's head and tail. He purchases the coins and catches a trolley to the SimCity Museum of Natural History. The coins turn out to be rare early currency dating back to the indigenous tribes that once populated SimCity. The Museum's curator offers to buy the coins, and when the deal's done, $Me nets §750 and 1 Logic skill point."
+          },
+          "a_bad": {
+            "money": -45,
+            "text": "$me walks across the street to London Charms and heads to the antique coin section. A large coin intricately engraved with the profile of a Cheetah catches his eye, and he decides to buy the coin for §50. Thinking the coin is a rare piece of SimCity antiquity, $me brings it to the curator of the Museum of Natural History who informs him that it is a reproduction, though a very good one, and offers to buy it for §5. Disappointed, $me sells the coin and effectively loses §45."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "After hearing $me's proposal, his boss stops into London Charms and immediately recognizes why $me has proposed a joint venture. She discusses $me's plans with the owner who immediately recognizes the chance for increased capital, as well as revenue. The deal is signed that day, and $me is awarded 1 Creativity skill point for his business sense."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me spends nearly an hour repeating himself: explaining to his boss that a business venture with London Charms would not only be a profitable relationship, but would serve as a positive face for the company's new public relations campaign. After all this, $me's boss decides that she needs an assistant who will assist her, instead of one whose longwinded presentations do nothing more than encumber her and take up her lunch hour. $me is demoted back to the mailroom."
+          }
+        },
+        "choice_a": "Shop",
+        "choice_b": "Tell Boss",
+        "prompt": "On his lunch break $Me notices a new antiques store called London Charms opening across the road from his office. It occurs to $Me that a joint business venture between his corporation and a smaller privately owned store might be just what his company's looking for, but he also notices some trinkets that might be far more valuable than they look. He could take his lunch hour to shop, or deliver a proposal to his boss."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Field Sales Representative",
+      "description": "Before you move up in the company, you'll have to earn your dues putting in a long day on the road. Meet your quotas (charisma can make a good sales pitch great) and make good contacts, and you'll be ripe for a promotion to an office without wheels.",
+      "pay": 350,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me sits back in his office chair, looks over his cell phone list of every major purchasing administrator in the Tri-city area, flexes his dialing finger, and dives in. Though some administrators are quite annoyed at having been solicited via their private mobile phone, the amount of contracts signed vastly outweighs the number of companies he alienates. $me clobbers the competition and is promoted to Jr. Executive."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -10
+            },
+            "text": "$me sits back in his office chair, looks over his cell phone list of every major purchasing administrator in the Tri-city area, flexes his dialing finger, and dives in. Call after call $me is summarily hung up on, with such outbursts as \"What the!?\" and \"Who do you think you are!?\" and \"You know this is my cell phone you idiot!?\" Needless to say, $me succeeds in alienating most, if not all, of his contacts in the purchasing world over the course of an afternoon. $me loses all his Charisma skill points."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "While $me's calling on a major retailer in person, the purchasing administrator's mobile phone rings. It's a field rep from $me's company making a sales call to the admin's personal mobile phone. The admin throws a fit and berates the field rep for a good thirty seconds, before hanging up mid-sentence and returning to her conversation with $me. $me now has her undivided attention and after a short discussion signs a career-making sales contract. $me earns the promotion and packs up his desk for the move to an office with a window."
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -10
+            },
+            "text": "While $me's calling on a major retailer in person, the purchasing administrator's mobile phone rings. It's a field rep from $me's company making a sales call to the admin's personal mobile phone. $me smugly waits for the admin to berate the caller, but instead she begins a long and intricate conversation. $me waits  politely for half an hour, during the course of which the purchaser signs a lucrative sales contract with the field rep on the phone. $me is unable to win the promotion and loses all his Creativity points."
+          }
+        },
+        "choice_a": "Telemarketing",
+        "choice_b": "Door to Door",
+        "prompt": "A memo sent from the main office to all Field Sales Reps. informs $me that a new Junior Executive position has been created and will be filled at the end of the day by the Field Sales Rep. with the largest new sales contract. This could be a great time for $me to try out his new plan to incorporate cellular telemarketing into his sales, but then again, Door to Door is tried and true."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Junior Executive",
+      "description": "Now you have your own grunt to boot around, a personal cubicle, and a nice salary—but it's still a long walk down that hall to the washrooms. Good relationships with people to whom you've proven your superior logic skill will definitely get you noticed.",
+      "pay": 448,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me takes his boss to the exclusive Hedman's Hideaway Downtown Seafood Restaurant, her favorite spot. He uses all the charisma he has to explain where he sees the company and himself in the next five years. She seems impressed and thanks $me for dinner. When $me gets back to his office, his desk has been packed up in boxes. On the verge of tears he goes to collect his things when he spots a note. It reads, \"Congratulations, looks like you're going places.\" $me's been promoted to Executive."
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "$me takes his boss to the exclusive Hedman's Hideaway Downtown Seafood Restaurant, her favorite spot. He uses all his limited charisma to explain every single detail that he sees wrong with the company and with his boss, and how promoting him would fix all of it. His boss is not impressed and leaves midway through the meal. When $me gets back to his office, his desk has been packed up in boxes. On the verge of tears he collects his belongings and is escorted out of the building by a security guard. $me's lost his job."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Searching every single Toy Store in SimCity reveals no sign of the hard to get Robotic Ants. $me finally gives up and stops at a computer store to pick up a new video game for the kids instead. While waiting at the check out counter, he notices that the store has one set of Robotic Ants left! $me pays for the set and marches back into the office with it. His boss is stunned that he was able to find them anywhere. She has her secretary reimburse $me for the cost of the Ants, and later that day $me is promoted to Executive."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "4 hours, and 22 toy stores later, $me drags himself back into the office with the not-so-easy-to-find Robotic Ants in hand. His boss is stunned that he was able to find them anywhere and rushes home to surprise her kids. A few minutes later her toddler tries to eat one, begins to choke, and is rushed to the hospital where the errant piece of ant is safely removed. The gift doesn't quite have the effect $me was hoping for. He is passed up for promotion and loses one charisma skill point."
+          }
+        },
+        "choice_a": "Have Dinner",
+        "choice_b": "Buy Ants",
+        "prompt": "The current grist for the office rumor mill seems to be that $me's boss is up for a promotion and has been asked to hand pick her replacement. Seems like a sure fire way to get in good with the boss would be to take her out to her favorite restaurant, but $me also knows that her kids have been desperate to get the new Robotic Ants from Wrightway Toys."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Executive",
+      "description": "You have your own Junior Executive and an actual office, with a door that closes. Problem is, the Executive level at your company is heavily populated. Well-rounded skills and a good work attitude will help you stand out from the crowd and impress the higher ups.",
+      "pay": 560,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 4,
+        "creativity": 1,
+        "logic": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 2,
+            "skills": {
+              "creativity": 2,
+              "logic": 2
+            },
+            "text": "The president misses the green on her second shot, but is up and down in two and pars out the hole. $me is on the green in two and putting for birdie. The crowd of executives goes quiet as $me approaches his ball. He sinks the 6 foot putt, and the crowd goes wild. $me wins the §5000 prize and donates it to the Old Town SPCA in the company's name. The President shakes his hand and tells him that the company needs more people who are willing to grab the bull by the horns. $me is promoted to Vice President and receives 2 Logic and 2 Creativity skill points."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The president misses the green on her second shot, but is up and down in two and pars out the hole. $me is on the green in two and putting for birdie. To the surprise of the crowd, $me sinks the 6 foot putt to win the tournament, taking sole possession of the first place trophy. $me wins the tournament's $5000 prize, but later hears that the President has decided to cut back on the inflated number of corporate Executives within the corporation. $me is demoted to Jr. Executive."
+          },
+          "b_good": {
+            "money": 5000,
+            "skills": {
+              "creativity": 2
+            },
+            "text": "The president misses the green on her second shot, but is up and down in two and pars out the hole. $me is on the green in two and putting for birdie. Not wanting to steal the limelight from the president, he shanks the 6 foot putt, but still ends up only two feet from the hole. Deciding it would be too obvious if he missed a gimme putt, $me sinks the putt and ends in a tie with the president. The president magnanimously announces her intention to give $me the tournament's cash prize, and $me ends up with $5000 and 2 Creativity points."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "The president misses the green on her second shot, but is up and down in two and pars out the hole. $me is on the green in two and putting for birdie. $me sticks to his game plan (knowing that no executive ever got anywhere in business by beating their company president in a golf tournament) and smacks the ball so hard that it runs the length of the green and nestles in the rough. It takes $me 3 more putts to finish out. The president is not impressed with $me's obvious attempt to throw the game, and even makes mention of it when she accepts the tournament trophy. $me loses 2 Logic skill points."
+          }
+        },
+        "choice_a": "Play to Win",
+        "choice_b": "Throw Game",
+        "prompt": "$me is playing in the CEO's annual golf tournament at the SimCity Country Club. This prestigious event has been known to make or break many a Sim's career. $me's foursome includes the President of the company, and he's spent a good part of the day discussing with the President her overwhelming desire to win this year's tournament. Unbelievably, coming in to the eighteenth hole, $me and the president are tied for first place, and $me's not sure what his best career move is."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Senior Manager",
+      "description": "Salary hops up, as you are now overseeing several franchise offices. There are a lot of executives under your command, so charisma and logic help in settling disputes and keeping the various teams running smoothly. Your golf game needs to improve if you expect to close any deals from now on, so a little more work in the creative department would not be a bad idea.",
+      "pay": 728,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 4,
+        "creativity": 3,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 2,
+            "skills": {
+              "creativity": 3,
+              "logic": 3
+            },
+            "text": "$me orders his engineering staff to reprogram the tens of thousands of Llarry Llamas with catchy team phrases like \"Go Llamas!\" and \"Charge!\" and \"Set the table!\" Though he doesn't really understand the latter, his young engineering staff assures him that it's a very cool thing to yell at Llama home games. On the backs of the new catch phrases, Llarry the Talking Llama is remarketed as Dagby the SimCity Llama Mascot, and sales go through the roof. $me is promoted to President and receives 3 Logic and 3 Creativity skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$me orders his engineering staff to reprogram the tens of thousands of Llarry Llamas with catchy team phrases like \"Go Llamas!\" and \"Charge!\" and \"Set the table!\" Though he doesn't really understand the latter, his young engineering staff assures him that it's a very cool thing to yell at Llama home games. On the backs of the new catch phrases, Llarry the Talking Llama is remarketed as Dagby the SimCity Llama Mascot, but before the stores can even get them on the shelves, Ms. Crumplebottom, owner of the SimCity Llamas, publicly announces her plans to move the team to a new stadium in another region. Fans are outraged, and stores can't even give the llamas away. $me loses 2 Logic skill points."
+          },
+          "b_good": {
+            "money": 2000,
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Truckload after truckload of talking stuffed llamas are delivered to the SimCity Children's Home. It's far more than the charity can even handle, so they distribute the remaining stock to other charities and to homeless children throughout the city. Almost immediately, the news of the huge donation hits the wires, and the response is overwhelmingly positive. The donation proves to be the most successful publicity campaign the company has ever embarked upon, and the PR department issues a public statement that the donation is only the first of many ways they plan to give back to the city. $me earns 1 Creativity skill point and a §2,000 bonus from the board members."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "skills": {
+              "logic": -1
+            },
+            "text": "Truckload after truckload of talking stuffed llamas are delivered to the SimCity Children's Home. However, shortly after the last truck rolls out of the warehouse it is announced that the SimCity Llamas have been selected to play in the Champions' League. Llama-mania breaks out across the city as Sims buy up anything and everything llama related. The SimCity Children's Home, always quick to capitalize, cuts its social support network, sells the talking llamas at a ridiculous markup, and puts its wayward children to work producing more. Needless to say, $me's company is not pleased with the lost opportunity, and he is demoted, losing 1 Logic skill point."
+          }
+        },
+        "choice_a": "License",
+        "choice_b": "Donate",
+        "prompt": "$me's warehouses are reporting a huge overstock of Llarry the Talking Llama. $me, on the advice of his sales team, acquired the rights from AlpacaSoft to be SimCity's sole distributor of the overstuffed talking toy, as the fuzzy llama was projected to be all the rage; but actual sales haven't even come close to expected figures. An opportunity arises to license the toys as the athletic mascot of the SimCity Llamas, but at this point $me wonders if he shouldn't just donate the stupid toys to the SimCity Children's Home and cut his losses."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Vice President",
+      "description": "The corner office is yours. Pay takes another leap. However, competition is rougher on this floor. Keep sharpening those skills and make lots of friends. You never know when you'll need them.",
+      "pay": 924,
+      "start_hour": 8,
+      "hours_per_day": 8,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "charisma": 5,
+        "creativity": 3,
+        "logic": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 7,
+            "text": "$me returns to his office, tunes his radio to SCFNN, the SimCity Financial News Network, and hears, \"Moneywell Computers announced today that they were awarded a 10 year contract, naming the company sole provider of computer technology to the military. As a result Moneywell Computers' stock, ticker symbol MWCP, is up 23% in heavy trading on the SimCity Exchange today.\" $me breathes a sigh of relief and sells his shares for a §7,000 profit."
+          },
+          "a_bad": {
+            "money": -4,
+            "text": "$me returns to his office, tunes his radio to SCFNN, the SimCity Financial News Network, and hears, \"Moneywell Computers announced its plans today to seek shelter from its creditors by filing for corporate bankruptcy. The company, which had been hoping to land a contract for military computer equipment, was left with no other choice when the military awarded the contract to rival computer maker Microscotch. In other business news, Microscotch stock is up 17% in moderate trading . . .\" $me kicks himself for having not listened to his instincts, and for losing the §4,000 he initially invested."
+          },
+          "b_good": {
+            "money": 5,
+            "text": "$me returns to his office, tunes his radio to SCFNN, the SimCity Financial News Network, and hears, \"Moneywell Computers announced its plans today to seek shelter from its creditors by filing for corporate bankruptcy. The company, which had been hoping to land a contract for military computer equipment, was left with no other choice when the military awarded the contract to rival computer maker Microscotch. In other business news, Microscotch stock is up 17% in moderate trading . . .\" $me thanks his lucky stars and pockets the §5,000 he made by selling early."
+          },
+          "b_bad": {
+            "text": "$me returns to his office, tunes his radio to SCFNN, the SimCity Financial News Network, and hears, \"Moneywell Computers announced today that they were awarded a 10 year contract naming the company sole provider of computer technology to the military. As a result Moneywell Computers' stock, ticker symbol MWCP, is up 23% in heavy trading on the SimCity Exchange today.\" It's not the end of the world, but it sure would have been nice if $me had just listened to his broker and held onto his shares. He sold off at the same price at which he bought in and broke even. Nothing wagered, nothing gained."
+          }
+        },
+        "choice_a": "Hold Shares",
+        "choice_b": "Sell Shares",
+        "prompt": "Having just purchased two thousand shares in MoneyWell Computers on a tip from his broker, $me heads to the corporate water cooler and overhears a conversation about the computer company: apparently, the military is about to award Moneywell a lucrative contract to provide all of the military's computers for the next ten years, but if Moneywell fails to get the contract they will be forced to declare bankruptcy and close their doors. $me's broker assured him that her new stock was a sure thing, but now it sounds a bit risky."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "President",
+      "description": "The company sends a limo to pick you up in the morning. You get the top floor suite and a hefty paycheck. Your creative juices are flowing, and you're feeling smart and powerful. But there's a downside as well. More stress, and some of your neighbors may resent your success. (Nothing a barbecue at your place wouldn't fix. And who knows, you might meet someone new . . .)",
+      "pay": 1400,
+      "start_hour": 8,
+      "hours_per_day": 8,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "charisma": 5,
+        "creativity": 4,
+        "logic": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "job_level": 1,
+            "text": "The members of the board at Microscotch are impressed with $me's background and experience. They arrange an informal meeting with him later in the day, and he charms the socks off of them. All thoughts of loyalty fade away as they offer $me the position and a §25,000 signing bonus to make the move to Microscotch. $me accepts the position and the bonus."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -3
+            },
+            "text": "$me decides to have a bout of the 24 hour flu and takes the day to meet with the chairman of the board at Microscotch. The Chairman picks $me up in a Limousine and they head to lunch downtown at Hedman's Hideaway. As $me is being seated, he spots the CEO of his own corporation and her Executive Assistant having lunch only four tables away. $me's nerves get the best of him and he manages to spill his water, catapult a laden fork over onto the next table, and STILL come off like a babbling idiot. When lunch is over, the chairman thanks $me for his time and leaves without offering him a ride back. $me loses 3 Charisma skill points."
+          },
+          "b_good": {
+            "money": 5,
+            "text": "Though $me chooses to stay, word has it that he was seriously considered for the position at Microscotch, but refused to even meet with them. The members of his company's board are impressed with his loyalty and promise that he's next in line for CEO, but give him a §5,000 bonus in the meantime for staying aboard."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -3
+            },
+            "text": "Though $me chooses to stay, word has it that he was seriously considered for the position at Microscotch, but refused to even meet with them. $me's own CEO is impressed with his devotion to the company and asks if he would grant her the pleasure of accompanying her to a meal. Over the course of casual conversation $me learns that the CEO is just as loyal, if not more so, to their current company as $me is, and plans to stick around for many, many years. It hadn't occurred to $me that the company's current CEO would have to leave for him to receive a promotion, but maybe it should have. $me loses 3 Logic Skill points."
+          }
+        },
+        "choice_a": "Apply",
+        "choice_b": "Stay",
+        "prompt": "Microscotch Technologies is looking for a new CEO, and $me's appeared on their list of candidates. Though $me's been happy at his current corporation, the thought of possibly becoming a CEO is tempting. After researching Microscotch, $me is impressed with their business record and environmental policy. $me could easily show interest in the position and, with his experience, have a good chance of landing it. But loyalty is a powerful asset in the business world, and word would undoubtedly get around that he'd gone looking elsewhere."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "CEO",
+      "description": "Top of the heap at your company. But can a powerful, well-to-do exec balance the responsibilities of the office with the needs of mate, children, and friends? Social responsibilities are peaking—it might be time to move up to a bigger house, to better entertain bigwigs.",
+      "pay": 1663,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "charisma": 6,
+        "creativity": 6,
+        "logic": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 1
+            },
+            "text": "$me has his assistant set up a meeting with the Chairman of the Board at EveryTech. During his meeting with the Chairman, $me glances casually around the restaurant and waits until his assistant arrives with the president in tow. $me acts surprised, then begins to discuss the president as though he has no idea that the Chairman might have any prior knowledge of her. $me mentions that the president is feigning interest in \"some high level position at some company\" just so that she can use it as leverage with $me. The Chairman is convinced, and $me receives 2 Charisma and 1 Logic skill point."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -3
+            },
+            "text": "$me has his assistant set up a meeting with the Chairman of the Board at EveryTech. During his meeting with the Chairman, $me glances casually around the restaurant and waits until his assistant arrives with the president in tow. $me acts surprised, then begins to discuss the president as though he has no idea that the Chairman might have any prior knowledge of her. After lunch $me returns to his office and finds the president waiting for him. She explains that $me's obvious ploy has made her decision to leave the company an easy one. $me has lost his company's president and 3 Logic points in the process."
+          },
+          "b_good": {
+            "money": 35,
+            "job_level": 1,
+            "text": "$Me decides to trust in his loyal employee, but certainly not on an empty stomach. $Me heads downtown for a quick bite, but he spots the Chairman of EveryTech at the table almost directly opposite to his own. After a few minutes of averting her eyes, he can't avoid her any longer, and when she motions $Me to join her he doesn't see any other choice. To his surprise, the Chairman announces she is retiring soon and offers $Me the chairmanship at EveryTech, §35,000 signing bonus included. $Me gladly accepts, and is now officially a business tycoon."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -3
+            },
+            "text": "Although $me has a share holders meeting scheduled today with the president, it seems as though she's come down with what $me's assistant terms a 24 hour flu, so $me has to handle the meeting himself. Afterwards, $me heads downtown for some fine dining and a moment to himself. $me orders and as he's handing back his menu, there's the president and the Chairman of EveryTech having lunch together. $me's sure they've noticed him, but pays them no mind, finishes his meal, and heads back to the office. There's a letter of resignation on his desk, signed by the President. $me loses 3 logic points for his misplaced trust."
+          }
+        },
+        "choice_a": "Sabotage",
+        "choice_b": "Trust",
+        "prompt": "While having a meal with his assistant, $me learns that EveryTech Technologies is looking for a new CEO and that $me's own president is being considered for the position. $me ponders what his response to this should be and if he'd have enough time to sabotage the president's plans, as a move like this would invariably be bad for business. Then $me's assistant reminds him that the president has been a loyal employee with the company for many years, and has stuck with the company through thick and thin."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x6CC13C27",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Business Tycoon",
+      "description": "You're a corporate raider and mogul, heading a world wide conglomerate. But now that you're a famous local figure, guess what? You'll be expected to give money to charities to maintain your standing with your fellow Sims. Still, doesn't it feel good to bask in the glow of success?",
+      "pay": 2100,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "charisma": 8,
+        "creativity": 7,
+        "logic": 9
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 35,
+            "text": "Explaining to the Mayor how a seaport, though privately owned, would bring higher wages and lower product costs to denizens of SimCity, not to mention the international acclaim that is invariably visited upon a City when an undertaking as massive as an International Seaport nears completion, $me convinces the Mayor to sell him and the joint venture a huge tract of waterfront property at only §1 an acre. $me's executive board members award him a §35,000 bonus for saving the joint venture millions of simoleons."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me convinces the joint venture to buy a parcel of land from the city for a song. However, when the sale is made known to the public, environmentalists quickly provide surveys declaring large sections of the waterfront property to be rare canary breeding grounds. The joint venture is forced to sell the land to the city at below fair market value, and the largest shareholder of Landgraab Enterprises, Miss Crumplebottom, dissolves the joint venture, leaving $me without any real liquid assets. Not knowing quite what else to do, $me accepts a position as president of a company he used to work for. $me has been demoted."
+          },
+          "b_good": {
+            "money": 40,
+            "text": "$me transfers a large amount of liquid assets into freight trucks, and backs out of the proposed venture with Landgraab. Without the help of $me's corporation, Landgraab Enterprises fails to secure the capital or the backing necessary to begin construction on their international seaport. Having used most of their corporate credit to allocate building materials, grease palms, and finish designs, Landgraab is forced to back out of the commerce business and focus on real estate. This leaves $me's corporate umbrella practically controlling the distribution network for all shipping to and from SimCity. Stock prices soar, and $me earns §40,000."
+          },
+          "b_bad": {
+            "money": -15,
+            "text": "$me converts all expendable assets and triples the size of his trucking fleet, but within hours of signing the purchase order, the SimCity Truckers Union goes on strike. $me is left with an acre of new trucks, and no one to drive them. So he makes the executive decision to cross the picket lines and hire a non-union work force. All things seem to be going as planned, until $me's foreman informs him that half of the trucks appear to have set out for their destinations without their payloads, and at least a third of the trucks have gone 'missing'. Two were found mired in a nearby duck pond, and another seems to have burned to the ground while still in the warehouse: the driver apparently tried to install a microwave in the dashboard. At the end of the day, $me is out §15,000."
+          }
+        },
+        "choice_a": "Build Seaport",
+        "choice_b": "Buy Trucks",
+        "prompt": "An opportunity arises for a joint venture with Landgraab Enterprises to build a new privately owned, but internationally accessible seaport. A new seaport would allow many of $me's corporations access to trade routes in other regions much earlier in the corporation's developmental lifespan than trucking products via land routes. A seaport would also allow well-established companies a much faster distribution rate, but on the other hand, it would be more immediately economical to simply acquire more trucks and ship higher volumes."
+      },
+      "vehicle_guid": "0x0D099B93",
+      "outfit_guid": "0x6CC13C27",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

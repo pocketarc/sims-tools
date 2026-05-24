@@ -1,0 +1,188 @@
+{
+  "name": "Adventurer",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xF240D235",
+  "upgrades_to_guid": "0x3240CBA5",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Ambassador's Intern",
+      "description": "Your life of adventure has begun! You'll need to head to the gym if you want to move out of the office for some real adventure!",
+      "pay": 72,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -48,
+        "comfort": -168,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "When caught between the appetite of the ambassador who isn't present, and the angry crowd outside his window, $me readily chooses to remove grilled cheese from the embassy menu. To take full advantage of the crowd's passion and emotions, $me ceremoniously steps on a grilled cheese sandwich atop the embassy roof to great applause. The ambassador returns shortly to find he may no longer indulge in his beloved grilled cheese, but he appreciates $me's dedication to peace at all costs. The ambassador pulls some strings with a few peers in the Ministry of Adventure and has $me promoted to Spelunker!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The public is thrilled when $me announces there will never be another grilled cheese sandwich eaten in the embassy. This makes the reality that much harder to grasp when the ambassador returns to paint a clear picture for $me. By agreeing to the demands of the Anti-Cheesists, a minority fringe political party, $me has forced their agenda before the entire government. Not pleased with the redistribution of political power or the possibility of no more grilled cheese, the local government demands the ambassador make amends. He accomplishes just that by firing $me."
+          },
+          "b_good": {
+            "money": 67,
+            "text": "$me knows the political situation could erupt at any moment, but the embassy stands on sovereign ground and he is not willing to discard the ambassador's right to delicious grilled cheese. $me addresses the crowd outside and tells them exactly what he is thinking, which initially takes them by surprise. Soon, the crowd dissipates, and only the Anti-Cheesist rabble rousers are left. The local government and ambassador are delighted with $me for standing up to the Anti-Cheesists, and both dip into their budgets to reward $me with $67 Simoleons!"
+          },
+          "b_bad": {
+            "money": -63,
+            "text": "$me refuses to bow to the threats of the crowd - at least, not at the expense of the ambassador's right to consume delicious grilled cheese. The crowd does not take kindly to $me's announcement and they begin heaving large quantities of melted cheese at the embassy. Before long, the building is covered in cheese and the smell is not too pleasant. The ambassador returns to find his embassy covered in cheese that is not-too-fragrant and his appetite for grilled cheese quickly disappearing. The ambassador is able to arrange a cease fire when he announces that $me will be fined $63 Simoleons to cover the cost of damages and emotional turmoil amongst the locals."
+          }
+        },
+        "choice_a": "No More Grilled Cheese",
+        "choice_b": "Grilled Cheese Forever!",
+        "prompt": "$me is following his standard morning routine taking care of things for the ambassador, who is out of town, when trouble strikes the embassy. The local population is most displeased with the ambassador's dietary habits - apparently, grilled cheese is not an acceptable food for many people in the country, for reasons unknown. $me must make a decision to fix the situation. Should he remove grilled cheese from the menu to appease the local population, or is it his duty to keep grilled cheese for the ambassador at all costs?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Spelunker",
+      "description": "You are fearless as you explore the deepest caves throughout the world. Your co-workers hold their breath every time you attempt another dangerous expedition.",
+      "pay": 95,
+      "start_hour": 17,
+      "hours_per_day": 4,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 192,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me has spelunked for too long and too hard to pass up this opportunity - even if the worms are endangered. After a quick check of his rappelling equipment, $me leaps into the abyss of the cave. What he finds inside is nothing short of incredible - waterfalls, ruby encrusted stalagmites, and best of all, a huge, thriving colony of two headed glowing worms. $me carefully takes a few photographs and a sample of the rock within the cave without disturbing the worms. He then returns to the surface a hero of the environmental, science, and spelunking communities - essentially, a de facto Multiregional Sim of Some Question. $me is promoted!"
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$me isn't going to miss the chance to do some spelunking - worms or no worms! As $me descends into the cave, the environmentalists untie his rope, causing him to fall to the bottom of the cave. As if that wasn't painful enough, $me comes face to face with one of the worms - a huge, 7 foot, stinky worm. $me lets out a yelp and barely scrambles out of the cave with his life, much to the amusement of the environmentalists. $me stops by the hospital on his way home, at the cost of $100 Simoleons!"
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$me is incredibly torn, but he knows that spelunking purely for the sake of spelunking, especially at the expense of worms, is bad form. $me tells the environmentalists that he's abandoning his expedition in favor of preserving the worms. Cheers erupt from the crowd and $me reluctantly accepts his status as the Champion of Worms. On his way home, $me receives a call from his boss telling him he will be compensated with $100 Simoleons for saving the worms - not so bad after all!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me doesn't like the look in the eyes of the environmentalists - he is a spelunker, not a fighter. $me backs down and tells the environmentalists they may have their worms. Frustrated to the point of carelessness, $me yanks on his rope, accidentally pulling it loose. The gigantic boulder rolls down into the cave, which causes a massive cave in. Not only has $me ruined the cave for future spelunking, he may or may not have killed the worms that may or may not even exist! $me's employers at the Ministry of Adventure receive so many complaints that they are forced to fire him!"
+          }
+        },
+        "choice_a": "Enter the Cave",
+        "choice_b": "Abandon the Expedition",
+        "prompt": "$me stands atop a large hill looking into a vast cave and perhaps the greatest discovery found by an adventurer in the last century. He is eager to begin spelunking, but unfortunately, a small group of environmentalists are not too happy about his foray into the cave, as they believe it contains a rare species of worm that may become extinct if their habitat is disturbed. $me doesn't want to hurt any worms, but he also doesn't want to miss out on what could be one of the last unexplored caves. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Multiregional Sim of Some Question",
+      "description": "People are asking questions about your adventures, though there's always room for more. Work on your Charisma and Mechanical skills to get out of tricky situations.",
+      "pay": 125,
+      "start_hour": 17,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -24,
+        "hygiene": -72,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me believes it's best to head straight for the source, and you can't dig any deeper than an accountant. Spencer agrees to meet with him at his office for lunch. \"The Landgraabs are honest now, though it wasn't always so,\" explains Spencer. He props his feet up on his desk and begins a tale of love, intrigue, and illegal land dealings. Spencer reveals all -- confident the statute of limitations is long expired on the issue. $me thanks him for his time and drafts his report to the Ministry of Adventure, who are delighted with his findings. $me receives a Logic Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me places a phone call to Spencer Oswald to set up an interview, with no luck. After several hours, Spencer's secretary answers the phone and she politely informs $me that Spencer has not interest in speaking to him. Believing this is a sign of guilt, $me infiltrates the Oswald home to search for clues, only to find Spencer celebrating his birthday amongst close friends. Spencer furiously explains he knows nothing about his client and promptly throws $me out, after which he calls the Ministry of Adventure to lodge a complaint. To save face, the Ministry orders $me back to the caves and demotes him to Spelunker. "
+          },
+          "b_good": {
+            "money": 300,
+            "text": "It is sometimes best to question the mysterious for facts, something a Multiregional Sim of Some Question knows all too well. $me arrives at his appointment with the gypsy to find her gazing deeply into a crystal ball. Suddenly, the gypsy's house begins to shake wildly and a scene depicting Gregory Landgraab and some shady figures appears in mists above the table. $me catches the entire story, pays the gypsy, and heads home to draft his report. The Ministry is impressed with $me's willingness to venture into the unknown and awards him with $300."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has worked with the gypsy in the past, so he is confident she can help him solve the Landgraab Conspiracy. He arrives at the gypsy's house to find her searching the crystal ball for answers. Hours drag by and the answers fail to materialize. To pass the time, $me shoots a quick phone call over to Spencer Oswald. Apparently, Oswald has left town on \"business!\" Too little, too late, $me calls the Ministry to issue his report. Displeased, but understanding, the Ministry lets $me off easy with a demotion to Spelunker."
+          }
+        },
+        "choice_a": "Spencer Oswald",
+        "choice_b": "The Gypsy",
+        "prompt": "Around the turn of the century, Gregory Landgraab, a humble school teacher, suddenly came into a great deal of money and became one of the wealthiest landowners around. This was never explained, though many theories suggest foul play and the Ministry of Adventure has tasked $me with solving the case once in for all. After a great deal of research, $me believes one of two people will have the answers he needs: Spencer Oswald, the Landgraab's accountant, or the local fortune teller, the gypsy. Who should $me bring in for questioning?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

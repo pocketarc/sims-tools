@@ -1,0 +1,636 @@
+{
+  "name": "Science",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x0C9EBD47",
+  "career_reward_guid": "0x0C6E194A",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Test Subject",
+      "description": "While earning a science degree, you're picking up a mediocre salary as a \"human guinea pig\" at a local kinetics lab. It's a way to introduce yourself to the scientific community, but it's tough to be charming after several hours in a wind tunnel.",
+      "pay": 217,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -168,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me looks over the stark and sterile testing room, the single cold steel table, and the two stems of malleable licorice each in their own little paper cups. He takes the Red licorice, chews it up, and shows his empty mouth to the observation mirror. A solemn voice comes on over the buzzing loud-speaker informing $Me that he has made the correct choice. Not really understanding why, $Me is thanked for his time and sent on his way with a $500 simoleon bonus."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me surveys the brightly lit testing room, noting the oddly shaped glass table strangely reminiscent of dental equipment. Lost in thought, a soft voice comes on over the crackling loud speaker reminding $Me that the choice is simple: the red licorice or the blue licorice. $Me turns a blank stare to the one-way mirror, picks up the red licorice and tosses it into his mouth. A few seconds pass and there's still no answer from the scientists behind the mirror. $Me gets up to leave, but the wall speaker hums to life and informs him that he's made the wrong decision and will no longer be needed in the experiment. $Me's lost his job."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me stares blankly into the one-way mirror, listening to the instructions coming over the monaural wall speaker hung next to the digital wall clock eternally blinking 12:00 am. Not really understanding the test, $Me trusts in the scientific method, picks up the length of blue licorice and chomps it down. The wall speaker hums back to life, and a low voice thanks him for his time, adding that he's done very well. $Me takes this as his cue to go, and heads out to the lounge for a cup of coffee. As he's walking his head begins to tingle, and though he doesn't know it, $Me's earned 1 Logic skill point."
+          },
+          "b_bad": {
+            "money": -127,
+            "text": "$Me takes a lap around the strangely bifurcated glass display table and surveys the two paper cups each containing his choice of seemingly tasty licorice. Besides the table, the room is empty except for a one-way mirror and a small monaural wall speaker. $Me doesn't see much choice, or reason why he should even worry about making a choice, so he picks up the blue licorice, chews it and swallows without any trouble. He waits for word from the wall speaker, and when he doesn't hear any, walks out and down the corridor to the lounge. As he's pouring himself a cup of coffee he slips on a banana peel and crashes to the floor taking the coffee machine with him. $Me's okay, but has to replace the coffee machine he's broken, forking over 127 simoleons."
+          }
+        },
+        "choice_a": "Red",
+        "choice_b": "Blue",
+        "prompt": "Having grown nearly immune to the electroshock stimulus, the ESP research team is finally convinced that $Me has absolutely no psychic powers whatsoever. So, he's been moved on to the Theoretical Color Research division, where his first test involves nothing more than sitting in a sterile test room, selecting one of two colored lengths of licorice and ingesting it. Should $Me eat the red licorice or the blue licorice?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Lab Assistant",
+      "description": "Cleaning rat cages, fixing delicate lab equipment for minimum wage—how's your mood today? A lot of logic-skill-building time is needed at home to advance. And guess what? You're on the graveyard shift. Work all night, sleep all day.",
+      "pay": 322,
+      "start_hour": 16,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": 48,
+        "hygiene": -120,
+        "bladder": -168,
+        "energy": -144,
+        "fun": 48,
+        "social_public": 48,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me sets Wiki up with a ball point pen, taking extra care to explain the inherent dangers of pens with regards to visual impairment and to being \"mightier than the sword in the hands of chimpanzees entirely great.\" He lets Wiki out of his cage, hands him the stack of test suites, explains how to fill them in and promises him some extra bananas later. Tasks in hand, $Me takes the afternoon off to catch up on some of the latest scientific journals, earning himself 1 Logic skill point."
+          },
+          "a_bad": {
+            "money": -867,
+            "text": "$Me sets Wiki up with a ball point pen, taking extra care to explain the inherent dangers of pens, and puts Wiki at his desk with the stack of test suites. $Me makes himself a cup of coffee and snuggles up in the lounge area with a throw blanket and the latest scientific journals, but just as he's flipping to an article outlining the ever shrinking distinction between objective and subjective observation, Wiki comes storming down the hallway in a flurry of broken pens and test suites. $Me gives chase, but the chimpanzee makes it out the front doors and into the surrounding forest before $Me even has time to sound the alarm. It looks as though the repetitive nature of the simple tests was too much even for Wiki, and $Me is forced to pay for a replacement chimpanzee, costing him $867."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me marches down the long hallway of test subjects, past the cubicles of lab assistants, all crammed together, sometimes 2 or 3 Sims per cube, and right into his boss's office. Without even waiting for her to look up from her latte, $Me launches into his tirade, explaining that he is a valuable research asset, and that he considers it a waste of his time, as well as an insult, that he has to spend five minutes of his day, every day, verifying that gravity does in fact still function in SimCity and then checking off the appropriate check box on his long list of test suites. The Lead Researcher looks over the list and tosses it into her circular filing drawer, informing $Me that the whole process was just a test to measure his capacity for independent thinking. $Me's passed and is promoted to Field Researcher."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me grabs up the test suites and marches down the corridor to the Lead Researcher's office. He goes to open the door, but stops short and pauses in thought. He tears the pages to shreds, dumps them unceremoniously on the floor, produces a book of matches, and lights them ablaze. Content that he's made his point, $Me returns to the laboratory and goes about fixing the focal lens on a malfunctioning microscope. It isn't long before the Lead Researcher appears, still coughing, and asks if $Me had anything to do with the small bonfire recently constructed outside of her office door. $Me stands his ground, explains his issues with the test suites, and is immediately demoted to Test Subject."
+          }
+        },
+        "choice_a": "Let Wiki",
+        "choice_b": "Speak Mind",
+        "prompt": "$Me's been given a large amount of test suites to run. Normally he's used to having a bit of free rein in the lab, fixing up some of the machinery, playing with the mice and with Wiki the signing chimpanzee, but now all of a sudden the lead researcher has $Me running these simple and formulaic tests that even Wiki could do, and $Me's not so happy about it. Then it occurs to him that Wiki the signing chimpanzee COULD run the test suites! After all, all they are is a bunch of checkboxes, one after the other. $Me never pays much attention to them anyways. Should $Me let Wiki do the test suites, or take a stand for himself and tell his boss what he thinks?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Field Researcher",
+      "description": "This job takes you into the field, working on far-flung projects. However, your pay increases. Develop your logic skill and maybe you can actually teach about this stuff in the classroom, instead of doing it in remote, inhospitable places.",
+      "pay": 448,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "logic": 1,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -192,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 72,
+        "social_public": -72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 15000,
+            "text": "$Me hacks back the thick jungle vines with his handy machete and makes his way to the large stone carved entranceway. $Me calms his nerves and pushes past the dust and cobwebs into the mouth of the ruins. Flashlight in hand, he wanders through the network of twists and turns, always with the sense that he's heading deeper and deeper into the mountainside. He finally arrives in a large central chamber lit by a single column of daylight descending from a small hole in the cone of the mountain a thousand feet above. On a small pedestal, perfectly illuminated by the column of mid-day sun, is a gold figurine. $Me recognizes it immediately as being priceless, but retrieves it and sells it later that day for a cool $15,000."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "$Me pushes his way through the dense vines and heavy underbrush towards the entrance to the ruins, but finds himself unprepared for the perils that lie in wait. As he enters the carved arches, the ground beneath his feet gives way, and he finds himself sliding down a network of slippery stone tunnels. Suddenly the ceiling begins to collapse, and $Me is now racing just barely in front of an avalanche of tumbling rock and stone. Just as $Me begins to debate taking some sort of action that might prevent him being crushed by the quickly moving wall of rock, he shoots out a small opening and out into the daylight on the opposite side of the mountain. Apparently unhurt by the fall, $Me makes his way back to the entrance only to find that any sign of the ruins has since been hidden in a shower of fallen earth. Disappointed, $Me heads back to the institute and loses 1 Logic skill point."
+          },
+          "b_good": {
+            "job_level": 2,
+            "text": "$Me takes one last and closer look at the giant stone archway, and even with his limited knowledge of ancient glyphic languages, is able to ascertain immediately that the highly complex writings are of no language ever seen before. $Me hurries back to civilization and informs the institute's archeologists that he has found the remains of what appears to be an \"Alien\" civilization. He takes the pack of scientists, each one giddier than the next, to the site, and it is immediately clear to them that $Me's discovery may be one of the most important findings in the modern era. The Archeologists confer and ask him to supervise further investigations into the Alien ruins, promoting $Me to Project Leader."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "$Me quickly transcribes a few of the unrecognizable glyphs from the oversized stone entranceway, and hurries back to the institute. He finds a contingent of archeologists in the lounge. Nearly out of breath with excitement $Me tells the archaeologists of his discovery and shows them the transcribed glyphs, explaining that he believes them to be of extraterrestrial origins. They all agree that the language has never before been seen by the scientific community but break into laughter as one of the younger scientists tosses a newspaper to $Me. The front page has a cover story about a Studio Town production house that has recently spent millions to turn a huge section of SimCity jungle into a set for an upcoming film. Humiliated, $Me leaves the lounge losing 1 Logic skill point."
+          }
+        },
+        "choice_a": "Go In",
+        "choice_b": "Get Help",
+        "prompt": "In a remote section of the SimCity outback $Me has come upon a previously undiscovered entranceway to an outcropping of ruins built into the base of a mountain and covered by dense jungle foliage. This is a major discovery, but $Me isn't sure how to proceed. Should he enter the ruins by himself and attempt to ascertain their nature, or head back to the institute and inform some of the more distinguished archaeologists of the ruins' existence?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Science Teacher",
+      "description": "No amount of field research could have prepared you for the naked savagery of teaching a high-school science class. (At least it's a job with regular hours.)  Keep those lab messes clean, and build logic skill to aid you in getting a different job.",
+      "pay": 525,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 2,
+        "logic": 1,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": 144,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me packs his class into a dingy yellow school bus and trundles on down to the Mall. The class is ecstatic. With the ridiculous amount of homework fostered off on kids these days, most of $Me's students don't even have time on the weekends anymore to hang out at the mall. They visit the Gadget Shop where $Me explains the inner-workings of some of the neatest gizmos. Then they hit the hotdog stands where $Me briefly explains specific heat as it pertains to the steaming of a delicious \"SimCity Dog\". The entire trip is a success and puts $Me's class back on track, earning $Me 2 Logic skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "$Me packs his class into a dingy yellow school bus and trundles on down to the Mall. The class is ecstatic. With the ridiculous amounts of homework fostered off on kids these days, most of $Me's students don't even have time on the weekends anymore to hang out at the mall. $Me figures he's found the perfect teaching environment, where he can combine the real life interests of his students with some practical applications of science and technology. However, as soon as the students cross beneath the Mall's giant front archway they scatter like dust in the wind, and $Me is unable to find a single one of them again for the rest of the day. The whole trip is a huge failure, and $Me loses 1 Logic skill point."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1,
+              "logic": 1
+            },
+            "text": "$Me puts in a request for some petty cash and, sack of coins in hand, he and his students pile into a beat up school bus, destination: Video Games! The arcade is huge, and there's a type of game for every type of kid. $Me hands out the coins and lets the class run wild. He makes the rounds and takes the time to explain the technology behind the games to the kids, as well as stirring up discussions about electricity and reflexes. Finally, the class is enthralled when he reveals that studies have shown that adolescents who partake in a \"healthy\" amount of video gaming possess higher IQs and better hand/eye coordination. At the end of the day, it's clear that the field trip has been a success, and $Me earns 1 Logic and 1 Charisma skill point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me puts in a request for some petty cash and, sack of coins in hand, he and his students pile into a beat up school bus, destination: Video Games! The arcade is huge, and there's a type of game for every type of kid. $Me hands out the coins and lets the class run wild. He formulates a few intricate lectures involving reflection and refraction, as well as the basic principles of electricity, but before he's able to impart them to the nearly hypnotized pupils, $Me runs into the SCHOOL'S principal, who is apparently making the rounds looking for truant students. Needless to say, she is not pleased with $Me, believing that his choice of \"field trip\" will only justify the behavior of students who routinely play hooky at the video arcade. Nothing $Me can say will change her mind, and he's demoted back to Field Researcher."
+          }
+        },
+        "choice_a": "The Mall",
+        "choice_b": "Video Arcade",
+        "prompt": "Lately, $Me's students have been getting restless, but being relatively new to the field of teaching, $Me has been trying to stick to the textbook. Unfortunately, if there's one known constant in the universe, it's that high school science texts are incapable of portraying the wonders of science in any way other than the most boring, convoluted, and drab. $Me decides that enough is enough, and that his job as a teacher is not to make sure his students have memorized the periodic table, but to get them interested in science and in learning. It's time for a field trip! All $Me has to do is decide whether the class should visit the mall or the local video arcade, in the name of science, of course."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Project Leader",
+      "description": "It is up to you to manage a team of researchers in the quest for an important scientific breakthrough. Devise innovative experiments using your newly developed cooking and cleaning skills.  If you really shine here, you may be on your way to becoming an inventor.",
+      "pay": 630,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 3,
+        "logic": 3,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 144,
+        "hygiene": -96,
+        "bladder": -96,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 7500,
+            "text": "$Me calls the young researcher into his office and presents her the report he's been reading. The researcher isn't sure what to do, but $Me directs her to a few of the bits he's highlighted and then to a section of the periodic table, then back to the report, and the fledgling researcher's eyes light up, \"I've, I've discovered a new isotope! And it's a good one!\" $Me smiles, and the researcher thanks him profusely, saying she could have never done it without him. She further promises to give him a percentage from the proceeds of the first technical patent, and by the end of the day $Me has a check in his hands for $7,500."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$Me writes up a discovery report, a document by which his team is supposed to review each other's findings, and calls the young researcher into his office. He explains the findings to her, specifying how important of a discovery it is. The young scientist looks confused, but thanks $Me for taking the time to bring it to her attention. She then publishes the discovery report to $Me's superiors as though it were her own, and uses it as an argument for why SHE should be project supervisor instead of $Me. The institute's board members agree with her, and in one of the more telling lessons about the scientific community at large, $Me is demoted to Field Researcher."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me figures what the young blundering researcher doesn't know, certainly isn't going to hurt her, but just to make sure she doesn't know, $Me goes through the archives and the database, and removes any records of the isotope having ever been found. He then forges some back history, fills out some old notebooks to make it look as though he'd been working on the discovery for months, and starts work on a formal paper with which he will announce \"his\" findings to the world. If there were such things as Conniving skill points or Cheating skill points, no doubt $Me would have earned some, but luckily that's not how the scientific community works, so $Me earns 2 Logic skill points for his decisive thievery."
+          },
+          "b_bad": {
+            "job_level": -5,
+            "text": "$Me takes the young researcher's findings and publishes them in his institute's electronic science journal as his own. He then sets about filling out the paperwork for what is sure to be a lucrative patent within the office supply industry, but as soon as the science journal hits the wires, his entire research team is virtually pounding down his office door. With a senior member of the board in tow, the young researcher responsible for the discovery presents all of her findings which document the steps she had been taking to formalize the discovery of the isotope. On the basis of her presentation and on the word of her colleagues, it becomes overwhelmingly clear to the board member that $Me has stolen all of the work he published only hours earlier, and without any documentation with which to plead his case, $Me has no choice other than to resign his position. $Me has lost his job."
+          }
+        },
+        "choice_a": "Inform",
+        "choice_b": "Steal",
+        "prompt": "While reading through some of his team's reports, $Me realizes that one of his researchers has inadvertently stumbled upon a new lithium isotope. Not only is the discovery a major find in and of itself, but the practical applications of the isotope in devices such as atomic linear accelerators and staplers will be worth a fortune. So it is that $Me finds himself with a bit of a conundrum. Ethics would obviously say that he should inform the researcher of her own discovery and advise her how to proceed, but practicality says that no one ever got ahead in the world of science by sticking to the rules, and $Me could easily claim the discovery himself without anyone being the wiser."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Inventor",
+      "description": "Income has climbed, but to succeed as an inventor you'll need to put in long hard hours at the lab. Maintaining your home relationships may be harder now—there will be little time for socializing as you create the auto-recycling newspaper.",
+      "pay": 756,
+      "start_hour": 10,
+      "hours_per_day": 9,
+      "family_friends": 3,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 4,
+        "logic": 4,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": 144,
+        "hygiene": -24,
+        "bladder": -96,
+        "energy": -96,
+        "fun": 264,
+        "social_public": -72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "$Me ratchets down the surrounding support plates and screws the Dervosian wicket receptacle into the base of the coupled power inverter, remembering, of course, to leave a little room for play in order to account for any power flux that could possibly result from a misdirected uranium overflow. He steps back behind the blast shield, secures his shatter-proof goggles and lead lined vest, (remember kids, safety first!) and throws the toggle switch from REDUX to ACTIVE. The envelope particulator whirrs to life, reticulating the graphic rhythm of the pyrrhic emulator, which in turn begins the rotation of the seismic induction funnel, and the rest as they say, is history. Having finished the detection system for his mouse trap, $Me sells the patent for $10,000 and sets to building the part of the device that will actually trap the mouse."
+          },
+          "a_bad": {
+            "money": -7000,
+            "text": "$Me ratchets down the surrounding support plates and screws the Dervosian wicket receptacle into the base of the coupled power inverter, remembering, of course, to leave a little room for play in order to account for any power flux that could possibly result from a misdirected uranium overflow. He steps back behind the blast shield, secures his shatter-proof goggles and lead lined vest, (remember kids, safety first!) and throws the toggle switch from REDUX to ACTIVE. The apparatus momentarily hums to life before exploding in a blaze of glory and elaborately named parts. None of it is salvageable, and $Me must fork out 7,000 Simoleons to continue his quest for the perfect mouse trap."
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 2
+            },
+            "text": "$Me reaches back behind the ordovicater, remembering to avoid making contact with either the depth defier or the multi-valved node indicator, and grabs hold of the focal spline reticulation intake valve's negative terminal. He carefully grounds the Dervosian wicket receptacle to a lug nut on the engine block and slides it into place, taking extra caution to bend the wicket so that it fits snugly within the hub of the intake valve's terminal. $Me moves behind the blast shield and throws the switch. The apparatus hums and begins to glow an iridescent green, but none of the integrated particulators even come close to inducing a vortex, derivative or otherwise. $Me has failed to build the better mousetrap, but upon reflection, he tries adding a cup of water and some coffee beans to the induction funnel and discovers that what he has created is a microcosmic \"no-mess\" coffee machine, earning himself 2 Cooking skill points."
+          },
+          "b_bad": {
+            "skills": {
+              "cleaning": -3
+            },
+            "text": "$Me reaches back behind the ordovicater, remembering to avoid making contact with either the depth defier or the multi-valved node indicator, and grabs hold of the focal spline reticulation intake valve's negative terminal. He carefully grounds the Dervosian wicket receptacle to a lug nut on the engine block and slides it into place, taking extra caution to bend the wicket so that it fits snugly within the hub of the intake valve's terminal. $Me moves behind the blast shield and throws the switch. The apparatus begins to hum, then it begins to glow, then rumble, then really glow. Soon the sound is deafening and the glow blinding. $Me gropes for the power coupling, but can't grope too far, for fear of possibly wandering out from behind the blast shield. Just when he doesn't think it can get any louder or brighter, the machine goes silent and explodes in a rippling shock wave that turns his workshop almost completely upside down. Everything is in shambles. The machine is ruined, and $Me loses 3 Cleaning skill points."
+          }
+        },
+        "choice_a": "Power Inverter",
+        "choice_b": "Intake Valve",
+        "prompt": "Locked in the basement of the institute's advanced technologies wing, $Me is hard at work and convinced that at any moment he'll make the breakthrough that will allow him to build the better mouse-trap. But amidst the confusion of his piles of parts and stacks of design specs, he's forgotten whether to connect the Dervosian wicket receptacle to the coupled power inverter or to the focal spline reticulation intake valve. Which one should he connect it to?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Scholar",
+      "description": "You have been named Chairman of the Science Department at Sim University. The regents are depending on your leadership and logical thinking to invigorate the school's science curriculum. This is a high-paying, well-respected position with good hours and more time at home, but it takes a well-rounded skill set to guarantee success and promotion.",
+      "pay": 896,
+      "start_hour": 8,
+      "hours_per_day": 5,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "cooking": 5,
+        "logic": 5,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 96,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 5,
+            "job_level": 1,
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me cancels his lectures for the day and sets himself up in his good old office. The place is a mess, filled with stacks of dusty tomes and yellowing paper, but within a warped and creaky drawer, $Me finds the one time bulk of his theoretical work. The heavy bolt of coffee stained pages contains theorem upon theorem, and hypothesis after hypothesis, all attempting to prove $Me's theory of extra special relativity. He flops down into his high backed leather chair and attempts to refamiliarize himself with the work he'd long since forgotten about, but the further he reads, the less he seems to remember, and the more surprised he becomes at how staggeringly accurate and innovative the contents of the pages are. $Me finishes reading the paper and is shocked to discover that the paper itself is finished, its argument whole and complete! $Me apparently completed it years ago, but had long since forgotten. He immediately publishes it in a national theoretical journal and receives 2 Logic skill points and a $5,000 grant."
+          },
+          "a_bad": {
+            "skills": {
+              "cleaning": -2
+            },
+            "text": "$Me cancels his lectures for the day and goes about cleaning up his office in the hopes of eventually locating the huge amount of theoretical exposition he had done during his work on extra special relativity years earlier. However, his office is a disaster zone. The books and manuals and paperwork are piled to the ceiling in some places, and are teetering dangerously close to the brink in others. $Me decides to take a break and collapses into his comfy high-back leather chair, but the fall into the chair jostles a nearby stack of books, which begins to topple, sending a nearby crate of fossilized bat skeletons crashing into a pile of what can only be described as petrified Llama scat. $Me dives for his office door and makes it out just as his entire office essentially collapses upon itself. His research hopelessly lost, $Me loses 2 Cleaning skill points, as well as the will to buck the academic system any further."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 2
+            },
+            "text": "$Me packs up his backpack, throws on his dusty old hiking gear, grabs his trusty walking stick, and is off to the SimCity foothills for a little fun in the Alpaca sun. He's brought with him some old notes and field guides, and as he's reading them on the train out of town, decides that what he'd like to get out of this new found pastime is merely to contribute one piece of information, or discovery which he can call his own. Just one addendum or amendment, just a single entry or paragraph in the \"Encyclopedia de Llama\" that would allow his name to live on long after he's gone. As he is thumbing through his old notebook, he comes accross an entry outlining a theory that Alpacas and Llamas shared a common ancestor, as well as a genetic link to the camel: when that ancestor crossed through SimCity it left behind two descendants, the Guanaco and the Vicuna. $Me's theory was that the Alpaca had been domesticated by the nomads of the SimCity foothills from the Vicuna, and that the Llama had been domesticated by the cave dwellers from the Guanaco. This theory had since become canon in the archeological world, but no one had ever been credited with the discovery. $Me publishes his notes and field research, claims the discovery as his own, and earns 2 Logic and 2 Charisma skill points."
+          },
+          "b_bad": {
+            "job_level": -7,
+            "text": "$Me is off to the SimCity foothills for a little fun in the Alpaca sun. He's brought with him some old notes and field guides, and as he's thumbing through them, he finds an entry outlining an old theory that Alpacas and Llamas shared a common ancestor, as well as a genetic link to the camel:  when that ancestor crossed through SimCity it left behind two descendants, the Guanaco and the Vicuna. $Me's theory was that the Llama had been domesticated by the nomads of the SimCity foothills from the Vicuna, and that the Alpaca had been domesticated by the cave dwellers from the Guanaco. This theory had since become canon in the archeological world, but no one had ever been credited with the discovery. $Me hurriedly publishes his notes and field research, hoping to be given retroactive credit for the discovery. However, in his haste $Me fails to realize that current archeological evidence has the Llama descending from the Guanaco and Alpaca descending from the Vicuna! $Me quickly becomes a laughing stock in the scientific community, and to a scientist losing all credibility means losing his job."
+          }
+        },
+        "choice_a": "Theory",
+        "choice_b": "Field Work",
+        "prompt": "Lately $Me's grown weary of his scholarly life, and weary of the charade that so many university academics must be part of in order to weather the \"publish or perish\" phenomenon so common in today's collegiate environs. He misses the hands-on aspects of being a scientist and is tired of having to spend such a large part of his career lecturing and writing, when what he should be doing is discovering. It's high time he did something about it. The only tough part is figuring out what to do without risking his cushy position as an \"Academic\". $Me mulls it over for a bit and decides that he should either spend the day working on his old theory of extra special relativity, or look into finishing up his field work in the ancestral structures of the Llama family."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xECCFB386",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Top Secret Researcher",
+      "description": "Your expertise with auto-recycling has led to a position on a highly classified, very demanding government project. The money is excellent, but you may be called to the lab at any time. Special care should be taken to stay happy and rested—a tired, cranky scientist might pose a security risk. If exceptional logic is demonstrated, a promotion to theorist may be in the cards.",
+      "pay": 1036,
+      "start_hour": 10,
+      "hours_per_day": 5,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "cooking": 6,
+        "logic": 8,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": 168,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 192,
+        "social_public": -72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The desert site is bound to be visible from one of the highways as the SimCity desert isn't very large, so $Me requisitions a \"company\" car and drives off towards the desert's yellow horizon. He circles around for an hour or so but eventually spots a military truck and follows it off-road for a few miles until they reach an outpost. $Me flashes his credentials and is escorted to a tent beside the excavation site. Once inside he is introduced to a few officers and scientists before being shown to a back room containing the \"artifact\". The automobile-sized device is constructed of a metal $Me has never seen before, and it appears to pulse, expanding and contracting as though its surface were malleable instead of rigid. The scientists explain that no headway has been made, and that no tests or observations have shed any light on the makeup or purpose of the Alien technology. $Me places his hands on the object, and to the shock and awe of everyone in the room, within minutes has opened the device and has begun to theorize as to its construction and function. The onlookers are impressed, and $Me is promoted to Theorist."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "The desert site is bound to be visible from one of the highways as the SimCity desert isn't very large, so $Me requisitions a Sports Utility Vehicle and drives off towards the desert's yellow horizon. He circles around for an hour or so but eventually spots a military truck and follows it off-road into the desert. The dirt road is badly worn, and the SUV is taking a beating—after all it isn't actually designed to go off-road, it's designed just to look like it does while being an impractical alternative to a station wagon. The road only gets worse, and $Me is finally forced to turn back. $Me loses 2 Logic skill points for trying to take a SUV off-roading, and though he's pretty sure the military's archeologists didn't actually dig up any alien technology, he still would have liked to check it out, just to be sure."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me requisitions a vehicle, packs some essential equipment, and checks his road map for the quickest route to Interstate 51. Once on the highway he passes through the outlying rural areas and winds his way through the protected marsh lands. After an hour of driving with no sign of the secret military installation, $Me begins to lose hope of ever finding it, until he comes to an odd fork in the road. The sign for the left fork reads \"S-E-C-R-E-T  Y-O-U  K-N-O-W  W-H-A-T\" and $Me is confident that he has found the place. He follows the advice of a cactus with a speaker in it to proceed to the research facility. Once inside $Me is shown immediately to the \"A-L-I-E-N\" technology, but he has to laugh to himself, because what the core of scientists, archeologists, and theorists have unearthed is no more than an experimental jet-propelled toaster oven, just one of the many failed inventions to come out of the military's inventions pool in the past decades. Needless to say, the powers-that-be are not impressed with the waste of time and resources the whole fiasco has been. They fire almost everyone involved and promote $Me to Theorist."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$Me figures anything as big as a secret Military Installation can't be too hard to find. So he checks his road map for the quickest route to Interstate 51, but is unable to find the highway listed anywhere. Undeterred, $Me requisitions a military grade Sports Utility Vehicle and drives out to where he thinks the highway probably is. After an hour of driving $Me finally decides that he doesn't even care about the top secret discovery, as the military archaeologists most likely only unearthed some old defunct refrigerator again. He turns the car around to head back to his office, but the utility vehicle sputters to a near stand-still and the engine shuts off. $Me looks down at the dash only to discover that he's out of gas. He thumps himself squarely on the forehead for having tried to take a vehicle rated at less than 10 miles per gallon in the city on a long road trip. $Me loses 2 Logic skill points for his complete and utter lack of forethought."
+          }
+        },
+        "choice_a": "Desert Site",
+        "choice_b": "Installation",
+        "prompt": "Military Intelligence, otherwise known as AWXYMRAWN, has unearthed something very important in the SimCity Desert. $Me has received a telegram that reads: \"$Me stop top secret stop your eyes only stop have found an a stop l stop i stop e stop n stop stop s stop p stop a stop c stop e stop s stop h stop i stop p stop stop come to the you know where at you know when stop this message will self destruct stop\" Fascinated by the thought of a small piece of paper self destructing, $Me places the telegram on the table, but it just sits there, benign as ever. Well, $Me does manage to decipher the military's \"intricate\" code, but unfortunately has absolutely no clue about the time or place where he's supposed to meet them and discuss the \"you know what.\" So he surmises they must either be talking about the excavation area, somewhere out in the middle of the desert, or the secret underground military installation he's heard talk of, somewhere off interstate 51. Which one should he try?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xCCC8FA1E",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Theorist",
+      "description": "The accolades from your research have earned you the highly paid position of theorist. You enjoy a higher salary-to-work-hours ratio than the one you had as an inventor. You must work hard to keep a high state of happiness and health. And only a successful theory can lead to the status and rewards you seek.",
+      "pay": 1522,
+      "start_hour": 10,
+      "hours_per_day": 4,
+      "family_friends": 5,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "cooking": 7,
+        "logic": 9,
+        "cleaning": 9
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 144,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -96,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "$Me turns around in his swiveling office chair and writes the word \"Tangible\" on his dusty blackboard in thick heavy chalk strokes. He stares at the word trying to conjure all of its possible implications, but only definitions and synonyms come to mind. So he erases the word and rewrites it in as many languages as he can think of, but even that doesn't seem to spark a theoretical line of attack. Just as $Me begins to wonder if every theory has already been theorized, he is struck by inspiration . . . the theory behind the process of theorization! What could be simpler, yet more complex?! It's the very essence of SIMulated life! $Me sets to work immediately on what will no doubt be an undertaking of such proportions that he may not even be able to finish it within his lifetime, but on the basis of his proposal alone, $Me earns a research grant worth 50,000 Simoleons."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$Me turns around in his swiveling office chair and writes the word \"Tangible\" on his dusty blackboard in thick heavy chalk strokes. He stares at the word trying to conjure all of its possible implications, but only definitions and synonyms come to mind. So, he erases the word and rewrites it in as many languages as he can think of, but even that doesn't seem to spark a theoretical line of attack. Just as $Me begins to wonder if every theory has already been theorized, he is struck by inspiration . . . the theory behind the process of theorization! What could be simpler, yet more complex?! It's the very essence of SIMulated life! $Me publishes a short piece in the Institution's science and philosophy journal, but the members of the Institute's board are not exactly pleased with $Me's seeming lack of \"tangible\" output, as they are in the business of paying for theories which make them money, not overly simplified philosophical poetry. They inform $Me that his type of theories are best left in the classroom: $Me has been demoted to Scholar."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "$Me writes the word \"Intangible\" on a sticky note and posts it to his computer monitor. He then scribbles the word across his hand with a felt tip pen. Still not satisfied he fills his ancient blackboard with the word, but yet the word remains as indecipherable as ever to his mind. The room begins to spin, but still $Me presses on, scraping the edge of his pen audibly over any surface he can find yet untouched by \"the word\", \"the thing\", \"the theory\" . . .  everything goes black. $Me awakens to the sound of hushed voices and the snap of camera shutters. $Me's office has become a living shrine to the dichotomy of language and science, and on the basis of this \"experimental piece\" alone $Me is awarded a $20,000 \"Save the Artists\" grant."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "The \"SIMulated Guide to Discovering What Words Mean\" describes the word \"Intangible\" as being \"the opposite of tangible,\" so $Me flips through a few more pages to \"Tangible\", only to discover that its definition is \"the opposite of intangible\"! Utterly frustrated $Me tosses the unhelpful reference manual out his office window and settles back to the task at hand, discovering a theory pertaining to the intangible world. $Me stares blankly out his window, then at his desk, then at his hands, and eventually back out the window. Hours go by, and $Me is left wondering if there's really anything left worth theorizing about. He decides that he's not yet ready for the world of the theoretical and demotes himself back to Inventor for a bit more hands on experience."
+          }
+        },
+        "choice_a": "Tangible",
+        "choice_b": "Intangible",
+        "prompt": "With the recent complications arising from such concepts as dark matter, wormhole theory, red vs. blue shift, superstring theory, $Me's own extra-special relativity, not to mention the meta-spline reticulation debate, $Me has decided to take on a more rational approach to his theorizing. After all, there are so many inconsistencies and unknowns still lurking in the day to day activities of Sims across the world. For instance, what happened to all the pets in SimCity? One day they were there and the next day they were gone, vanished without a trace. Or how is it that Sims are all able to carpool, but yet not one Sim seems to own a car? Better yet, what's the deal with \"inventory\"? How is it that no one seems to have a problem with the seemingly infinite universe that exists within each and every Sim's pockets? But $Me needs to focus, and he needs a starting point. Should he start with the tangible or the intangible?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Mad Scientist",
+      "description": "With lecture fees and book advances, you're able to purchase the big house on the hill. The big question is, what experiments will you be conducting in its big cellar?",
+      "pay": 2333,
+      "start_hour": 22,
+      "hours_per_day": 4,
+      "family_friends": 8,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "cooking": 9,
+        "logic": 10,
+        "cleaning": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 72,
+        "hygiene": -168,
+        "bladder": -72,
+        "energy": -96,
+        "fun": 168,
+        "social_public": 48,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 55,
+            "text": "Grivella, $Me's assistant, limps across the cold stone floor of $Me's laboratory, dragging the heavy green cables behind her. $Me surveys the complex system of bio-mechanical engineering, still in awe of the sheer brilliance of his own work. He double checks a few connections, but with the amount of preparation work he's put in, there's simply nothing that could go wrong. $Me gives Grivella the signal, and she attaches the thick wiring to the protruding terminals at the base of the nearest Tesla Coil. The air above the laboratory begins to swell and swirl. The room fills with a pale blue light. There is an explosion of color and heat, and then darkness. $Me scrambles for the emergency power then turns his gaze to the test subject. It's alive! His beloved potted Geraniums, once brown and twisted, now stand tall and green, nearly pulsating with life! $Me's achievement represents a major step forward for the horticultural world, as well as a $55,000 patent for $Me. Mwahahahahaha!"
+          },
+          "a_bad": {
+            "money": -10,
+            "text": "Almost immediately, $Me feels as though he's being watched, as though forces are at work removing the very air from his lungs and stone from beneath his feet. But in the name of science, $Me knows he must go on. He instructs his assistant, Grivella, to limp over to the nearest Tesla coil and connect the set of heavy green cables to the protruding power couplings in the \"Reanimatron's\" central control panel. Grivella shrugs her one good shoulder and does as she's told. The panel sparks, and the air around the machine ignites. It appears to $Me as though the very molecules of the night have caught fire and are now burning an intense blue. Something isn't right. In fact, something has gone horribly wrong. As $Me goes to cut the power, a fissure opens rendering the sky asunder and sucking in all sites and sounds. $Me has no choice but to run, and so he does, down flight after flight of spiraling stone stairs, onto the muddy garden path, and out away from the ancient castle. When he finally looks back, the castle, as well as much of the surrounding city is gone, wiped clean by whatever forces had so adamantly opposed $Me's meddling. The damage is staggering, and when the city officials are through with $Me, he is forced to pay $10,000 in damages."
+          },
+          "b_good": {
+            "money": 25,
+            "text": "Grivella, $Me's assistant, limps across the cold stone floor of $Me's laboratory, dragging the heavy orange cables to the mass of diodes and vacuum tubes that is the \"Reanimatron 2000\", or as $Me calls it, Ronnie. $Me gives Grivella the signal, and she attaches the thick wiring to the protruding terminals at the base of the nearest Tesla Coil. Change is in the wind. Electricity is in the air. The hair on $Me's neck begins to stand on end, and the air above the laboratory swells and swirls. The room fills with the thick cloak of the night, a tangible force. The very essence of the laws of nature begin to crumble right before her eyes. There is an explosion of color and heat, and then darkness. $Me scrambles for the emergency power then turns his gaze to the test subject. It's alive! His beloved patch of chrysanthemums, once brown and twisted, now stand tall and lush, nearly pulsating with life! $Me's achievement represents a major step forward for the horticultural world, as well as a $25,000 patent for $Me. Mwahahahahaha!"
+          },
+          "b_bad": {
+            "money": -20,
+            "text": "$Me instructs his assistant, Grivella, to limp over to the nearest Tesla coil and connect the set of heavy orange cables to the protruding power couplings in the \"Reanimatron's\" central control panel. Grivella shrugs her one good shoulder and does as she's told. The panel sparks, and the night goes silent. The world to $Me appears as though it were in slow motion, seen through the eyes of a young child forced to perpetually blink while staring into the sun. Something isn't right. In fact, something has gone horribly wrong. A veritable tornado of tangible darkness forms at the center of the laboratory, threatening to envelope $Me and all of his unnatural ideas. $Me is unable to think, unable to move, but somewhere in the back of his mind he questions what powers these are that are so hard at work against him. Then it hits him, \"power!\" He needs to shut off the power! $Me yells to Grivella, but she is nowhere to be found, so he struggles around the edge of the laboratory and throws the comically oversized lever from ON to OFF. There's a flash, then only darkness. $Me finds a candle and wanders out to the street below where he's met by the authorities. It seems as though $Me's \"little\" experiment has sent a power spike through much of the SimCity electrical grid, damaging $20,000 worth of machinery, to be exact. All on $Me's tab."
+          }
+        },
+        "choice_a": "Green",
+        "choice_b": "Orange",
+        "prompt": "The air is heavy with scientific anticipation, but more importantly, is charged with pure unbridled electricity. Somewhere in the distance a wolf howls. Even further off a bell tolls, and a baby cries. Tonight $Me plans to go against the very laws of nature. Tonight $Me will attempt to reanimate the dead. Mwahahahahaha! His life’s work in the sciences has culminated in a combination of biological and chemical engineering, and since taking on the mantle of Mad Scientist his thoughts have turned evermore towards living up to the title. Everything is in place, but in her haste $Me’s assistant has misplaced the electrical schematics, so $Me is going to have to rely on his instincts and decide whether to connect the green wires or the orange wires to the energy source. The correct set will route the reanimating powers of the skies directly to the machinery, while the other could set off a chain reaction which might very well lead to the end of the world . . ."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x2CD4EE5D",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

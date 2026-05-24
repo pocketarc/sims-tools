@@ -1,0 +1,590 @@
+{
+  "name": "Artist",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x4E6FFFBC",
+  "career_reward_guid": "0xAEB9F591",
+  "career_top_memory_guid": "0x0EB8B70D",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Canvas Stretcher",
+      "description": "At the bottom rung of the art world, you make sure every piece of canvas sold at Dave's Art Emporium is stretched tight over its frame. But it's no dead end:  you're allowed to watercolor on leftover canvases, and you're able to build up some charisma and make artsy friends while ringing up purchases for the clientele.\n",
+      "description_female": "At the bottom rung of the art world, you make sure every piece of canvas sold at Dave's Art Emporium is stretched tight over its frame. But it's no dead end:  you're allowed to watercolor on leftover canvases, and you're able to build up some charisma and make artsy friends while ringing up purchases for the clientele.",
+      "pay": 231,
+      "start_hour": 7,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "art level 1 not used",
+        "choice_b": "art level 1 not used",
+        "prompt": "art level 1 - not used bug me.",
+        "outcomes": {
+          "a_good": {
+            "text": "art level 1 - not used bug me."
+          },
+          "a_bad": {
+            "text": "art level 1 - not used bug me."
+          },
+          "b_good": {
+            "text": "art level 1 chance card - not used  - bug if you see this text."
+          },
+          "b_bad": {
+            "text": "art level 1 chance card - not used  - bug if you see this text."
+          }
+        }
+      }
+    },
+    {
+      "title": "Street Caricaturist",
+      "description": "Welcome to the streets of SimCity! With some charcoal pencils you bought at Dave's Art Emporium, you're all set to do caricatures of Sims passing by on the main drag.  It's a great opportunity to meet some new people and develop contacts you'll need later on.\n",
+      "description_female": "Welcome to the streets of SimCity! With some charcoal pencils you bought at Dave's Art Emporium, you're all set to do caricatures of Sims passing by on the main drag.  It's a great opportunity to meet some new people and develop contacts you'll need later on.",
+      "pay": 357,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 500,
+            "text": "$Me goes for it and after a few minutes presents the sketch to the socialite. The woman, able to laugh at herself, chuckles at the sight of the sketch and tips $Me $$Money:0:1."
+          },
+          "a_bad": {
+            "money": -357,
+            "text": "$Me goes for it and after a few minutes presents the sketch to the socialite. The woman breaks into tears at the sight of the exaggerated nose on the page. Her driver comes running over to her, sees what $Me has done, and smashes $Me's easel, destroying all of his supplies and putting him out a day's wages."
+          },
+          "b_good": {
+            "money": 3000,
+            "text": "The woman sees through $Me's scheme, but appreciates the thought, and says it's actually very similar to how she'd like to look. She commissions $Me to do a portrait for her, only this time with the actual nose. When all's said and done, $Me has an extra $$Money:0:1 in his pocket."
+          },
+          "b_bad": {
+            "money": -357,
+            "text": "The woman looks disappointed at $Me's meager effort, claiming that she came to a caricature artist to get a realistic feeling for how other people saw her. The socialite walks away without paying.  Better luck next time."
+          }
+        },
+        "choice_a": "Go For It",
+        "choice_b": "Tone It Down",
+        "prompt": "While sitting on his plastic bucket, charcoal pencils in hand, $Me is approached by a notable SimCity socialite, notable not only for her involvement in a number of respected charities, but for possessing a nose of such grand proportions that it borders on caricature itself. The woman asks $Me to do a caricature, and $Me has to decide whether to go for it and sketch the nose in all of its glory, or tone it down a bit out of respect."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Souvenir Whittler",
+      "description": "Mr. Big, who runs the \"Lucille, Largest Llama in the World\" roadside attraction, hires you to whittle souvenir llamas for visitors who make the trek out to see Lucille.  Even though you're a tool of the tourist trade, you have fun designing a caricature of each tourist or their favorite political figure on each wooden llama.",
+      "pay": 483,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "creativity": 3
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "art level 3  not used  - bug me.",
+        "choice_b": "art level 3 not used - bug me",
+        "prompt": "art level 3 chance card - not used  - bug if you see this in game without using cheat object.",
+        "outcomes": {
+          "a_good": {
+            "text": "art level 3 chance card - not used"
+          },
+          "a_bad": {
+            "text": "art level 3 chance card - not used"
+          },
+          "b_good": {
+            "text": "art level 3 chance card - not used"
+          },
+          "b_bad": {
+            "text": "art level 3 chance card - not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Comic Book Penciller",
+      "description": "One of your dream jobs is to work on a comic book, and this isn't just any comic, it's SpiderSim!  You're making more contacts in the art biz, and throwing some dinner parties will show off your culinary expertise and win you even more friends.",
+      "pay": 630,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "mechanical": 3,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$Me goes to his editor and makes his case known. The large burly man twirls a pen between his thumb and forefinger before eventually nodding his head in affirmation. He agrees that it's high time for a revolution in comic books and that $Me's just the man to begin it. $Me earns $Local:0 $SkillName:1."
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "The editor explains slowly to $Me that only men read these juvenile comic books. Therefore they are going to continue to portray women in fantastical ways, since after all, comic books are fictional. He tells $Me to get his priorities straight and to go back to work. $Me doesn't take this very well and ends up telling the man off, deciding to leave the industry, and his job."
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "$Me takes it upon himself to redefine how women are portrayed in comic books. When he shows the newly redesigned pages to his editor, the man is visibly impressed, not only with the art itself, but with what it clearly says about women in comic books. He asks $Me to work on starting a new series of his own and gives him a bonus of $$Money:0:1 to do so."
+          },
+          "b_bad": {
+            "money": -630,
+            "text": "$Me goes outside of the comic's standard artistic style in order to give a more realistic portrayal of the book's female characters. The editor informs him that even though he understands where he's coming from, the look is not what the predominately male reader base is looking for in its comics, and forces him to redo all of his work. $Me trudges back to his desk and loses a day's wages."
+          }
+        },
+        "choice_a": "Talk About It",
+        "choice_b": "Draw Own Style",
+        "prompt": "While sitting at his desk, sketching out the latest cells of SpiderSim issue #172, $Me has a revelation about how women are portrayed in comic books. He realizes it's high time that the female form be realistically represented, instead of continually being exaggerated in often gravity defying ways. $Me decides that something must be done. He could either take his issue up with the editor or do something about it himself and pencil in some of his own work."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Wedding Photographer",
+      "description": "Fabulous! Your network of great relationships is paying off as you become the most requested wedding photographer in SimCity. Keep developing your creativity with a camera, and you'll have a great portfolio if you choose to move into fashion photography later on.",
+      "pay": 808,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 2,
+        "mechanical": 4,
+        "charisma": 3,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -144,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6ED49951",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "art level 5 not used",
+        "choice_b": "art level 5 not used",
+        "prompt": "art level 5 chance card - not used  - bug if you see this in game without using cheat object.",
+        "outcomes": {
+          "a_good": {
+            "text": "art level 5 - not used"
+          },
+          "a_bad": {
+            "text": "art level 5 - not used"
+          },
+          "b_good": {
+            "text": "art level 5 - not used"
+          },
+          "b_bad": {
+            "text": "art level 5 - not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Art Forger",
+      "description": "Tired of making small potatoes as an honest artist, you've gone down the slippery slope into a life of crime forging famous artworks.  Even so, you need to develop even more contacts in order to quickly find buyers for your fakes.",
+      "pay": 1339,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 3,
+        "mechanical": 5,
+        "charisma": 4,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "$Me spends the rest of the day masterfully forging the famous work. He figures that by the time the dust settles and anyone takes the time to do a chemical analysis of the paint's composition, he'll have faded back into the underground, a rich man. And right he is. A desperate art aficionado contacts one of his agents, and the transaction goes down without a hitch. At the end of the day, $Me has sold the forgery and has an extra $$Money:0:1 in his bank account."
+          },
+          "a_bad": {
+            "job_level": -6,
+            "text": "$Me spends the rest of the day masterfully forging the famous work. He figures that by the time the dust settles and anyone takes the time to do a chemical analysis of the paint's composition, he'll have faded back into the underground, a rich man. Unfortunately, within hours of delivering the painting, $Me receives a threatening message from the buyer. The jig is up, and $Me is forced to close up shop and go into hiding, effectively removing him from his line of work."
+          },
+          "b_good": {
+            "money": 10000,
+            "text": "$Me immediately begins telephoning every shady chemical engineer he knows and within hours has the treated oil paints in his hand. Now only a few art experts in the world will be able to tell the difference between the original work and his masterful forgery. By the end of the day one of $Me's agents receives an offer via private channels. $Me takes the offer and pockets a cool $$Money:0:1 for a day's work."
+          },
+          "b_bad": {
+            "money": -1000,
+            "text": "$Me immediately begins telephoning every shady chemical engineer he knows and within hours has the treated oil paints in his hand. Unfortunately, the SCPD detective bureau is on the lookout for just this type of transaction. They tail $Me to his studio and catch him in the act. Though technically he has not done anything wrong \"yet\", they seize all of his supplies, and $Me is forced to relocate and resupply, costing him $$Money:0:1."
+          }
+        },
+        "choice_a": "Use Oil Paint",
+        "choice_b": "Find Chemicals",
+        "prompt": "\"Large Clam on the Surface of Mars\", a master oil painting, normally displayed in the University's art wing, has been stolen. $Me plans to forge the famous work and sell it on the black market before the real piece surfaces. He has only a few hours, but is out of the chemicals he needs to age the oil paints. Should $Me proceed with the untreated oils or take the time to find and buy the rare chemicals he needs?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "Fashion Photographer",
+      "description": "Rod Ralloway, a world-famous model for SimStyle Magazine, hears of your expertise and calls you one day when his favorite photog is sick. You get a chance to build a career snapping shots of some of the most beautiful Sims in the city, but remember to keep in touch with your friends.\n",
+      "description_female": "Rod Ralloway, a world-famous model for SimStyle Magazine, hears of your expertise and calls you one day when his favorite photographer is sick. You get a chance to build a career snapping shots of some of the most beautiful Sims in the city, but remember to keep in touch with your friends.\n",
+      "pay": 1785,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "cooking": 3,
+        "mechanical": 6,
+        "charisma": 6,
+        "creativity": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x6ED49951",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "art level 7 not used",
+        "choice_b": "art level 7 not used",
+        "prompt": "art level 7 chance card - not used  - bug if you see this in game without using cheat object.",
+        "outcomes": {
+          "a_good": {
+            "text": "art level 7 not used"
+          },
+          "a_bad": {
+            "text": "art level 7 -  not used"
+          },
+          "b_good": {
+            "text": "art level 7 -  not used"
+          },
+          "b_bad": {
+            "text": "art level 7 -  not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Acclaimed Muralist",
+      "description": "Murals! Murals! Murals! You abhor the sight of a blank wall or ceiling in any public space. Your passion is to create eye-catching murals on all spare surfaces to brighten up SimCity, and luckily, an annoymous but wealthy patron is footing the bill.",
+      "pay": 2232,
+      "start_hour": 12,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "cooking": 4,
+        "mechanical": 7,
+        "charisma": 7,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "$Me takes the job and arrives at the family's luxurious estate. The ceiling of the grand entry room is expansive, even more so than the description given to him over the telephone. The room stretches out as vast as a sea of marble. $Me informs the family that the job will take weeks to complete, much longer than he had originally estimated. The family understands and offers to pay $Me 4 times the original retainer, and in advance. $Me earns $$Money:0:1."
+          },
+          "a_bad": {
+            "money": -50,
+            "text": "The minute $Me crosses into the gigantic foyer of the largely marble Mediterranean home, he realizes the job will take far more time and resources to complete than his original estimate would cover. He attempts to discuss this problem with the house's caretaker, but she is adamant that $Me stick to his original quote. $Me is forced to finish the work on the gigantic ceiling and loses $$Money:0:1 for the extra time."
+          },
+          "b_good": {
+            "money": 50,
+            "skills": {
+              "charisma": 2
+            },
+            "text": "Not wanting to jeopardize his reputation, $Me passes his perspective clients on to a colleague, one who always seemed to be coincidentally acquiring $Me's clients at the last minute anyway, much to $Me's annoyance. $Me later hears through the grapevine that the colleague has moved out of the country due to \"family\" problems. As a result $Me becomes flooded with customers and is able to raise his rates. $Me earns $Local:0 $SkillName:1 and $$Money:2:3."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$Me refers the client to one of his lesser known colleagues, who takes the job and paints a mural to rival that of even the Sistine Chapel. The work is featured in journals and magazines across the globe as the work of a master. The call for $Me's own work all but disappears, and he is forced to go back to being a fashion photographer."
+          }
+        },
+        "choice_a": "Take Job",
+        "choice_b": "Refer",
+        "prompt": "$Me's been commissioned to paint an Italian fresco on the ceiling of one of SimCity's most notorious crime family's home. The price is certainly right, but he's a bit worried about associating with such a high profile known criminal. Should he take the job or refer the family to one of his colleagues?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu"
+      ]
+    },
+    {
+      "title": "Conceptual Artist",
+      "description": "As your art becomes even more conceptual and abstract, you need more interpretations and advice from your friends to strengthen your ideas.  Invite them to parties and show off your work at the same time.",
+      "pay": 2625,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 10,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "cooking": 5,
+        "mechanical": 8,
+        "charisma": 7,
+        "creativity": 9
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0xCCE5E90F",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed"
+      ],
+      "chance_card": {
+        "choice_a": "art level 9 not used.",
+        "choice_b": "art level 9 not used.",
+        "prompt": "art level 9 not used.",
+        "outcomes": {
+          "a_good": {
+            "text": "art level 9 not used."
+          },
+          "a_bad": {
+            "text": "art level 9 not used."
+          },
+          "b_good": {
+            "text": "art level 9 not used."
+          },
+          "b_bad": {
+            "text": "art level 9 not used."
+          }
+        }
+      }
+    },
+    {
+      "title": "Visionary",
+      "description": "You are now a \"living legend.\"  Your thoughts and artistic works influence millions and appear in galleries, newsmagazines and on thought-provoking billboards around the world.",
+      "pay": 4549,
+      "start_hour": 13,
+      "hours_per_day": 5,
+      "family_friends": 13,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "cooking": 6,
+        "mechanical": 8,
+        "charisma": 7,
+        "creativity": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "$Me goes to pay the bill, but the owner comes out to him and tells him it's on the house. $Me insists that he pay the bill, and not wanting to argue, the proprietor allows him to do so. She also considers it a sign of luck and buys a lottery ticket using the total from the bill. The ticket wins the jackpot and she splits the winnings with $Me. $Me donates a large portion to his foundation, but decides to keep $$Money:0:1 for himself."
+          },
+          "a_bad": {
+            "money": -10,
+            "text": "$Me assumes the owner will refuse his offer to pay the bill in full, simply being overjoyed to have had $Me in her restaurant. But wax artistic as he might, she allows him to pay the bill, which comes to a grand total of $$Money:0:1. Those Southwestern egg rolls better have been worth it. Ouch."
+          },
+          "b_good": {
+            "money": 100,
+            "text": "$Me draws a quick sketch of the restaurant and hands it to the owner, who is well aware of the worth of something hand drawn by $Me himself. She bows graciously and removes the bill from the table. The group is impressed, and the story quickly becomes a legend in its own time. The price for one of $Me's works rises even higher, and the latest sale price of an earlier work garners him an additional $$Money:0:1."
+          },
+          "b_bad": {
+            "money": -10,
+            "skills": {
+              "charisma": -2
+            },
+            "text": "The owner looks at the scribblings $Me has made on his napkin and smiles politely, asking only whether he wishes to pay the bill with cash or credit card. Mortally embarrassed in front of his peers, $Me loses $Local:0 $SkillName:1, and must still pay the bill, totaling $$Money:2:3."
+          }
+        },
+        "choice_a": "Pay Bill",
+        "choice_b": "Quick Sketch",
+        "prompt": "In celebration of one of his proteges' latest works, $Me has offered to take a large group of artists and academics out to lunch at one of SimCity's finest restaurants. Over a dozen are in attendance, and eating and drinking their fill. By the time the check comes, the group has rung up quite a bill, even for $Me's standards. Should $Me pay the bill, or whip up a quick sketch for the proprietor as payment for the meal?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0x6ED49951",
+      "work_days": [
+        "tue",
+        "thu",
+        "sat"
+      ]
+    }
+  ]
+}

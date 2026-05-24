@@ -1,0 +1,193 @@
+{
+  "name": "Athletic",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xAC89E947",
+  "upgrades_to_guid": "0x2C89E95F",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Waterperson",
+      "description": "This is where the magic begins. Where those who aspire to be part of the team without running the risk of physical injury or public humiliation get their feet wet, literally. Hydration is an important part of the athlete's routine, and even though they could probably manage to get their own water, it's much more fun to have you to do it for them.",
+      "pay": 97,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "Although he's not quite practiced, $Me relies on what little karate he knows as he fearlessly jumps into the fray. $Me heroically draws the combatant player away from the now-defenseless mascot on the ground and swiftly incapacitates the player so that he is pinned on the ground. The mascot is treated for minor injuries at the hospital, but heals well. $Me gains respect from the players for saving their beloved mascot, and he gains 1 Body point for his \"heroics.\""
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "Always the hero, $Me dives into the fray—confident that he will save the mascot and become a local legend. However, the sickening sound his foot makes when it comes in contact with the sparring player tells him differently. $Me fails to break up the fight, instead severely bruising his ankle in the process. $Me is disciplined for participating in a fight and he loses 1 Body point due to his injured ankle. "
+          },
+          "b_good": {
+            "money": 150,
+            "text": "While he is somewhat concerned by the flying foam-and-fabric mascot to his left, $Me is more concerned with the physical well-being of his athletes, and he buckles down and continues to do his duty. (As it turns out, it was all a choreographed stunt.) On his rounds, $Me discovers that one of the players has passed out in the locker room! He quickly calls for help, and the player is taken care of. $Me receives a §150 bonus for his dedication to his work."
+          },
+          "b_bad": {
+            "money": -97,
+            "text": "Water, water everywhere—and $Me couldn't care less about anything else. He ignores the fight even though everyone else is tied up in the game. It isn't until a few minutes later that everyone realizes that the mascot has been knocked unconscious. The mascot is rushed to the hospital, and tomorrow's games are cancelled due to the police investigation. $Me loses 1 day's pay due to the delay. "
+          }
+        },
+        "choice_a": "Break it up",
+        "choice_b": "Keep watering",
+        "prompt": "Water. Aqua. L'eau. It's all about the H20, as far as $Me's concerned. Thirsty players require swift responses. $Me is jogging back and forth between the locker room and the playing field when a distinct commotion catches his attention. A player from the opposing team is picking a nasty fight with the stadium mascot! Should $Me try and break it up, or should he keep watering the tired players?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Locker Room Attendant",
+      "description": "The locker room. You've made it in with the players, or at least into where they change their clothes, which has to count for something, right? The endless supply of dirty towels and athletic supporters isn't the most pleasant of sights, but that mascot outfit hanging in the corner most certainly is.",
+      "description_female": "The locker room. You've made it in with the players, or at least into where they change their clothes, which has to count for something, right? The endless supply of dirty towels and sports bras isn't the most pleasant of sights, but that mascot outfit hanging in the corner most certainly is.",
+      "pay": 110,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me decides that it is more prudent to stay out of this for now—he doesn't have enough information yet. He returns to reading his magazine. An hour later, when the athletes return, James opens his locker and bursts out laughing. \"Alright, who found out it was my birthday??\" It turns out that the \"prohibited paraphernalia\" was just a joke gift for James from his teammates. $Me is totally relieved and thankful that he didn't run around spreading lies. $Me gains 1 Logic point for his calm handling of the situation."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me won't stand for this scheme—James is an awesome athlete and doesn't deserve to have his career ruined! $Me leaves the locker room and finds the team captain to explain the situation.  The guilty player's locker is searched, and the team discovers similar prohibited items in his locker. The perpetrator is promptly thrown off of the team, and $Me is offered a promotion to Team Mascot for his honest service."
+          },
+          "b_bad": {
+            "money": -220,
+            "text": "$Me comes forward to the team manager and explains that he has reason to believe that a team member has tried to frame James. Everyone on the team is shocked at the news, and the accused Sim is ostracized as a search of James's locker is conducted. As it turns out, there's nothing offensive in James's locker: just a joke gift of a few stinky socks in a suspicious-looking cylinder. $Me is suspended for a week for this serious accusation, resulting in the loss of a week's pay."
+          },
+          "a_bad": {
+            "text": "$Me likes James, but this is the big time—and $Me's just not willing to take the risk and speak up. Besides, what are the odds someone will notice? Unfortunately, the paraphernalia is discovered in James's locker that very afternoon, and James is promptly kicked off of the team. Coincidentally, James's first-string position is given to none other than the deceitful perpetrator. No one ever finds out the truth—$Me is wracked with guilt about not coming forward in James's defense, but otherwise suffers no punishment."
+          }
+        },
+        "choice_a": "Keep Quiet",
+        "choice_b": "Blow the Whistle",
+        "prompt": "$Me cringes at the overpowering smell of sweat as he enters the locker room for another day of work. Each day is punctuated by long hours and fetching towels or muscle ointments for tired athletes. But while $Me is reading a magazine waiting for the game to end, he notices a popular player sneaking into the room quietly, and planting something that looks like prohibited paraphernalia into star player James Foster's locker.  Should $Me stay out of it, or blow the whistle and risk upsetting the perpetrator? "
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Team Mascot",
+      "description": "Athletes young and old have to start somewhere, even if it's sweating inside a cartoon animal suit. A very physical grunt job, but it pays better than the locker room, and at least you can watch the game from up close. Now, instead of water and towels, the coach expects you to prepare the players' snacks . . . a lot of snacks.",
+      "pay": 125,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 1,
+        "charisma": 1
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1,
+              "creativity": 1
+            },
+            "text": "$Me's days of having sticky sodas poured over his oversized cartoon head are over. He casts off the costume of Dagby Llama and dons the mantle of the mightiest mascot ever to grace a SimCity athletic field. As Limpy the Lepton, $Me has the freedom to design his own cheers and to come up with an entirely new set of pratfalls. $Me's new expanded skill set earns him 1 Body and 1 Creativity skill point."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$Me attends his first game as the new Limpy the Strange Lepton: he's in fine form as he moonwalks around a popcorn vendor and drops into the splits just as the crowd yells \"charge!\" in unison with the jumbotron. But as the game wears on the crowd is steadily losing its enthusiasm. Fans have taken up chants demanding the Limpy 'Ionic Wobble' and 'Particle Accelerator,' both signature moves that not only is $Me incapable of doing, but that he'd hoped to move away from. $Me loses 1 Charisma point in the eyes of the fans."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "Knowing quite well that it's the athlete who makes the mascot, and not the other way around, $Me passes up the opportunity to step into a new guise, and instead focuses his efforts on taking his own character, Dagby Llama, to new heights in the mascot world. The team's GM and pretty much the entire fan base immediately notice a change for the better, and later in the day, news of $Me's refusal to defect to a rival team is leaked to the press. The reaction from the team's public is so positive $Me earns 2 Charisma points."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$Me immediately begins researching crowd psychology, makes plans to begin practicing with the team, and drops his giant cartoon head off at the tailors. But before he's even finished outlining his plans for mascot domination, some new guy puts on the Limpy costume and is immediately heralded as the savior of Mascot Kind. Seeing that Dagby will never emerge from Limpy's shadow, the Lower City Llamas decide to go with a marching band instead of a mascot. $Me has lost his job."
+          }
+        },
+        "choice_a": "Become Limpy",
+        "choice_b": "Steal the Limelight",
+        "prompt": "The SimCity Quarks are looking to fill the over-sized shoes of their world famous mascot, Limpy the Strange Lepton, as Limpy's previous incarnation has decided to go back to medical school. $Me's been given the nod to step into the role, but with Limpy out of the way, his own character, Dagby Llama of the Lower City Llamas might be able to step into the currently vacant limelight."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CE5EA26",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

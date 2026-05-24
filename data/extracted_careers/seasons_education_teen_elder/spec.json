@@ -1,0 +1,194 @@
+{
+  "name": "Education",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xD243BBEC",
+  "upgrades_to_guid": "0x72428B30",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Playground Monitor",
+      "description": "Before you rule the classroom, you'll have to rule the playground. Nosebleeds and ouchies are par for the course. Enthusiasm and care will win the day.\r",
+      "pay": 64,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -96,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -240,
+        "fun": -48,
+        "social_public": 48,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me steps up to The Big Kids with a tray full of oranges, and not a moment too soon, as their eyes have just begun to wander the playground for peers to pummel. With the choice between the instant satisfaction of ripe, delicately sliced fruit, and the laborious toil of playground bullying, The Big Kids form a line with outstretched hands eager for oranges. The rest of the children immediately spot their opportunity and rush back to the safety of the classrooms. $me earns a Charisma Skill Point."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me cautiously approaches The Big Kids with the fruit tray held warily before the seething throng of bullies. Sensing weakness, the leader of The Big Kids, Mikey McMicken, grabs a handful of oranges with one hand and tips the tray over with the other. \"Wedgies for all, boys!\" he yells to The Big Kids. Helpless to stop the scene before him, and sticky from the orange pieces scattered on his outfit, $me flees to the teacher's lounge in search of help. For failure to stop The Great Wedgification (as it grew to be known), $me is Fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me notices the silence that has befallen the playground and sees the look of utter dread on the younger children's faces - he knows the time for action is now. $me reaches into his fanny pack and grabs a thick wad of detention slips, more than enough for every Big Kid to spend the next month in detention. $me and the leader of The Big Kids stare each other down until $me wiggles his fingers and pulls forth a pen from his pack - The Big Kids know he means business and they back down. Word of the deed spreads quickly and before the end of the day $me is notified that he has been promoted to Teacher's Aide!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has little tolerance for bullies and playground disturbances, so he quickly launches a pre-emptive salvo and sends the leaders of The Big Kids straight to detention. Madder than mad, The Big Kids take it upon themselves to coat the detention room with a fine layer of spit wads and gum, making it uninhabitable for quite some time. The principal finds herself standing in front of $me's desk at the end of her search for a scapegoat, and $me is politely informed that he has been fired!"
+          }
+        },
+        "choice_a": "Offer Them Orange Wedges",
+        "choice_b": "Threaten Them with Detention",
+        "prompt": "It's a rather uneventful day on the playground for $me, when suddenly the unmistakable scent of trouble makes its presence known. The Big Kids enter the playground just after their lunch with a sweet tooth for bullying. $me knows the younger kids don't stand a chance, as there aren't enough slides and tunnels in which to hide! He must act quickly with the tools at his disposal. Should $me offer The Big Kids a delicious tray of fresh orange wedges to distract them from the younger kids, or should he stand up to them with detention slips at the ready?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x92647B25",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Teacher's Aide",
+      "description": "Teaching is a stressful job that requires a lot of grunt work, and you're just the grunt to do it. Clean erasers and filled glue bottles will take you right to the top.\r",
+      "pay": 86,
+      "start_hour": 15,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -192,
+        "hygiene": -168,
+        "bladder": -48,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me is of the opinion that he is the ethical steward of the children in the school, and as such, the modification of the sacred role sheet is simply unacceptable. He politely informs the mother of his decision and deposits the role sheet in the plastic red basket on the secretary's desk. Inspired to right her tardy ways, the mother speaks to the principal, who she tells all about $me. Impressed with $me's dedication to accurate role sheets, the principal tells him that she would like to see $me in a Substitute Teacher's position -- $me has been promoted!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Still insulted by the mother's overly forward demands, $me brandishes a smirk and smartly drops the role sheet into the secretary's basket. Flustered beyond comprehension, the mother takes matters into her own hands and begins falsifying the document. $me moves to stop her and a brief scuffle ensues, after which the role sheet lies ripped on the floor. The principal, who watched the entire scene, storms in furiously and grabs both $me and the mother by the ears. A lecture follows, and $me is told he is to be demoted so that he can return to the playground to learn proper crisis management with children."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has no desire to see children suffer because their parents don't use a watch, so he decides to challenge the child for a chance to get back into class. Using the names of the children on the role sheet, $me designs an algorithmic word problem that must be deciphered using basic fractions, long division, and spelling. The student takes a minute analyzing the facts then takes another few minutes to jot down his answer. $me is delighted to see that he answered the question perfectly, but even more delighted when he realizes the principal saw her teaching skills in action. For handling the situation like a true educator, the principal promotes $me to Substitute Teacher!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me thinks back to his days in school and admits to himself that he wasn't always on time, either. With a shrug of his shoulders, $me whips out a pencil and begins to erase the child's absence from the role sheet. Unfortunately, the school librarian, a stickler for the rules who will do anything for a promotion, observes the incident and quickly runs to the superintendent to tattle on $me. Caught between a rock and a militant librarian, the superintendent is forced to take action - the child is forced to repeat the grade, and $me is shown the door. $me has been fired!"
+          }
+        },
+        "choice_a": "Turn in the Role Sheet",
+        "choice_b": "Alter the Role Sheet",
+        "prompt": "$me is taking the role sheets to the front office just after the morning announcements, when a frantic mother bursts through the front door with her young son trailing behind her. \"Stop right there!\" the mother yells at $me. \"You cannot turn in that role sheet!\" Taken aback, $me informs the women that, yes, he can turn in the role sheet. Flustered, the mother reveals that if her child is tardy once more, he'll have to repeat the third grade and it just isn't right, because it's her fault he's always late. With the pleading mother on her knees before him, $me is faced with the choice of turning in the role sheet as is, or fudging it a bit to give the young boy just one more chance."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Substitute Teacher",
+      "description": "Writing your name in chalk and dodging spitballs with ease are two skills at the top of your resume. Patience will determine how well you do.\r",
+      "pay": 116,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -48,
+        "energy": -240,
+        "fun": -120,
+        "social_public": 96,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 320,
+            "text": "The children are out of control and there's nothing in $me's training to prepare him for such a disaster. $me grabs his desk phone and calls in backup. Instantly, hall monitors and the gym coach burst into the classroom with the principal bringing up the rear. \"This is what your teacher of the year has created!\" shouts $me from underneath his desk. The small army of educators get the situation in hand before too long, and $me is able to spill the beans. Though some have a hard time grasping the truth, the principal is quick to recognize $me's efforts and she awards him $320 as a bonus!"
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "$me rolls his eyes - they simply don't pay him enough to deal with the situation on his own. $me jogs to the principal's office, only to find the principal drinking tea with who else, but Ms. Moorington. $me informs the principal of the situation and points an accusatory finger at Ms. Moorington. No spring chicken to deception and saving one's skin, Ms. Moorington quickly spins the truth and redirects the blame squarely on the shoulders of $me. Clearly out-foxed, $me is left with nothing to say when the principal tells him that it's probably best he find another job. $me is fired!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "One must fight fire with fire, or a sugar rush with another sugar rush. After one final warning, $me begins shoving candy down his throat and is instantly energized. With hyper fast reflexes and sugary responses, $me bounces about the room, the entire time putting a stop to the mayhem and mischief surrounding him. The kids are caught completely unaware - they've never seen an authority figure move with such blindingly sweet speed! Other teachers are drawn to the commotion and it isn't long before word gets around that $me is a no-nonsense educator that will do whatever it takes to teach the children. $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Desperate to fix the situation, $me convinces himself that the best way to take control of the sugar-powered chaos is to become a sugar powered teacher. However, not everyone is built for massive quantities of candy, and $me soon finds himself bouncing off the walls uncontrollably, with a bit of a tummy-ache to boot. Shocked by their substitute teacher's actions, the students calm down and watch as $me becomes a one Sim wrecking crew. When $me jumps atop his desk and declares \"pop quiz\", the students run terrified from the room to warn the others. The school officials lock $me in the room until he calms down enough to receive the news that he has been fired."
+          }
+        },
+        "choice_a": "Report Ms. Moorington's Scheme",
+        "choice_b": "Eat Lots of Candy!",
+        "prompt": "$me is called to substitute for Ms. Moorington, who has won the Teacher of the Year Award for the past 3 years. A bit intimidated, $me takes a deep breath and arrives in the classroom to find its inhabitants have gone insane! $me pulls a child down from the ceiling and demands to know what is going on. It appears that Ms. Moorington never actually taught, she just bribed the children with candy and falsified their report cards. Ms. Moorington has a lot of power with the school board, making it risky for $me to reveal the conspiracy. Desperate times call for desperate measures -- what should $me do to get the classroom under control?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB2647B72",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}

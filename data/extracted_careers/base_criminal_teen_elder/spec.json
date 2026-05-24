@@ -1,0 +1,184 @@
+{
+  "name": "Criminal",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0xACA07ACD",
+  "upgrades_to_guid": "0x6C9EBD0E",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Street Hawker",
+      "description": "The important thing to remember when hawking other aspiring criminals' hot goods is to stay under the radar. A good street hawker keeps a low profile and only flashes the goods to customers away from the ever-watchful eyes of the fuzz. Keep the profits high and the merchandise intact, and try to get in good with one of the local bosses higher up in the food chain.",
+      "pay": 50,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -144,
+        "thirst": -264,
+        "comfort": -48,
+        "hygiene": -96,
+        "bladder": -144,
+        "energy": -120,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me won't relegate himself to a life of rustic panhandling. He brazenly sets up \"shop\" on a busy street corner in the shopping district, and immediately begins to use his charm and sense of style to romance shoppers and passersby. Remarkably, $Me becomes a part of the landscape: shoppers expect to see him, and they leave convinced they have purchased quality merchandise from him. A local crime boss notices $Me's inherent skill and skyrocketing profits, and offers $Me a job as a Numbers Runner at the racetrack."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me likes to consider himself an \"upscale vendor for the masses,\" and he decides to work his magic on the streets outside SimCity's biggest department store. Business is decent for a while—but when $Me sells a stolen watch to a policewoman's son, things get ugly pretty fast. $Me is arrested and charged with a misdemeanor, and he is ordered to keep off the streets for two months. $Me's \"employers\" decide he's not worth the risk, and $Me is fired. "
+          },
+          "b_good": {
+            "money": 800,
+            "text": "$Me chooses a slower spot in town where he can evade the fuzz and sucker a few of the more \"rustic\" cityfolk. The first week's sales are dismal—the folks round those parts just don't want \"Genuine Imitation Simex\" Watches. But $Me's luck changes when a large conglomerate buys up the local farms and transforms them into a consumer's paradise—hundreds of stores, 53 movie screens, and an indoor amusement park! $Me's sales surge, and he earns a cool §800 in profits. "
+          },
+          "b_bad": {
+            "money": -500,
+            "text": "Setting up a cheap watch operation next to a FARMING neighborhood?! What was $Me thinking?? The only pedestrians coming $Me's way are on huge tractors—and something tells him that they won't go for a \"Genuine Imitation Simex\" watch. To add insult to injury, $Me is repeatedly harassed by local farmhands, and $Me can't do anything about it since he's \"beyond the law\". Eventually, $Me is chased away, and he loses his §500 investment in his merchandise."
+          }
+        },
+        "choice_a": "Ritzy Shops",
+        "choice_b": "Farms",
+        "prompt": "The \"cheap imitation industry\" is a cutthroat one in SimCity, and $Me's turf has been overtaken by the local underground retail mafia. Displaced, he is left to scout out some new territory. Should $Me risk getting busted at a high-profile spot in the ritzy shopping district, or should he choose a street corner closer to the town's farming outskirts?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Numbers Runner",
+      "description": "Now you're in with a local \"family\" and they've trusted you with the day to day activities of a small part of the business. You toil in the seedy underbelly of the SimCity racetrack, crunching numbers and helping to set odds for the day's races. It's not glamorous, but it pays the bills. ",
+      "pay": 62,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -216,
+        "thirst": -288,
+        "comfort": -168,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -288,
+        "fun": -144,
+        "social_public": -192,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 400,
+            "text": "$Me places a modest bet for Lucky Go Pika under a pseudonym—at impressive 17:1 odds. Inside betting may be frowned upon, but all's fair in love and racing! Several hours later, $Me watches the featured race anxiously . . . \"Velocirooster is leading the pack... this looks like a done deal . . . but wait! Lucky Go Pika comes out of nowhere to take the lead!!\" Against amazing odds, $Me's horse wins—and he collects a tidy §400 in winnings."
+          },
+          "a_bad": {
+            "money": -100,
+            "job_level": -1,
+            "text": "$Me places a modest bet for Lucky Go Pika under a clever pseudonym—who would suspect innocent $Me of insider betting? He watches anxiously as the race begins, and is ecstatic to see the prediction come true—Lucky Go Pika emerges as the victor of a very tight race. $Me is so excited that he doesn't notice  that his boss is in the room when he helps himself to those winnings. $Me is demoted for dishonesty—hey, even crooks have standards—and he loses his §100 bet."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me's boss has strongly discouraged his employees from cheating, lest the fuzz ever come and discover their \"shady\" business practices. $Me takes the high road and passes up the opportunity. As it turns out, it was a bum tip—Lucky Go Pika looks lethargic out of the gate and never even makes it to the finish line (poor thing)! $Me discovers that the \"informant\" was actually an inside guy, trying to sniff out any bad seeds in the organization - and they're impressed with $Me. He gains 1 Charisma point for his demonstration of integrity."
+          },
+          "b_bad": {
+            "text": "$Me likes his job, and decides not to risk its security with a poorly placed bet. He watches the race with an interested eye, hoping that the tip was wrong—but as promised, Lucky Go Pika sends the rest of his competition packing. Worse yet, $Me finds out that some of his coworkers got wind of the tip and did quite well—guess all's fair in love and racing. $Me hasn't lost anything, but his cautiousness may have cost him quite a bit in racetrack winnings. "
+          }
+        },
+        "choice_a": "Place the Bet",
+        "choice_b": "Pass It Up",
+        "prompt": "Day after day, $Me toils in the seedy underbelly of the SimCity racetrack, crunching numbers and helping to set odds for the day's races. It's not glamorous, but it pays the bills. One day, $Me receives a hot tip from an insider—Lucky Go Pika, commonly a last-place horse, has been doing extremely well in warmups. Should $Me try and place a bet under the table, or should he pass up this opportunity?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Pickpocket",
+      "description": "Entry-level two-bit thief—but you are your own boss. Dexterity and physical speed are obviously important. A certain amount of creativity is helpful, too, if you are going to distract those marks while you dip into their pockets.",
+      "pay": 105,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 1,
+        "creativity": 2
+      },
+      "motives": {
+        "thirst": -240
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 130,
+            "text": "$Me pulls the old \"bump and grab.\" Brushing up against the fat cat he deftly slips the broker's billfold out of his breast coat pocket before fading back into the faceless crowd.  $Me picks up an extra §130 for the day, easy money as always."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$Me pulls the old \"bump and grab.\" Brushing up against the fat cat he deftly slips the broker's billfold out of his breast coat pocket before fading back into the faceless crowd. Once alone $Me opens the wallet, only to find it empty, but even worse is that it appears as though the supposed \"broker\" pulled the same heist on him! Duped, $Me shuffles off to a local coffee shop, having lost a day's pay."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me slips in behind the designer clad woman, matching her stride. As they reach an intersection, the socialite instinctively turns her head to check for traffic, giving $Me all the time he needs to lift the woman's wallet and disappear amongst the masses. Alone in a dark alleyway $Me sorts through his take and finds a \"business\" card for an up-and-coming mobster. $Me gives the guy a call and talks his way into a new \"business\" contact, as well as one Charisma point."
+          },
+          "b_bad": {
+            "text": "$Me slips in behind the designer clad woman, matching her stride. As they reach an intersection, the socialite instinctively turns her head to check for traffic, giving $Me all the time he needs to lift the woman's wallet and disappear amongst the masses. Alone in a dark alleyway $Me sorts through his take, finding only lipsticks and compacts. The take is disappointing, but no harm done, and $Me heads back out to the streets."
+          }
+        },
+        "choice_a": "Stockbroker",
+        "choice_b": "Socialite",
+        "prompt": "$Me hits the crowded downtown streets and immerses himself in the steady flow of banker types and wealthy socialites, all ripe for the picking. He zeroes in on a couple of targets, and the only decision left is weather to go for the tall stockbroker in pinstripes, or the flashy woman with the designer handbag and oversized sunglasses."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

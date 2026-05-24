@@ -1,0 +1,594 @@
+{
+  "name": "Paranormal",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x2E6FFF87",
+  "career_reward_guid": "0xAE8D50B2",
+  "career_top_memory_guid": "0xCEB8B627",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Psychic Phone Pal",
+      "description": "Ring ring! Someone's calling with a question about love, life or the mysteries of our universe. Good thing you're here to be their Psychic Phone Pal! Although you're not getting paid very much, and your chair smells a little like old french fries, at least you can dispense your mystic wisdom in your underwear.",
+      "pay": 252,
+      "start_hour": 20,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "para level 1",
+        "choice_b": "para level 1",
+        "prompt": "para level 1",
+        "outcomes": {
+          "a_good": {
+            "text": "para level 1"
+          },
+          "a_bad": {
+            "text": "Para level 1"
+          },
+          "b_good": {
+            "text": "Para level 1"
+          },
+          "b_bad": {
+            "text": "Para level 1"
+          }
+        }
+      }
+    },
+    {
+      "title": "Conspiracy Theorist",
+      "description": "Is there a connection between rising sea levels and the distribution of government cheese? Does the UN have a secret plan to spy on us using trained fruit flies? What nefarious cabal controls the uneven ratio of hot dogs to buns? As a budding Conspiracy Theorist, your job is to raise these vital questions and many more . . .",
+      "pay": 375,
+      "start_hour": 17,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "$Me realizes that the story is too urgent to wait for confirmation and sends it to his editor. When the Daily Hemisphere breaks the story, devoted SNIA readers foil the plot, and the newspaper is rewarded with exclusive interviews with the SNIA Director of Operations. $Me gains $Local:0 $SkillName:1 $WordPoints:0 for journalistic achievement."
+          },
+          "a_bad": {
+            "money": -375,
+            "text": "Department of Agriculture agents sue the paper for libel and the SNIA \"detains\" the Daily Hemisphere's editor for exposing the ugly rivalry between the two agencies. $Me has $$Money:0:1 docked from his pay to help cover the expenses of the fine."
+          },
+          "b_good": {
+            "money": 1000,
+            "text": "$Me's diligent research leads him to a Rogue Botanist who is willing to tell all, blowing the cover off a plot by the Department of Agriculture to feed a false story to the Daily Hemisphere in order to discredit the paper. $Me's publisher covers him with praise and gives him a bonus of $$Money:0:1 for saving the paper's good name."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me's hesitation costs him and the Daily Hemisphere dearly when the rival paper The International Inquisitor breaks the mind-control prunes story first. Sputtering with rage, $Me's editor storms into his office and fires him, throwing $Me's laptop out of the window for emphasis."
+          }
+        },
+        "choice_a": "Publish Now",
+        "choice_b": "Develop More Evidence",
+        "prompt": "As $Me researches conspiracy theories for the Daily Hemisphere, he uncovers a lead that hints at a plan by the Department of Agriculture to ship mind-control prunes to a supermarket patronized by various SimNation Intelligence Agency staffers.  Should he publish the story and expose the attempt by the DOA to control the SNIA, or instead sit on the story and search for more evidence before going public?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Tarot Card Reader",
+      "description": "The Llama . . . the Gnome . . . the Social Bunny . . .flowing through you, the future reveals itself to your clients, one card at a time.  Just remember that you hold their destiny in your hands, and try not to be too specific.\n",
+      "description_female": "The Llama . . . the Gnome . . . the Social Bunny . . .flowing through you, the future reveals itself to your clients, one card at a time.  Just remember that you hold their destiny in your hands, and try not to be too specific.",
+      "pay": 525,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "para level 3",
+        "choice_b": "not used",
+        "prompt": "During warm-ups $Me notices that one of the starting players has forgotten her knee brace on the practice field. Without the brace the first stringer will surely re-injure herself: as a bench warmer $Me could make a good impression by returning the brace to her, or he could hide the brace since he'd be the next in line for her position, were she to be side-lined with an injury.",
+        "outcomes": {
+          "a_good": {
+            "text": "$Me jogs over to pick up the knee brace, and heads off to find the player who misplaced it. He returns the brace, and the player is so thankful to have found the custom fit device that she asks him if he would like to begin daily private practices with her. $Me earns 2 body skill points due to focused training."
+          },
+          "a_bad": {
+            "text": "$Me picks up the specialized knee brace and heads off to find its owner, but almost immediately the starting player returns from her prescribed brace-free stretching routine to retrieve it. Unable to find it, she notifies the team's management who immediately begin a search. The brace is found in $Me's locker, who had only placed it there for safe keeping until it could be returned, but $Me is fined §1,000 for his questionable behavior."
+          },
+          "b_good": {
+            "text": "$Me walks over to the specialized custom fit knee brace, makes sure no one is looking, and shoves it into his gym bag. The game begins, and the starting player heads onto the field without any knee support. Within five minutes she makes contact with two opposing players, and the crowd cringes as her knee visibly hyper-extends to an unnatural angle. $Me is given the call and is promoted to Starter."
+          },
+          "b_bad": {
+            "text": "$Me sneaks over to the knee brace and deftly stuffs it into his gym bag. He looks around to make sure no one is looking and heads to a nearby garbage bin to dispose of the specialized brace. $Me heads back to the locker room to suit up for the game, but just when it looks like he's gotten away with it, in walks the manager and the starting player holding her knee brace which appears to have become entangled with a discarded banana peel. $Me is fired on the spot."
+          }
+        }
+      }
+    },
+    {
+      "title": "Hypnotist",
+      "description": "Whether it's reviving long-buried memories of past lives or just getting another Sim to act like a chicken, the Hypnotist's work is never done. So get out that gold watch and start swinging . . . you are getting sleepy . . . ",
+      "pay": 672,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 3,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me uses the new hypnotic method, which not only cures the industrialist's golfophobia in record time, but also transforms her into a world-class golfer.  Eager to show her thanks, the industrialist signs a contract with Hypnotico for worldwide productivity-enhancement services and $Me is promoted to Medium for his share in developing the new treatment."
+          },
+          "a_bad": {
+            "job_level": -4,
+            "text": "$Me begins to use the experimental procedure, and is horrified as the industrialist shrieks and leaps to the floor, curling up into a fetal position and yelling \"Fore! Fore!\". $Me realizes that she has become, in her own mind, a golf ball. No amount of reapplication of the standard methods seems to work, and $Me is forced to call his supervisor to bring in emergency specialists, then sadly goes back to Hypnotico to clear out his desk."
+          },
+          "b_good": {
+            "money": 2000,
+            "text": "Fearful of the damage to Hypnotico's business that could arise from maverick researchers, $Me reports his associate before going off to the job. The industiralist is safely cured of her golfophobia using standard methods, and when $Me returns to the office, he finds the research assoicate's office empty and a bonus check on $Me's desk for $$Money:0:1."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The fearful industrialist's condition resists all applications of the standard methods, and $Me is forced to return to the office in failure. Meanwhile, $Me's associate has offered her procedure to $Me's replacement, who succeeds in curing the patient. Unfortunately for $Me, Hypnotico's money-back guarantee requires that the work is done for free, and as a result he is demoted to Tarot Card Reader."
+          }
+        },
+        "choice_a": "Use New Method",
+        "choice_b": "Report Associate",
+        "prompt": "$Me has been sent by his employer, Hypnotico, to cure a rich industrialist of her fear of golfing. An associate in Hypnotico's research laboratory has used her spare time to develop a new method of hypnotic cure, and approaches $Me, offering to share credit for its development if $Me agrees to use this opportunity to test it in the field. Should $Me break protocol and risk trying the new method, or should he report his associate for unorthodox procedures?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Medium",
+      "description": "The spirits of the departed call out to us all, and you, the Medium, are the conduit for their haunting voices.  Just keep in mind that not everyone likes lo hear what their dead relatives have to say . . . ",
+      "pay": 840,
+      "start_hour": 17,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 1,
+        "charisma": 3,
+        "creativity": 5,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "Faced with her departed beloved's opposition to the marriage, the socialite tearfully breaks up with her boyfriend on the spot. He storms off into the night, and $Me leaves the awkward scene quickly. A few hours later, $Me receives a note from his client who says that the boyfriend was just apprehended by the police for being a notorious swindler who preyed on widows. $Me gains $Local:0 $SkillName:1 $WordPoints:0 as a result of the admiration of his fellow mediums."
+          },
+          "a_bad": {
+            "money": -5000,
+            "text": "Faced with her departed beloved's opposition to the marriage, the socialite tearfully breaks up with her boyfriend on the spot. He storms off into the night, and $Me leaves the awkward scene quickly. A few hours later, $Me receives a letter from the boyfriend's lawyer, stating that he is suing him for $$Money:0:1 for loss of the socialite's affection."
+          },
+          "b_good": {
+            "money": 4000,
+            "text": "The boyfriend looks burly, so $Me reports only that it's hard to be sure just what the departed says, thanks his client, and makes his way out of the room. Just as  $Me is about to reach the door, he feels a hand on his shoulder, and turns to see the boyfriend looming over him. Then an envelope containing $$Money:0:1 is pressed into his hand, and the boyfriend wraps him in a bear hug, tears of joy running down his face."
+          },
+          "b_bad": {
+            "money": -840,
+            "skills": {
+              "charisma": -1
+            },
+            "text": "As $Me evasively claims he cannot clearly see the answer, the spirit of the dead husband becomes enraged, and floods $Me's mind with his negative energy. $Me grows dizzy and passes out, striking his head on the table and upsetting a tray of crackers and cheese.  Dizzy and covered with crumbs, $Me loses a day's wages to cover the blown seance and $Local:0 $SkillName:1 $WordPoints:0 due to psychic shock."
+          }
+        },
+        "choice_a": "Tell the Truth",
+        "choice_b": "Unclear",
+        "prompt": "A wealthy socialite contracts $Me to hold a seance.  She wants to contact her dead husband in order to get his blessing for her to marry her boyfriend. While deep in concentration, $Me realizes that the the spirit of the deceased husband doesn't at all approve of the boyfriend, who is also attending the seance. Should $Me tell his client the truth and risk the wrath of the boyfriend, or should $Me say only that the answer is \"unclear\"?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Douser",
+      "description": "Whoever thought that you could make so much money getting a stick to point towards water? Just walk slowly,  wait for that rod to wiggle, and then start digging. You might want to consult a city map, though, just to make sure what you're chasing isn't a sewer main . . . ",
+      "pay": 1092,
+      "start_hour": 17,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 3,
+        "charisma": 3,
+        "creativity": 6,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "Para - Level 6",
+        "choice_b": "Take Herbs",
+        "prompt": "Para - Level 6",
+        "outcomes": {
+          "a_good": {
+            "text": "$Me throws back a few of the prescription strength cold pills and heads out to the field for warm-ups. Not only do the pills do their job, but they seem to put a bounce in his step that had been missing from his last few outings. The difference is visible to $Me's fans, as well as his teammates, and $Me earns 3 charisma skill points for his renewed athleticism."
+          },
+          "a_bad": {
+            "text": "$Me throws back a couple of the prescription cold tablets and is feeling better in no time. He feels a bit light-headed, but strangely quick and agile. Midway through the game $Me shows no signs of tiring and is continuing to make spectacular play after play, until all of a sudden he 'hits the wall' and collapses in a pile of exhaustion. He's removed from the field, but a representative from the Banned Substances Committee asks to do some tests. It turns out that the cold medication $Me took, which is now off the market, contains at least 3 performance enhancing chemicals: the ensuing scandal forces $Me into early retirement. $Me has lost his job."
+          },
+          "b_good": {
+            "text": "$Me steeps the packet of aromatic herbs in a mug of boiling water and, as directed, drapes a hot towel over his head to breath in the fumes. Within minutes $Me's head is clear and the tips of his fingers tingling. He makes a stunning game winning play that's featured on every news highlight reel in the Northern hemisphere, earning him 2 charisma and 2 body skill points."
+          },
+          "b_bad": {
+            "text": "$Me steeps the packet of aromatic herbs in a mug of boiling water and, as directed, drapes a hot towel over his head to breath in the fumes. He doesn't notice much of a change, but heads off to pre-game warm-ups. His head begins to spin and cow riding faeries begin appearing all over the field. 5 minutes into the game, $Me has already made seven errors, due to what he claims to be \"bovine interference\". The team's trainer scratches her head and recommends that $Me be removed from the line-up to undergo a psychological evaluation. $Me is fined a day's pay and loses 2 charisma skill points."
+          }
+        }
+      }
+    },
+    {
+      "title": "Police Psychic",
+      "description": "Some cases defy all cracking, and that's when the cops come running to you for help. Close your eyes and reach out with your senses, and what is cloudy will become clear . . . but you might want to make sure the TV's off before you begin.",
+      "description_female": "Some cases defy all cracking, and that's when the cops come running to you for help. Close your eyes and reach out with your senses, and what is cloudy will become clear . . . but you might want to make sure the TV's off before you begin.\n",
+      "pay": 1386,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 8,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "cooking": 4,
+        "charisma": 4,
+        "creativity": 7,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -96,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "On $Me's information, the police quickly break into the warehouse and find the child. Then, seizing the moment, $Me accuses the police chief of the crime. The chief protests, but is taken into custody when one of the captured kidnappers fingers him as the ringleader. After having his child returned, the Mayor gratefully uses his influence to have $Me promoted to UFO Investigator."
+          },
+          "a_bad": {
+            "job_level": -3,
+            "text": "The police respond to $Me's information rapidly, and the child is recovered safely, but in the interim the chief vanishes with the ransom money. The angry Mayor presses $Me over whether he knew the police chief was the ringleader, and $Me admits he knew it but feared the chief would have prevented the rescue if accused. Furious at the loss of his money, the Mayor has $Me busted back to Hypnotist for holding back information."
+          },
+          "b_good": {
+            "money": 10,
+            "text": "Faced with $Me's stern accusation, the chief tries to flee, but is quickly overpowered by other cops. Sensing his terrible position, he confirms $Me's assertion that the Mayor's child is being held in the warehouse, then breaks down in tears. In short order, the child is safe and the Mayor is thanking $Me profusely, as well as rewarding him with $$Money:0:1 for saving him from paying the huge ransom."
+          },
+          "b_bad": {
+            "money": -1,
+            "skills": {
+              "cleaning": -2
+            },
+            "text": "Outraged, the police chief throws $Me in jail for impeding an investigation, and heads out to deliver the ransom. By the time the child is recovered, he has vanished along with the money, and $Me has to spend a lonely night in jail. Since the ransom was lost and the child recovered without his help, $Me loses one day's wages as well as $Local:0 $SkillName:1 $WordPoints:0 due to the embarrassment of not being able to find the child."
+          }
+        },
+        "choice_a": "Rescue Child",
+        "choice_b": "Accuse Chief",
+        "prompt": "The Mayor's child has been kidnapped, and a hefty ransom has been demanded. In a last ditch effort to avoid having to pay off the criminals, the police have called in $Me. Using his gifts, $Me sees both that the child is being held in a warehouse across town, and that the police chief himself is actually behind the crime. Should $Me focus first on finding the child or should $Me accuse the chief of the crime?"
+      },
+      "vehicle_guid": "0xCD08624E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "UFO Investigator",
+      "description": "You have always known that unseen beings from distant stars watch us with strange eyes that hold an unknown purpose. And now you get to turn that suspicion into some cold, hard cash!  Just be warned, those who are pursued may suddenly become the pursuer . . . ",
+      "pay": 2100,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "cooking": 4,
+        "charisma": 5,
+        "creativity": 7,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "Para Level 8",
+        "choice_b": "Para Level 8",
+        "prompt": "$Me's been asked by the team's owner to arrange for a piano to be moved for one of the star players, who neither has the time, nor the inkling to do it himself. The team doesn't have a budget for these types of expenses, so $Me could ask some of the rookies to do it, or save himself the hassle and pay professional piano movers to do it.",
+        "outcomes": {
+          "a_good": {
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. The move goes well, and in only a few hours the players are able to move the piano into its new room up 4 flights of stairs. $Me earns 3 logic and 2 charisma skill points."
+          },
+          "a_bad": {
+            "text": "$Me sends a group of younger players out to the suburbs to move the piano themselves, with the admonition to NOT DROP THE PIANO at all costs. But one of the rookies slips on the 3rd flight of stairs and does, in fact, drop the piano. The quickly accelerating baby grand smashes the hand of one of the players, lands on the ankle of another, and causes a third to sprain a groin muscle before it reaches the landing and plummets 3 floors to its eventual doom. Due to his mishandling of players and the piano, $Me is relieved of duty. $Me's been fired."
+          },
+          "b_good": {
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. Both the player and the team's management are so impressed with $Me's handling of the situation that he is promoted to Coach, and management reimburses him for the cost of the movers."
+          },
+          "b_bad": {
+            "text": "$Me decides to fork out the cash himself for the cost of professional movers. The movers want §1,500 but $Me talks them down to §1,000 and gives them the directions to the player's house in the suburbs. The movers succeed in getting the piano up the three flights of stairs, but in the process they break two windows, a knoll post, and a father time clock. $Me has to cover the cost, and at the end of the day he's out §12,000."
+          }
+        }
+      }
+    },
+    {
+      "title": "Exorcist",
+      "description": "Even today, dark forces from below reach out to take hold of unwitting Sims. That's where you come in, using your power over the spirit world to drive those unclean interlopers from the souls of those unfortunates who depend on you. ",
+      "pay": 2494,
+      "start_hour": 21,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "cooking": 5,
+        "charisma": 6,
+        "creativity": 8,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": -72,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me struggles to combat the entity with steadfast resolve, and after a titanic battle, drives the spirit from the girl through great exertion. Panting and dizzy, $Me collapses on the floor for a moment, and then is revived by the grateful attention of the girl's mother. So impressive is $Me's achievement, that he is promoted within hours to the status of Cult Leader."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me leaps into the fray, struggling mightily with the raging beast, but is slowly overcome. Suddenly, the entity leaves the girl and jumps into $Me, who runs around the room raving, flinging objects, and spitting what looks like pea soup. The frantic parents call $Me's home office for help, and two more Exorcists are airlifted in immediately. Although the girl is saved, $Me loses $Local:0 $SkillName:1 $WordPoints:0 for needing to be rescued."
+          },
+          "b_good": {
+            "money": 30,
+            "text": "Sensing his inability to stand alone against the dark force, $Me quickly calls for two more Exorcists to be flown in by helicopter. Though the struggle lasts for hours, $Me's prudence is rewarded when the girl is freed safely by the combined efforts of the additional agents from Disposessed Inc. Impressed by $Me's cautious and successful performance, his supervisor awards him a bonus of $$Money:0:1."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$Me calls for backup and retreats out of the bedroom into the hallway to avoid being hit by the various flying objects careering around the room. By the time his fellow exorcists arrive, however, three other members of the family have been possessed and $Me is cowering under the stairs with his fingers in his ears.. It takes hours for the team to cleanse the family of the spirits, and when it's over, $Me is demoted to Police Psychic for lack of initiative."
+          }
+        },
+        "choice_a": "Work Alone",
+        "choice_b": "Call for Backup",
+        "prompt": "$Me is called to the bedroom of a young girl possessed by an evil force. What on the surface looked like a minor spirit making trouble turns out to be a powerful dark entity trying to take hold of the whole family. Should $Me try and tackle the problem himself before the danger spreads, or should he call for backup from the home office?"
+      },
+      "vehicle_guid": "0x4C03451A",
+      "outfit_guid": "0xEEBE33C6",
+      "work_days": [
+        "wed",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Cult Leader",
+      "description": "Your legendary powers are now known far and wide, from this world to the next, and Sims from 'round the globe flock to hear your wisdom and live by your word.  Just try not to believe all your own PR, or soon your devoted flock will stop gazing at your golden aura and start pecking at your feet of clay.",
+      "pay": 4725,
+      "start_hour": 18,
+      "hours_per_day": 9,
+      "family_friends": 13,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "cooking": 7,
+        "charisma": 10,
+        "creativity": 10,
+        "cleaning": 9
+      },
+      "motives": {
+        "hunger": 120,
+        "thirst": -24,
+        "comfort": 96,
+        "hygiene": 72,
+        "bladder": -192,
+        "energy": 120,
+        "fun": 240,
+        "social_public": 240,
+        "social_family": 96
+      },
+      "vehicle_guid": "0x0D099B93",
+      "outfit_guid": "0x2ED4954E",
+      "work_days": [
+        "tue",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "Para 10",
+        "choice_b": "Make Speech",
+        "prompt": "This is Paranormal Level 10. It has no chance cards for EP1. ",
+        "outcomes": {
+          "a_good": {
+            "text": "The facility's opening goes through with all the glitz and glamour of a red carpet gala. $Me is photographed with all sorts of celebrities, politicians, and eager wide-eyed 'underfinanced' youth. $Me's autobiography, \"The Buzzer Tolls for Thee\" gains renewed interest in the public's eye, and a ghost writer is contracted to write a sequel. $Me receives §50,000 under the terms of the advance deal."
+          },
+          "a_bad": {
+            "text": "Halfway through the Mayor's dedication speech, just after the line 'a league of little is like a league of big, only smaller—but not less important . . .' the ceremony is disrupted as the local residents break through the gates and begin a barrage of angry politically motivated questions which neither the mayor, nor $Me are prepared to answer. The entire thing is turned into a travesty by the media, and a ballot to recall the Mayor from office begins circulating. Some swift charitable donations clear $Me's name in the public eye, but set him back a good §50,000."
+          },
+          "b_good": {
+            "text": "As $Me steps to the podium to deliver what the Mayor believes will be a short congratulatory speech on behalf of the athletes of SimCity, $Me prepares his notes and launches into a socio-political diatribe outlining the gross dichotomy between what he calls SimCity's 'financed', and 'forgotten' sections. At the end of the speech, even some of the Mayor's assistants are applauding. Copies of $Me's autobiography begin selling through the roof, and $Me earns §40,000 in royalties."
+          },
+          "b_bad": {
+            "text": "The Mayor introduces $Me to the small audience of media representatives and politicians. $Me clears his throat, approaches the podium, and launches into an attack of the Mayor's misuse of SimCity funds, the deplorable state of education, and the atrocity of such manipulations of the public's good will as the new little league facility. It isn't long before the crowd simply can't take it anymore and bursts out laughing. $Me's argument is replayed on every news program and late night talk show. He loses all respectability, and for a Hall of Famer that means losing his job."
+          }
+        }
+      }
+    }
+  ]
+}

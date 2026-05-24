@@ -1,0 +1,196 @@
+{
+  "name": "Law",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x1243BBDE",
+  "upgrades_to_guid": "0x12428B19",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "File Clerk",
+      "description": "It's time to clean up society. But first, you'll need to clean up the files. You'll need to have good reasoning, organization, and people skills to get to the top of this industry.",
+      "description_female": "It's time to clean up society. But first, you'll need to clean up the files. You'll need to have good reasoning, organization, and people skills to get to the top of this industry.\r",
+      "pay": 74,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -192,
+        "comfort": -96,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -168,
+        "fun": -240,
+        "social_public": -48,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me's alphabetizing skills may be a bit rusty, but his common sense isn't. Alphabetical order is obviously the way Mr. Vanderseaux wants his files, because he's always yelling at his employees to \"keep it simple!\" $me delivers the files just as Vanderseaux is leaving - perfect timing! He takes one quick look at the files, lets forth a satisfied grunt, and utters a \"good job.\" $me earns a Logic Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Mr. Vanderseaux's receptionist phones $me and demands the files immediately. $me is still busy trying to figure out the best way to organize the files, but time is running out and he decides alphabetization seems to be the simplest, most obvious fit. In his haste $me made the wrong decision. The receptionist, furious at the improperly organized files, throws them back in $me's face and tells him it may be best if he works elsewhere. $me is fired!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me was always a visual person, so he decides colors would be the best way of organizing the files. When he arrives in Mr. Vanderseaux's office with the files, he takes one look at the files and excitedly exits his chair to greet him. He wasn't used to receiving files organized by color, but his recent memo indicated he wanted File Clerks to begin doing just that - apparently, $me was the only one to read the memo. Mr. Vanderseaux is so pleased with $me that he decides to promote him to Law Firm Receptionist!"
+          },
+          "b_bad": {
+            "money": -100,
+            "text": "$me hates to see multi-colored papers scattered about, so he organizes the files by color, hoping Mr. Vanderseaux approves. He doesn't, which $me quickly discovers after delivering the file stack to him. Apparently, a concentration of color makes his head hurt quite a bit. $me's mistake keeps him from working the rest of the day and he loses his case before the Grand Court of Sim City! Vanderseaux aims to appeal the courts decision, but for the meantime, he fines $me $100 Simoleons to purchase headache medicine."
+          }
+        },
+        "choice_a": "Alphabetical Order",
+        "choice_b": "Order by Color",
+        "prompt": "$me quickly gathers the files for Mr. Vanderseaux's big case. He will be arguing before the Grand Court of Sim City and his paperwork must all be ready and in perfect order, else he may lose the case. Just before $me plans to turn in the files, he realizes that Mr. Vanderseaux will only accept his files if they are ordered in a particular way. But how? There's the obvious choice, alphabetical order, but $me also seems to remember something about Mr. Vanderseaux preferring his files to be ordered by color. How should $me organize the files?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x926475B2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Law Firm Receptionist",
+      "description": "Clients are instantly put at ease by your calm and professional demeanor as you effortlessly juggle telephone calls. Don't lose your cool.\r",
+      "pay": 98,
+      "start_hour": 15,
+      "hours_per_day": 4,
+      "family_friends": 1,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -192,
+        "bladder": -96,
+        "energy": -144,
+        "fun": -192,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "Mr. Vanderseaux is extremely busy, but $me would hate to see him pass up a potentially good case like Allison Bersowitz. After a bit of convincing, Vanderseaux agrees to take on Bersowitz v. Sim City, only to find he may have the biggest case of his career before him! It appears Bersowitz is the victim of an elaborate repoman scam where the civil servants would remove household items, even though she had been paying her bills. Vanderseaux presents her case and wins, earning the law firm a healthy portion of the settlement. Vanderseaux feels obligated to reward $me and he gives him a check for $100 Simoleons."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me figures the law firm may be able to earn some money from the Bersowitz case, so he convinces Vanderseaux to finally take it. After a brief consultation, the law firm realizes it won't earn anything from Bersowitz, as she is suing the snow for killing her garden. Greatly peeved at the waste of an afternoon, Vanderseaux summons $me into his office to yell at him, after which he tells him to head back to the file room -- $me has been demoted!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has been listening to Allison Bersowitz for weeks, and frankly, he just wants to be rid of her. $me grabs the phone book, flips to the Lawyers section, and randomly chooses an attorney named Sam Hogan. Bersowitz, thrilled somebody finally spent a minute to help her, thanks $me and hangs up the phone. Later in the day, the phone begins ringing off the hook - apparently, Bersowitz recommended the Vanderseaux office to all of her friends in need of legal representation. Vanderseaux is delighted to have the new business and he promotes $me to Legal Secretary to deal with all of his new clients."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me is so tired of Allison Bersowitz that he opens the phone book and gives her the number of the first lawyer he finds. Bersowitz thanks him and hangs up the phone. Later during break, $me and Mr. Vanderseaux see Bersowitz and her new lawyer on television, announcing their victory in a landmark court case. The settlement is huge, which means big money and prestige for the law firm. Vanderseaux is so angry with $me that he fires him without even asking for an explanation."
+          }
+        },
+        "choice_a": "Convince Vanderseaux ",
+        "choice_b": "Recommend Another Lawyer",
+        "prompt": "$me picks up the phone, only to hear Allison Bersowitz on the other line. She's been calling for weeks asking for legal representation, but $me's boss, Mr. Vanderseaux, has no interest in representing her. $me is sick of dealing with the lady every day, so he thinks of two possible ways to handle the situation. He can convince Mr. Vanderseaux to represent her, though he may not be happy about it. Or, $me can find Bersowitz another lawyer, though Vanderseaux may not appreciate him helping his competition. How should $me get Allison Bersowitz out of his hair?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x926475B2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Legal Secretary",
+      "description": "Your skill at writing in shorthand is so good you could fit a novel on a single grain of rice. Rapid multitasking under pressure is a necessity.\r",
+      "pay": 145,
+      "start_hour": 15,
+      "hours_per_day": 4,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 2,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -144,
+        "energy": -192,
+        "fun": -192,
+        "social_public": 24,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me knows Mr. Vanderseaux won't be happy to hear from his wife, but he also knows angering his boss is the lesser of two evils. He patches the woman through and hears the expected sounds of grief emanating from Mr. Vanderseaux's office, followed by a call for him to enter his office. He explains to $me that he made the right choice, as much as it pains him to speak with his wife, and that he is doing an excellent job. $me earns a Charisma Skill Point!"
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$me quickly patches Mrs. Vanderseaux through to her husband, because he has no desire to speak to the woman. Mr. Vanderseaux is none too happy to hear from his wife and he immediately forwards her back to $me. This passing game continues for the remainder of the morning, tying up the phone systems and ultimately causing the computers to crash. Mr. Vanderseaux is furious with $me's behavior and he chargers him $100 Simoleons to repair the phone system."
+          },
+          "b_good": {
+            "money": 300,
+            "text": "$me decides to take one for the team and distract Mrs. Vanderseaux long enough to let his boss do his job. The evil wife wastes no time in being mean to $me, but he expected as much and easily pushes the comments to the back of his mind. Mr. Vanderseaux finishes his meeting just in time to rescue $me from the onslaught and he immediately picks up the line. At the end of the day, Mr. Vanderseaux apologizes to $me for having to deal with his wife, and to make up for it, gives $me a $300 bonus!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Mrs. Vanderseaux calls to yell at her husband daily, so $me figures it won't hurt to stall her a bit and give his boss a chance to finish his meeting. Meanwhile, Mr. Vanderseaux is patiently stalling his client, because he's eagerly awaiting his wife's phone call - she has important information for him regarding the case! After quite some time, the client leaves the meeting frustrated and Mr. Vanderseaux leaves his office to find $me stalling his wife on the phone. Needless to say, he's furious that $me would tamper with his business and personal life and he fires him immediately!"
+          }
+        },
+        "choice_a": "Patch Her Through",
+        "choice_b": "Keep Her on the Line",
+        "prompt": "The day is proceeding quietly and smoothly until $me receives a phone call from his boss's wife - Mrs. Vanderseaux. The woman has zero patience for others and demands her husband be put on the phone immediately. $me is about to comply, until he remembers Mr. Vanderseaux is currently meeting with a very important client and he doesn't need the stress from talking to his wife. Should $me patch Mrs. Vanderseaux through, or keep her on the line until her husband is finished?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x926475B2",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

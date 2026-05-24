@@ -1,0 +1,241 @@
+{
+  "name": "Security",
+  "age_range": "Pet",
+  "handle": "EA",
+  "guid": "0xD188A400",
+  "career_reward_guid": "0xB9F59100",
+  "career_top_memory_guid": "0xB1A319C6",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Snooper Deterrent",
+      "description": "Your pet has entered the Security industry as a Snooper Deterrent.  Sleeping on low-value goods isn't that exciting, but it's a living. To move into a Guard position, your pet must be taught to Stay.",
+      "description_female": "Your pet has entered the Security industry as a Snooper Deterrent.  Sleeping on low-value goods isn't that exciting, but it's a living. To move into a Guard Pet position, your pet must be taught to Stay.",
+      "pay": 113,
+      "start_hour": 19,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 2,
+      "pay_cat": 130,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me’s instincts win out and he quickly paws his way into the back of the truck. The inside of the truck is damp and dusty, but it doesn’t take long for $me’s nose to pinpoint the source of the sounds – puppies! Excited at first, $me quickly realizes that the owners of the cargo trucks don’t have the best intentions for the cute bundles of wiggly love and $me begins barking frantically for help. A security guard quickly hears $me and arrives on the scene. It isn’t long before the authorities are called and the owners of the trucks apprehended for mishandling puppies. As a reward for exhibiting the qualities of a great security dog, $me is promoted to Guard Pet!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me’s curiosity wins out, but like the old saying goes, curiosity gets the dog Fired. A quick inspection reveals that the source of the noise is a family of gigantic toxic womrats. Unfortunately, $me is extremely allergic to gigantic toxic womrats and begins sneezing uncontrollably, throwing an abundance of dog hair and slobber into the super computers stored in the back of the truck. Afterwards, with trucks that contain little more than extremely expensive, hi-tech scrap, the cargo truck company demands satisfaction. Eager to rectify the situation, the supervisors at Anti-Snoop Hounds decide to Fire $me!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Orders are orders, and $me is too low on the chain of command to disobey them. Despite being annoyed for a bit, $me eventually ignores the sound and goes about his typical routine of sitting in a spot and gazing at all passersby with a hostile stare. After a few hours, $me’s supervisors from Anti-Snoop Hounds jump from the back of the truck that had the noise – the whole situation was just a test! By ignoring the sound and obeying orders, $me proves that he deserves a promotion to Guard Pet!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me is convinced that the distracting noise is probably just a test from his supervisors, so $me leaves the truck alone. When the replacement arrives to allow $me to go home, he immediately heads to the truck to investigate the sound, despite $me’s indifferent attitude towards the noise. The replacement quickly jumps into the truck, only to find the owner of the trucks tied up and gagged – he was robbed! Embarrassed, $me whimpers and pleads for forgiveness with his best sad eyes, but the damage is done! The replacement is promoted and unfortunately, $me is Fired."
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Investigate the Truck",
+        "choice_b": "Ignore the Sound",
+        "prompt": "$me is told by his employer, Anti-Snoop Hounds, to keep snoops away from the cargo trucks owned by the client. Towards the end of $me’s late-night shift a weird sound starts emanating from one of the trucks. A quick investigation of the truck’s exterior reveals no odd smells, just faint sounds coming from inside the truck. With strict orders to keep anyone and everyone away, $me isn’t sure what to do. Should $me investigate the truck, or is this just a distraction that should be ignored?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Guard Pet",
+      "description": "It's time for your pet to sit tight and be alert while protecting the merchandise at local businesses. Being taught to Speak is the key to moving into a Contraband Sniffer position.",
+      "pay": 200,
+      "start_hour": 17,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "needed_commands": 4,
+      "pay_cat": 230,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -250,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -150,
+        "fun": -250,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me knows that something fishy is going on, but is sure that Buster can handle whatever it is. $me's common sense and dedication to the job have paid off! Surprise inspections can come at inopportune moments for some, specifically Buster, as it turns out he was found enjoying a long nap in the back of the store. Furious, the boss informs Buster through a series of sharp barks and growls that he has been fired! One dog's misfortune can lead to another's benefit, and $me is promoted to Contraband Sniffer to replace Buster!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Unbeknownst to $me, Buster manages to corner the culprits, a pair of wily skunks, in the act of stealing an assortment of treats. Unfortunately, Buster lacks the muscles of $me and the two skunks make off with their tasty loot. If only $me reacted to the situation intelligently they could have chased down the skunk thieves successfully!  $me's boss informs him that he is not fit to be a Guard Dog and recommends $me start over to learn the basics. $me is demoted to Snooper Deterrent!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Something isn't right and $me is not one to leave a partner stranded! Upon heading to the back of the store in Buster's direction, $me catches Buster in the act of stealing some treats -- he's one of the thieves! After a quick scuffle, $me manages to pin Buster to the floor, at which time Buster reveals the details of the conspiracy. Though disappointed in Buster, the boss is pleased with $me's nose for trouble and promotes $me to Contraband Sniffer!"
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "$me's curiosity gets the best of him and he heads towards the back of the store to search for Buster. The thieves, who've been hiding in the shadows waiting for the perfect moment, make their move! Grabbing an armful of treats each, they disappear from the scene before $me knows they are even there. Meanwhile, $me finds out the reason for Buster's disappearance -- he's been sleeping on the job. The two dogs return to the front to discover the store in complete disarray and a large portion of the treats missing. Biscuits N' Treats quickly cancels their contract and $me and Buster are Fired for dereliction of duty."
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 50,
+        "choice_a": "Wait for Buster",
+        "choice_b": "Look for Buster",
+        "prompt": "Someone has been stealing treats from the inventory at Biscuits N' Treats, the local gourmet dog food establishment. $me and his partner, the contraband sniffer Buster, have been ordered to guard the store to prevent further theft. Late in the shift, both dogs detect a faint odor coming from the back of the store and Buster leaves to investigate with his highly trained nose.  After a long period of time there is no sign of Buster and $me is beginning to worry. Should $me keep waiting for Buster to return, or is it time to look for him?"
+      },
+      "vehicle_guid": "0x4C03451A",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Contraband Sniffer",
+      "description": "Your pet's  nose is the terror of smugglers and evil-doers everywhere. But this is just a stepping stone. A promotion to the legendary Pet Corps calls for the ability to Play Dead.",
+      "pay": 353,
+      "start_hour": 12,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "needed_commands": 3,
+      "pay_cat": 406,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": -120,
+        "environment": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me respects the law and regulations, so he immediately alerts his supervisor. While the ham is being inspected, $me is practically knocked back by the powerful scent of more ham. A bit of snooping reveals more bags, all filled with pounds of the illegal ham, so much that it is no longer a minor issue. $me barks to get the supervisor's attention, and just as he reaches down to inspect the other bags, the owner of the bags makes a run for the door. Fortunately, the mysterious passenger doesn't get too far, because even his clothing is laden with hunks of illegal, delicious ham. Moving quickly to subdue the passenger, $me leaps on his back and barks triumphantly. For bringing the illegal ham smuggling ring to an end, $me is promoted to the Pet Corps!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me and his supervisor search the compartment and quickly find the hunk of ham. While they obtain the ham-smuggler’s personal information, they hear a noise from one of the other cars. Another contraband sniffer has just discovered a suspicious bag and a chase has broken out! $me decides to not take part in the chase, because the ham smuggler is already caught -- a grave mistake! The man who fled from the other contraband sniffer is a widely sought for criminal who manages to escape through the holes in security left by $me! For failure to prioritize situations correctly, $me is demoted to Guard Pet!"
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "$me knows how to set priorities – smuggling delicious ham shouldn't lead to an arrest, assuming the ham never enters the city. After the owner of the ham falls asleep, $me sneaks it out of the bag and begins to quietly enjoy it in the corner. Towards the end of the meal, $me catches the scent of fresh flowers. From an old 19th century law, the transport of fresh flowers on trains is strictly prohibited. To investigate further, $me takes the owners of the flowers aside to inspect their luggage. When the women sweetly explain that they are on their way to a lily-grower’s convention, $me lets them get off with a warning. The women are very thankful and give $me a bouquet of their award-winning flowers, which just so happens to be worth $$Money:0:1!"
+          },
+          "b_bad": {
+            "job_level": -4,
+            "text": "$me returns to the baggage containing the illegal ham shortly after lunchtime. After devouring the delicious meat, $me gets very sleepy and takes a nap in the corner -- completely disregarding time. $me wakes up when the train starts moving, but it is already too late to leave the train. Stuck, $me must wait until the next stop to exit the train. After several delays and a long return trip, $me makes it back to work to encounter an exasperated supervisor, who quickly informs him that he has been Fired!"
+          }
+        },
+        "chance_of_success_a": 50,
+        "chance_of_success_b": 75,
+        "choice_a": "Alert the Supervisor",
+        "choice_b": "Eat the Ham",
+        "prompt": "$me gets on a train to inspect some seemingly harmless luggage arriving at the train station. Upon entering the baggage car, $Me picks up a very distinct scent: ham, and a large quantity of it! Though delicious, the Board of Imported Food Approvals and Tourism does not approve of the ham's curing process, which involves rare spices that unnecessarily drive up prices. There are two options: $me can lead his supervisor to the bag immediately, or he can return later and dispose of the problem by eating it for lunch."
+      },
+      "vehicle_guid": "0xCD08624E",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Pet Corps",
+      "description": "Reaching the highest echelon in the Security industry is no small feat. As a decorated member of the fabled Pet Corps, your pet's days will be filled with high stakes and dramatic moments worthy of slow motion.",
+      "pay": 670,
+      "start_hour": 8,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "needed_commands": 3,
+      "pay_cat": 770,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "motives": {
+        "hunger": -450,
+        "comfort": -300,
+        "hygiene": -120,
+        "bladder": -300,
+        "energy": -200,
+        "fun": -200,
+        "social_public": 160,
+        "environment": 120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1618,
+            "text": "$me sees his chance and takes it. In the middle of a particularly devious and maniacal statement from Hanz, $me rushes forth and begins nipping at Hanz’s heels. Caught completely by surprise, and frustrated that he was so rudely interrupted, Hanz begins chasing $me around the area. Meanwhile, the other captive members of the Pet Corps realize $me’s intentions and work together to break free from their bindings. Before he can get his plans back on track, Hanz is toppled by a furry dog pile and silenced for good. Praised for saving the integrity of the Pet Corps, and perhaps the city itself, $me is given a reward of $$Money:0:1!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me dashes away while Hanz is in mid-sentence, but the traitorous handler fails to miss a beat and his monologue continues to drone on and on. Though $me continues to nip at his heels to distract him enough for the others to escape, Hanz doesn’t bat an eye. Dumfounded and out of clever ideas, $me goes directly to the squad’s bindings to free his comrades. This doesn’t go over too well with Hanz, who quickly ties $me back up. Another squad soon appears on the scene, and when they inquire about the tied up Corps members, Hanz falsely informs them that they are all traitors. $me and the rest are promptly demoted to Contraband Sniffer – the first victims of Hanz’s plot!"
+          },
+          "b_good": {
+            "money": 2500,
+            "text": "$me knows he cannot stop Hanz alone, so she waits patiently for the perfect moment. Just as Hanz turns his back to the bundled squad to dramatically shake his fist at the setting sun, $me jumps forth from his bindings and begins to bite and paw at the ropes restraining his squad mates. Hanz turns around with a triumphant smile on his face, only to find an entire squad poised for action and eager to rectify the embarrassment of being captured. Hanz attempts to flee, but doesn’t get far before being tackled by $me and the rest of the dogs in the squad. For keeping a cool head under duress and saving the day, $me is given a bonus of $$Money:0:1!"
+          },
+          "b_bad": {
+            "money": -300,
+            "text": "$me isn’t sure he can stop Hanz himself, so he waits for just the right moment. Thinking he can move faster than Hanz can react, $me leaps forth and attempts to untie his squad mates. Though the rest of the squad warns $me and tells him to take care of Hanz alone, $me continues to work at the ropes. Unfortunately, such dogged determination lands $me right back to the ropes. It isn’t long before another squad on patrol comes to the rescue, but Hanz has already disappeared and $me is disgraced. For his failure to resolve the situation, $me is fined $$Money:0:1."
+          }
+        },
+        "chance_of_success_a": 75,
+        "chance_of_success_b": 50,
+        "choice_a": "Distract Hanz",
+        "choice_b": "Free the Others",
+        "prompt": "During a routine training session with the Pet Corps, $me’s handler, Hanz LeSchuff, suddenly stops and orders the entire squad to freeze. Confused, the squad complies, but before they detect anything fishy Hanz ties everyone together. Hanz begins to monologue, at which time he reveals his partnership with the criminal masterminds of the city and his nefarious plot to corrupt the Pet Corps from within. $me manages to get his paws free from the rope without being seen by the jabbering Hanz, but is unsure how to proceed. What should $me do?"
+      },
+      "vehicle_guid": "0x4C413B80",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu"
+      ]
+    }
+  ]
+}

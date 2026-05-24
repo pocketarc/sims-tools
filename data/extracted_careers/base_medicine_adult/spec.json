@@ -1,0 +1,647 @@
+{
+  "name": "Medicine",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x0C7761FD",
+  "career_reward_guid": "0x6C6CE31F",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Emergency Medical Technician",
+      "description": "Entry level, low paying, grunt work in a big medical lab—but a way to test your aptitude and interest in exploring a doctor's world. Taking x-rays, logging samples, and preparing test results are among your duties.",
+      "pay": 280,
+      "start_hour": 8,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "After five hours of hard labor and disinfecting, exam room 5 is the pinnacle of cleanliness. The manager of the paramedic unit notices all the hard work and asks if $Me would be able to keep an ambulance that clean. $Me’s been promoted to Paramedic."
+          },
+          "a_bad": {
+            "money": -280,
+            "text": "Cleaning up an exam room just isn’t as simple as picking up the trash like $Me does at home. Exam room 5 is still a mess hours later, and $Me hasn’t done any of his assigned lab work. $Me’s direct superior docks him a day’s pay for his absenteeism."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "A supervisor overhears $Me’s delicate handling of the exam room mess and is impressed. She says delegating authority is an important part of moving up in the medical community. $Me receives 1 charisma point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "There was a reason that $Me was asked to lend a hand with the cleanup efforts, as the custodial staff was already short-handed. The Janitor he delegated his cleanup work to did a great job, but was supposed to be dealing with the sewage leak on the 6th floor. $Me’s been fired."
+          }
+        },
+        "choice_a": "Clean up",
+        "choice_b": "Ask Custodian",
+        "prompt": "$Me’s been asked to lend a helping hand and clean up one of the examination rooms after a food fight broke out between cadets from rival military schools. The place is covered with mashed potatoes and tapioca pudding, as well as some other unidentifiable substances. $Me could spend all day disinfecting the place, or simply ask the custodial staff to handle it."
+      },
+      "vehicle_guid": "0x4D09B954",
+      "outfit_guid": "0x8CC8D510",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Paramedic",
+      "description": "You're attending medical school and working part time as a paramedic. You'll need to avoid fatigue while allowing time for study and riding in an ambulance on the night shift. Keep your vehicle and equipment clean and well-maintained.",
+      "pay": 385,
+      "start_hour": 20,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -144,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 2
+            },
+            "text": "The sidewalk turns out to be easier to drive on than the roads, and $Me wonders why he doesn’t always drive on the sidewalks. He makes the 25 blocks in no time, and it turns out that he’s one of the only ambulances not stuck in traffic. $Me spends the rest of the day picking up other drivers' slack and earns himself 2 mechanical skill points in the process."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$Me quickly discovers why most drivers choose not to drive on the sidewalk, and that’s because there are people WALKING on them! After nearly smashing into a man carrying an armful of rubber chickens, and coming within an inch of hitting two men carrying a sheet of plate glass, he’s stopped by the local authorities and summarily relieved of his duties. $Me’s been fired."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$Me makes record time as he bobs and weaves in and out of traffic and around pedestrians. Med pack and resuscitation kit in tow, he makes it in time to save the day, and earns himself a body skill point for all the hard work."
+          },
+          "b_bad": {
+            "money": -500,
+            "text": "$Me makes record time for the first five blocks, but as he bobs and weaves to avoid a hefty woman eating a pastry, he smacks his resuscitation kit into a concrete trashcan and it shatters in a cacophony of plastic and wiring. Luckily, the kit’s handle seems to be intact! $Me is docked §500 for his negligence."
+          }
+        },
+        "choice_a": "Sidewalk",
+        "choice_b": "Go on Foot",
+        "prompt": "$Me’s on his way to an emergency, and the ambulance is stuck in an extremely congested area of SimCity surface roads. He’s got the sirens on, but there isn’t enough room for the cars to get out of his way. He could drive the ambulance on the sidewalk, or get out and hoof the 25 blocks carrying his med pack and resuscitation kit."
+      },
+      "vehicle_guid": "0x4D09B954",
+      "outfit_guid": "0x8CC8D510",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Nurse",
+      "description": "You've made it through med school, and secured your first job at SimCity General Hospital. This is a mentally as well as a physically demanding job. Work on your logic skill and your bedside manner to get those patient referrals.",
+      "pay": 476,
+      "start_hour": 7,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The sherpa turns out to be another ambassador visiting SimCity, and though $Me is still confused as to why the man had a llama with him, it turns out that the man was so impressed with his bedside manner that he's created a grant in $Me's name. Since the hospital certainly can't have a grant named after a nurse, the powers that be have promoted $Me to intern."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -1
+            },
+            "text": "The sherpa kicks and screams as $Me pokes and prods him, but $Me eventually becomes convinced that the sherpa is in good health. As $Me prepares to dismiss him with a clean bill of health, and a hefty hospital bill to go with it, a member of the surgical team taps $Me on the shoulder. $Me doesn’t really have an explanation as to why he’s allowed a llama in the hospital’s examination room, so the surgeon writes him up, and $Me loses one logic point."
+          },
+          "b_good": {
+            "money": 5000,
+            "text": "$Me's no veterinarian, but even he can tell that this llama is sick. He immediately calls the animal hospital and asks a nearby paramedic (famous for having once driven 25 blocks on nothing but sidewalks) to take the man and his llama there. A few hours later an envelope arrives addressed to $Me. It contains §5,000 and a simple note saying \"Thank you.\""
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "As $Me begins his thorough examination of what he believes to be one very sick llama, it occurs to him that SimCity General might not be the best place to treat animals. Almost immediately, this same thought occurs to a passerby who happens to be a senior research fellow: one call to his superiors and $Me's a Paramedic again. He's been demoted."
+          }
+        },
+        "choice_a": "Examine Sherpa",
+        "choice_b": "Examine Llama",
+        "prompt": "Another transient sherpa has wandered in through the hospital’s emergency entrance with a llama. Both the sherpa and the llama are screaming, and $Me is able to understand neither of them. $Me is the only one on duty right now. Should he examine the sherpa or the llama?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACC8EE11",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Intern",
+      "description": "There's an \"M.D.\" after your name, but it seems you spend more time doing paperwork and changing bandages than saving lives. Pay special care to develop your mechanical and logic skills; doctors must be multi-talented. The hours are steady, though, so you're earning more.",
+      "pay": 574,
+      "start_hour": 9,
+      "hours_per_day": 9,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "logic": 2,
+        "cleaning": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -216,
+        "fun": -72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me timidly raises his hand, and immediately all eyes are upon him. He clears his throat and begins the diatribe he’s been rehearsing in his head for the last twenty minutes. Doctors feverishly push through stacks of paper as he brings up study after study, and when he’s done, the chief of staff simply removes her glasses and says, \"You might be on to something there.\" Twenty minutes later, after much handshaking, $Me is promoted to Resident."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me timidly raises his hand, and immediately all eyes are upon him. He clears his throat and begins the diatribe he’s been rehearsing in his head for the last twenty minutes. Doctors feverishly push through stacks of paper, but the Chief of Staff removes her glasses and motions for quiet. She turns to $Me and informs him that medical debriefings are not a 'free-for-all.' Tears well up in his eyes and he excuses himself from the meeting hall. Embarrassed and crushed, $Me has lost 2 charisma points."
+          },
+          "b_good": {
+            "money": 5000,
+            "skills": {
+              "logic": 2
+            },
+            "text": "$Me waits until the meeting is over, then heads to the Chief of Staff’s office. He asks the administrative assistant seated at the posh mahogany desk if a short meeting with the Chief might be possible. After a short wait, $Me goes in and discusses the possible complications of the new technique. The Chief is impressed and awards him a research grant on the merits of his discovery. $Me earns §5,000 and two logic skill points."
+          },
+          "b_bad": {
+            "text": "$Me waits until the meeting is over, then heads to the Chief of Staff’s office. He asks the administrative assistant seated at the posh mahogany desk if a short meeting with the Chief might be possible. After an hour, $Me is informed that the Chief is a very busy woman, and doesn’t meet with interns, but that $Me should bring any hospital related concerns to his own supervisor. $Me relays his concerns to his supervisor. Not much later the supervisor announces she's just received a new grant for revealing flaws in the newest surgical technique."
+          }
+        },
+        "choice_a": "Speak Up",
+        "choice_b": "Try later",
+        "prompt": "$Me believes he's discovered a flaw in a cutting-edge surgery technique being outlined by the hospital's Chief of Staff. He's not sure if he should say something. Interns don't generally speak during medical debriefings, but he might not get another chance to speak on the subject. He could raise his hand, or attempt to meet with the Chief privately at a later date."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACC8EE11",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Resident",
+      "description": "You've been promoted to a night shift residency in the Emergency Room. This is an obviously stressful position, so make sure home is a comforting place. You'll need fun, rest, and proper meals, or you won't succeed. If you work on the proper diagnoses, care for those tough cases, and develop a good bedside manner, your promotion to General Practitioner will come quickly.",
+      "pay": 672,
+      "start_hour": 18,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "logic": 3,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -120,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 2
+            },
+            "text": "$Me escorts the whining lobbyist into an examination room and quickly bandages and splints her thumb. He prescribes some generic anti-inflammatories for the swelling and sends her on her way. It later turns out that not only is she a member of BABL, but that the woman is also a benefactor of the hospital. $Me’s name is later mentioned during a hospital board meeting, earning him 2 charisma skill points."
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "$Me moves to escort the whining lobbyist into an examination room, but a free-clinic patient stands up and begins yelling something about preferential treatment. The rest of the waiting patients join in and $Me quickly has a riot on his hands. He tries to calm the mob down, but they very quickly break into a chant of \"Free-clinic unfair! Pay your money elsewhere!\" The Bowler quickly abandons him, and $Me has no choice but to call security. $Me loses two charisma skill points."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "The Below Average Bowler is at first taken aback by $Me’s forthrightness, but she is nevertheless impressed. It turns out that she is a benefactor of SimCity General, and a major supporter of the hospital’s free-clinic. A quick word with the Chief of Staff, and the lobbyist has gotten $Me out of his contract with the hospital and secured him a position at a neighborhood clinic as a General Practitioner."
+          },
+          "b_bad": {
+            "money": -672,
+            "text": "The Below Average Bowler is at first taken aback, but soon becomes furious, spouting off lines about how she has personally financed SimCity General, and is the biggest supporter of the hospital’s free clinic. $Me tries to calm her down, but before he can get very far, a General Practitioner swoops in and takes the lobbyist into an examination room. $Me returns to treating the free-clinic patients, but as he goes to put on his coat he notices that his paycheck has gone missing from his coat pocket. $Me loses a day’s pay."
+          }
+        },
+        "choice_a": "Treat Bowler",
+        "choice_b": "Make a Point",
+        "prompt": "A member of the Below Average Bowler’s League has come in with a sprained thumb and is demanding immediate attention. There are a number of free-clinic patients waiting to be seen, but $Me’s also heard that the BABL is a powerful political force in SimCity. He could see the woman immediately, or make the point of informing her that other citizens are just as important as she is, and that she’ll need to wait her turn."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "General Practioner",
+      "description": "An altruistic streak has compelled you to join a Sim neighborhood clinic as a GP. The pay won't be high, but you'll help a lot of less fortunate Simcitizens through broken bones, pregnancies, and measles. You will be handling a lot yourself, but don't slack off on the skill-building—you may want a different job someday.",
+      "pay": 770,
+      "start_hour": 10,
+      "hours_per_day": 8,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "logic": 4,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -48,
+        "social_public": 120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10000,
+            "text": "Mrs. Crumpelbottom, the leader of the tour group, huffs and puffs, incensed by what she considers to be an injustice. She gathers her minions and marches them out of the clinic proclaiming that the group will never set foot in its hallowed halls again. The CFO of the clinic approaches $Me, calculator in hand, and informs him that he's just saved the clinic close to §20,000 a month in recurring, and needless, expenses. $Me is given a one time bonus of §10,000 as a thank-you from the members of the board."
+          },
+          "a_bad": {
+            "money": -770,
+            "text": "Mrs. Crumpelbottom, the leader of the motley crew, huffs and puffs, incensed by what she considers to be outrageous behavior on $Me’s part. The entire tour group storms out, and $Me is left worrying about the ramifications of his overt bluntness. An elderly picket line forms outside the clinic in silent protest and successfully deters any and all patients from entering the clinic. $Me sees no more patients for the rest of the day and therefore doesn’t see a paycheck either."
+          },
+          "b_good": {
+            "skills": {
+              "body": 1,
+              "charisma": 3
+            },
+            "text": "$Me spends the next hour checking in each of the senior citizens, and the few hours after that examining every single one of them. The first dozen or so are all given a clean bill of health, and after 4 hours $Me is unable to find anything wrong with any of them. The whole procedure has cost the clinic quite a bit of time and money, but the members of the tour group are quite appreciative, and $Me receives 3 charisma skill points reflecting his new standing in the community, and a body skill point for all his hard work."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -2
+            },
+            "text": "All in all, the entire process of checking in and examining the dozens of complaining senior citizens takes just over 4 hours, and not one of them shows any sign of illness. The entire fiasco has been a waste of time, and to make matters worse, as $Me walks down the corridor toward the doctor’s lounge, he is informed by the clinic’s CFO that each member of the tour group refused to sign his or her bill on the grounds that $Me had forced each and every one of them to submit to his examinations. $Me loses 2 charisma skill points."
+          }
+        },
+        "choice_a": "Turn Away",
+        "choice_b": "Check In",
+        "prompt": "One of the regular senior citizen tour groups from Old Town is taking a tour through the clinic, but their numbers seemed to have dwindled. As $Me walks over to the group almost half of them proclaim to be ill and that they need to lie down. $Me examines one of them, a woman with blue hair, but is unable to find anything wrong. Should he turn them away as hypochondriacs, or start filling in the paperwork to check them all in?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Specialist",
+      "description": "Congratulations. You've \"hung up your shingle\", gaining a traditional work schedule and golf game occasionally. Now you have more time to maintain a happy home and maybe a happy family. Keep making friends outside the home and building up your skills, if higher levels in this career track seem appealing.",
+      "pay": 875,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 7,
+        "logic": 5,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": -24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$Me sits down to a lavish all-expenses paid, 3 course meal at Hedman’s Hideaway, the premier business luncheon restaurant. After some idle chit chat, the topic of conversation turns to $Me coming to work for the corporate HMO. Their offer is too good to refuse: a corner office, better pay, and better hours. $Me takes the promotion, but because of the restrictions the HMO places on their doctors, he loses one creativity skill point."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -2
+            },
+            "text": "Once inside the restaurant, $Me immediately realizes that he’s made a big mistake even by accepting the meeting with the HMO’s corporate officers. He turns around and walks right out of the restaurant, hoping that word doesn’t get out about his interest in defecting from SimCity General. He’s so distraught that as he steps off the curb he loses his balance and goes head over heals into the gutter, losing 2 body skill points."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1,
+              "logic": 1
+            },
+            "text": "Not trusting the corporate HMO’s intentions, $Me walks into the office of his hospital’s Chief of Staff and explains his situation. He makes it clear that the offer from the HMO is tempting and that he’s worried about other doctors being lured away. The Chief is impressed by his commitment to the hospital, and $Me receives one logic and one charisma skill point."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -2,
+              "logic": -2
+            },
+            "text": "Not trusting the corporate HMO’s intentions, $Me walks into the office of his hospital’s Chief of Staff and explains his situation. The Chief listens to all that he has to say and then informs him of her disappointment in his lack of drive, and further, that SHE was the one who set up the meeting in the first place. It turns out that the Chief had wanted to promote $Me herself, but didn’t have a position available to promote him into, so had looked elsewhere on his behalf. $Me loses 2 logic and 2 charisma skill points."
+          }
+        },
+        "choice_a": "Attend Meeting",
+        "choice_b": "Inform Chief",
+        "prompt": "Members of a corporate HMO have set up a lunch meeting today with $Me to discuss the possibility of his coming to work for them as a surgeon. The job would be a big promotion for $Me, but with the changeover might come a loss of standing in the medical community. $Me could attend the meeting, or inform his Chief of Staff that HMO officials are trying to poach doctors away from SimCity General."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Surgeon",
+      "description": "One of the elite, with an income advance to go with it. The job demands a rested, calm individual, so watch your emotional levels, eat right, and get plenty of sleep. And, you'll need home study time, especially in logic, to keep left brain skills sharp in the operating room.",
+      "pay": 980,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 9,
+        "logic": 7,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 2,
+              "logic": 2
+            },
+            "text": "$Me buckles down, concentrating on finishing the appendectomy and closing his patient up in a safe but timely manner. The surgery goes through without a hitch, another job well done. And as $Me heads off to the cafeteria for a burger, he earns 2 logic and 2 body skill points for dealing with the pressure under fire."
+          },
+          "a_bad": {
+            "money": -5,
+            "text": "$Me buckles down, concentrating on finishing the appendectomy and closing his patient up in a safe but timely manner. The operation seems to have gone well, until the assisting nurse informs $Me as he’s tying the last stitch that there is a pair of clamps unaccounted for. A wash of nausea overwhelms him, and $Me is forced to hand the surgery over to the Resident assisting him. A report of his error is sent to the hospital’s medical malpractice insurer, and $Me is charged §5,000 for the upgrade in his insurance costs."
+          },
+          "b_bad": {
+            "job_level": -8,
+            "text": "Before $Me fades any further he tells the accompanying resident to finish up for him. The resident is clearly worried, but $Me decides he has no choice and can’t risk proceeding with the operation himself. $Me heads to the cafeteria for a cup of coffee and some French fries. In the meantime, the resident finishes the operation, but a follow up X-ray reveals that the resident has neglected to remove a scalpel, two sponges, and what appears to be a stick of chewing gum, from the patient’s lower thorax cavity. In order to avoid a monumental lawsuit, $Me is asked to resign from the hospital. $Me has been fired."
+          },
+          "b_good": {
+            "text": "Before $Me fades any further he tells the accompanying resident to finish up for him. The young doctor doesn’t skip a beat and deftly maneuvers himself into place to finish the surgery. $Me walks into the scrub room with a strange premonition of the young eager doctor stepping up to take his place in more ways than one, but he quickly forgets about it as he heads to the cafeteria to pick up a hamburger."
+          }
+        },
+        "choice_a": "Finish  Quickly",
+        "choice_b": "Hand Off",
+        "prompt": "During an emergency appendectomy, $Me begins to feel slightly faint. He’s been in surgery all day and has neglected to eat anything. The procedure is almost finished, but the final steps require a great deal of concentration, and there aren’t any other surgeons available. He could finish the surgery quickly, or hand the procedure off to the resident assisting him."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x8CCFA223",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Medical Researcher",
+      "description": "You created a new vaccination serum in SimCity's most advanced research clinic. You've now joined the ranks of the highest paid researchers in the world. If you decide to go for the top bucks, continue the skill building path up to Chief of Hospital Staff, where you get a cut of the profits.",
+      "pay": 1356,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 9,
+        "logic": 8,
+        "cleaning": 9
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 72,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 24,
+        "social_public": -24,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "text": "Being a doctor, $Me knows how dangerous stress can be, especially stress that can result from long hours spent working on unreasonable deadlines. So he painstakingly reads the medical fine print in the brochure, noticing that Mixzomyatrobride has already been approved by 4 out of 5 medical chatroom moderators, and begins prescribing it immediately. Within the hour, a courier arrives with a check for $Me from Widly & Duper Pharmaceuticals for $25,764—his share of the company's projected profits based solely on $Me's involvement."
+          },
+          "a_bad": {
+            "money": -20,
+            "job_level": -9,
+            "text": "$Me doesn’t see anything wrong with prescribing a perfectly safe medication and taking a little \"financial incentive\" for himself. After all, what could happen? He begins writing prescriptions and prescribes Mixzomyatrobride to a young computer engineer who is stressed because she hasn’t been allowed to take her paid time off between projects. $Me hands her a free sample packet of the drug, and she eagerly swallows the two pinkish capsules. She thanks $Me for his time, turns, and collapses, lifeless, on the floor. By the end of the day, $Me has been fired and forced to settle out of court for §20,000."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 2,
+              "logic": 2
+            },
+            "text": "$Me opens up one of his many research tomes and fires up his brand new Moneywell desktop computer, and within seconds locates a wealth of information on the drug Mixzomyatrobride and its maker, Widly & Duper Pharmaceuticals. It turns out that Mixzomyatrobride was originally marketed as a cure for dandruff, but has since gone through nine marketing iterations as the cure for such various ailments as foot odor and nearsightedness. $Me types up his findings and publishes them immediately to a popular medical chatroom. $Me earns 2 logic and 2 charisma skill points for his findings."
+          },
+          "b_bad": {
+            "skills": {
+              "cleaning": -2
+            },
+            "text": "$Me searches through volume after volume of medical research tomes, but is unable to find anything on the drug Mixzomyatrobride. Frustrated by this he goes to the doctor’s lounge to ask the advice of some colleagues and grab a cup of coffee. In his frustration he spills the coffee grounds, knocks over a jug of milk, and burns his hand on the coffee pot, losing 2 cleaning skill points and his chance to cash in on the big-time pharmaceutical cash."
+          }
+        },
+        "choice_a": "Prescribe",
+        "choice_b": "Research",
+        "prompt": "A crate of pharmaceutical marketing baubles all bearing the name Mixzomyatrobride arrives on $Me’s desk along with a hefty box of sample Mixzomyatrobride pill packets. The accompanying literature describes the drug as the only known cure for stress. The brochure also assures a hefty financial incentive for any doctors who agree to begin prescribing the new medication immediately. $Me’s unsure as to whether he should begin prescribing the drug, or spend his valuable time researching it, possibly missing his chance at the financial incentive."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x8CCFA223",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu"
+      ]
+    },
+    {
+      "title": "Chief of Staff",
+      "description": "You are one of the most respected physicians in SimCity. You spend office hours at the hospital. You are now a part owner and are making large profits keeping your fellow Sims in good health.",
+      "pay": 1488,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 9,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 9,
+        "logic": 10,
+        "cleaning": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 192,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 80,
+            "text": "$Me has the intern dismissed with the admonishment that the Chief of Staff doesn't have time to meet with every hospital intern trying to make a good impression with the boss, re-establishing the firm but fair chain of command of SimCity General. And luckily, one of hospital residents finds an error in the proposed thoracotomy procedure before it's put into practice—$Me is at the top of his game, and the top of the medical ladder. The board awards him a bonus package worth $80,000."
+          },
+          "a_bad": {
+            "money": -40,
+            "text": "$Me has the intern dismissed with the admonishment that the Chief of Staff doesn't have time to meet with every hospital intern. By the end of the day, the first experimental thoracotomy operation has begun, but it doesn't go well. Due to complications arising from what the lawyers will later deem as \"lack of forethought\" the patient does not recover. The board decides that it is only right that $Me take the fall. After a public statement disavowing all knowledge of $Me's plans with the technique, $Me is fired and ordered to pay $40,000 for \"the irreparable damage he's caused.\""
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 3
+            },
+            "text": "After a twenty-minute phone call to a corporate officer about one of his general practitioners, $Me informs his administrative assistant that he’s ready to see the intern from the 3rd floor. The intern quickly outlines an apparent flaw in the hospital’s new thoracotomy technique, and $Me is stunned to see that the intern is right. $Me promotes the intern, removes the procedure’s implementation plan, and takes the rest of the day to study up on his turkey basting techniques, thusly receiving 3 cooking skill points."
+          },
+          "b_bad": {
+            "money": -50,
+            "skills": {
+              "charisma": -3
+            },
+            "text": "$Me meets with the intern, who immediately outlines an obvious flaw in the hospital’s ‘cutting-edge’ thoracotomy technique, but the tone of the conversation changes as the intern makes it clear that it will take more than a promotion to keep this information from being leaked to the members of the board; about $50,000 more to be exact. $Me sees no other way to keep his job other than to promote the intern, hand over the money, and lose 3 charisma skill points in the process."
+          }
+        },
+        "choice_a": "Send Away",
+        "choice_b": "Meet Intern",
+        "prompt": "$Me’s administrative assistant informs him over his mahogany-paneled desktop intercom that there seems to be an intern from the hospital’s 3rd floor waiting to speak with him about a presentation $Me gave yesterday in which he described the hospital’s new thoracotomy technique. Should $Me have his admin send the intern away with a stern admonishment, or allow the intern a short meeting?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

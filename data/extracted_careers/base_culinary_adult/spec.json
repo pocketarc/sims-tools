@@ -1,0 +1,627 @@
+{
+  "name": "Culinary",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xEC9EBD5F",
+  "career_reward_guid": "0x8C4D2997",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Dish Washer",
+      "description": "You have to start somewhere, and in the restaurant industry, it's right at the bottom.  But if you analyze the dirty dishes carefully, you'll learn EXACTLY what people like and don't like.  Wash . . . and learn.",
+      "pay": 126,
+      "start_hour": 14,
+      "hours_per_day": 8,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -72,
+        "hygiene": -240,
+        "bladder": -120,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "$Me doesn't feel confident enough to help prepare food, and besides—that last stack of plates really stinks! As he's finishing his last scrubbing, Lefromage frantically appears—the \"critic\" has revealed himself to be a county health inspector! $Me frantically disposes of the wandering roaches and cleans up the rest of the mess in the sink before giving him a tour of the kitchen. If he had left that mess lying around, they might have shut down the restaurant! $Me's grateful manager decides to give him a §150 bonus in his next paycheck as thanks for his sparkling performance."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Lefromage is very upset at $Me's refusal. \"Ze insolence!\" he cries. Visibly flustered, Lefromage does his best to finish the meal satisfactorily, but somehow the lobster in pickle sauce doesn't seem quite right. In the end, the critic is quite displeased with the lackluster food and promises to write an unfavorable review. He is true to his word: a few days after the scathing review, the restaurant shuts down, taking $Me's job along with it. Zut alors!\r"
+          },
+          "b_good": {
+            "skills": {
+              "cooking": 2
+            },
+            "text": "$Me agrees to help cook, and Lefromage issues a few preparation instructions before going out to take the critic's order. Mercifully, he chooses a deliciously simple dish—in fact, $Me has disposed of the leftovers of this dish so many times that he could make it in his sleep! (A few scallions here, some orange peel there...) The critic is delighted! After securing the rave review, Lefromage offers $Me private cooking lessons as his thanks for a job well done, netting $Me 2 cooking points from the expert tutelage."
+          },
+          "b_bad": {
+            "money": -126,
+            "text": "When the order comes in, chaos ensues—and $Me's peanut butter sandwich skills don't help him in the slightest. $Me absent-mindedly sets his dishrag down on the cook stove and starts a fire that consumes most of the dish intended for the critic! A few overcooked escargots later, the critic leaves several shades of red darker than the tomatoes that survived the fire. Lefromage, furious at being misled about $Me's cooking expertise, docks him a full day's pay for the embarrassing incident.\r"
+          }
+        },
+        "choice_a": "Keep cleaning",
+        "choice_b": "Fire up the burners!",
+        "prompt": "It's another dreary night, and $Me is up to his elbows in slimy dishwater with an embarrassing case of dishpan hands. He has one last bit of cleanup to do for the night when the head chef, Lefromage, runs frantically into the kitchen, arms flailing about like a dying lobster. \"Mon Dieu! A critic has come, and ze staff has gone home for ze night! Can you help cook?\" Can $Me trust himself not to set the kitchen on fire, or should he stick to the dishpan hands?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Drive Through Clerk",
+      "description": "Out of the frying pan and into the fire!  You don't have to clean anymore, but dealing with hungry commuters and teen pranks will either make you or break you.  Don't forget to smile!",
+      "pay": 168,
+      "start_hour": 17,
+      "hours_per_day": 4,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -240,
+        "bladder": -96,
+        "energy": -192,
+        "fun": -24,
+        "social_public": 24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 150,
+            "text": "Although he's sorely tempted, $Me's never been one for pranks—especially when they might cost him a job. Even though it will probably come out of his salary, he fills the order and hands it off to Mimi. Much to $Me's surprise, Mimi winks at him and hands him 200 Simoleons. \"Keep the change, cutie.\" The car speeds away, and $Me can't help but smile at this profitable turn of events. (Did she call him a cutie?) $Me pockets §150."
+          },
+          "a_bad": {
+            "money": -100,
+            "text": "$Me dutifully fills the order to the letter, grumbling under his breath the entire time. He reluctantly hands the greasy bags of burgers over to Mimi's crew, and they shove a few bills into his hand before speeding off. Relieved, $Me sets the money down and takes a deep breath. He didn't think they'd really pay! It's not until they're long gone that $Me looks down and realizes that they've given him FAKE money. Looks like that §100 order is coming out of $Me's pocket!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Tired of taking flack from ungrateful customers, $Me decides to take matters into his own hands. With a mischievous grin, he discreetly fills several fast food bags with empty cartons. For the top of the bags, $Me grabs some of the oldest food they've got left in the kitchen. As expected, Mimi's crew snatches the bags and speeds off without paying—or checking their orders. Oddly enough, they stopped showing up—to the delight of the entire staff. $Me's creative problem solving tactics earn him 1 Creativity point."
+          },
+          "b_bad": {
+            "job_level": -2,
+            "text": "Tired of taking flack from ungrateful customers, $Me decides to take matters into his own hands. He fills the bags with crumpled paper, adding a few containers of French fries on top to make things seem realistic. What he didn't expect was a hungry Mimi handing him a wad of Simoleons, then rifling through the bag for her burger. \"Hey! You tried to stiff us!\" she cries after realizing what's happened. \"I'm gonna tell my DAD!\" The wealthy Landgrabbs file a complaint against $Me, who is quickly fired."
+          }
+        },
+        "choice_a": "Fries with that?",
+        "choice_b": "Teach them a lesson!",
+        "prompt": "It's late, and $Me is working the drive-through all by his lonesome—lots of responsibility for little pay. Suddenly, the otherwise quiet night is ruined when local rich kid Mimi Landgrabb and some of her hoodlum friends pull up. ($Me recognizes them by the indecent language coming through the tinny speaker.) From what he's heard from other employees, $Me is pretty sure they're going to drive off without paying. Should he just fill the order, or should he treat them to a bit of their own medicine?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB61B",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Fast Food Shift Manager",
+      "description": "Joy of joys . . . instead of fixing food you now have to fix problems: tangled register tape, clogged soda drink dispensers, and squabbling underpaid employees. Be creative about your problem solving or you'll be stuck picking taco toppings out of your hair for a long, long time. ",
+      "pay": 182,
+      "start_hour": 17,
+      "hours_per_day": 5,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": 72,
+        "hygiene": -192,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Who needs burgers anyway? While his staff out front is explaining the situation, $Me makes an emergency run and begins preparing some of his ultra-secret-recipe VeggieMight burgers. The ravenous hordes of customers are so hungry that they'll try anything—but once they've tried his \"burgers\", they just can't get enough! When $Me's manager Jennie arrives and sees the hundreds of happy customers, it's clear to her that $Me's true calling is in the kitchen. Jennie pulls $Me aside and helps him get a job as a host at a real sit-down dining establishment."
+          },
+          "a_bad": {
+            "money": -500,
+            "text": "$Me sees the throngs of customers and knows that there's profit to be had. He instructs his staff to deep-fry the hamburger patties instead of sending them through the Uberburger. Unfortunately, this backfires and breaks the French fry fryers as well. Now the entire kitchen is filled with acrid smoke and an undeniable stench. The customers back out of the restaurant in horror, and the incompetence of the staff makes the local news. $Me's furious boss docks §500 for the repair of BOTH machines from $Me's  modest paycheck."
+          },
+          "b_good": {
+            "money": 300,
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me tries pressing all of the Uberburger's buttons like a three-year-old in a spaceship, but that doesn't seem to help. In his frustration, $Me remembers overhearing the repairman talking about the Uberburger's powerful air intake. Apparently it has a tendency to suck up kitchen utensils like a vacuum! Making sure to shut things down first, $Me unscrews the back plate and discovers an Ultra Mega Super-sized milkshake cup embedded in the main conveyor. He carefully extracts the cup and brings the Uberburger roaring back to life. $Me gains one Logic point and a modest bonus for his cost-saving heroics."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "skills": {
+              "logic": -1
+            },
+            "text": "Eager to be a hero, $Me digs up a greasy screwdriver and rolls up his sleeves. \"It's probably just a patty jammed somewhere,\" he thinks to himself.  Recklessly, $Me unscrews a panel despite the large \"Caution\" display on the front. As soon as the panel is removed, a small piece of machinery springs out and bounces around the kitchen, eventually hitting the fry cook in the head and injuring him before falling into the fryer. $Me's irresponsible disregard for safety precautions costs him a demotion to Drive Through Clerk and a Logic skill point."
+          }
+        },
+        "choice_a": "Who needs burgers?",
+        "choice_b": "Roll up those sleeves!",
+        "prompt": "The movie theatre down the street just let out and $Me's restaurant is PACKED. (One might think they'd be full after those absurdly sized movie drinks, but no such luck.) He's barking orders left and right when suddenly the unthinkable happens: the Uberburger 3000 breaks down in an entirely ungraceful puff of smoke. Now the restaurant smells like charcoal and there isn't a burger in sight. Should he try to keep going without the Uberburger, or take the repair into his own hands?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xACCFB61B",
+      "work_days": [
+        "mon",
+        "tue",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Host",
+      "description": "If you never see another burger again, it'll be too soon. Now you're out of the kitchen, seating people and managing tables in a restaurant where people expect REAL food for the prices they're paying. Keep your eyes open and your smile painted on as you start learning about the industry—it's a dog-eat-food world out there, and you'll want to be well-prepared. ",
+      "title_female": "Hostess",
+      "pay": 242,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 2,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 72,
+        "social_public": 120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 400,
+            "text": "Grimacing, $Me approaches the table of friendly looking folks and hopes that he doesn't offend them. It turns out that they're new to the area and don't know where to find a good hotel room. Coincidentally, $Me's cousin happens to work at a nearby hotel, so he provides them with a phone number and a very nice referral rate. Delighted, the group makes to leave, and they hand $Me a VERY generous tip on their way out.  $Me promptly seats the surprisingly grateful teenage group, and by the end of the night he finds himself with a record §400 in tips and some very satisfied customers. \r"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me walks over to the elderly party and tries to explain the situation to them. But it's been a long day, and $Me's not watching his tone of voice as much as he should. The patrons take offense, pointing out that they spent quite a good deal of money and are now enjoying their unlimited refills of coffee. They call over $Me's boss, and $Me is chided for being so inconsiderate of \"some of our best customers!\" At the end of the night, $Me's boss approaches him and tells him that he's really not ready for hosting after all. $Me is demoted to Fast Food Manager. \r"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me decides it's just not going to be feasible to seat that huge group together, and he grudgingly walks over to talk to them. As an alternative, $Me offers two smaller tables and some free appetizers [courtesy of his stock of \"emergency\" freebies from the manager]. As it turns out, the group is surprisingly willing to accept smaller tables. Apparently all of the other restaurants in the area turned them away just because they looked like trouble! The teens have a great time, give a nice tip, and one of them sends a compliment to $Me's manager. His calm decision-making earns him a promotion to the wait staff, where his mettle under fire will come in very handy indeed.\r"
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -2
+            },
+            "text": "$Me walks over to the teens and explains that they're very busy tonight, and that they probably won't have room for the whole group. \"Well, what's all that space over there?\" one asks, pointing at the area near the elderly couple. At a loss for a response, $Me again asks them to leave, and the group becomes irate. Someone asks to speak to a manager. $Me reluctantly fetches his boss, who quickly diffuses the situation by splitting the group up into two smaller groups and plying them with a few free appetizers. $Me loses 2 Creativity points for failing to find a better solution to the problem.\r"
+          }
+        },
+        "choice_a": "The Grandparents",
+        "choice_b": "Those Darn Kids",
+        "prompt": "It's every restaurant's worst nightmare: the party of 25 teenagers with no reservations. They showed up on the doorstep with no warning, and they're getting rambunctious while they're waiting for a table. At this point, they're starting to annoy the other guests. $Me could tell them that there's no room and hope they don't make a scene, or he could make room for them by asking that last elderly group he's waiting on to leave. (They haven't ordered anything in 40 minutes!) Who gets the boot?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACD4EEE6",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Waiter",
+      "description": "If you thought hosting was bad, just try waiting tables. THIS is a promotion? You'd better believe it! Be prepared to think on your feet to outwit and impress your often-crafty customers in pursuit of the Almighty Tip—all while wearing a snazzy uniform and those ubiquitous Pieces of Flair.",
+      "title_female": "Waitress",
+      "pay": 308,
+      "start_hour": 14,
+      "hours_per_day": 5,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 2,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -216,
+        "fun": 144,
+        "social_public": 168,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me's a little infatuated with Paula—although he's never admitted it to anyone—so he's glad to run out into the night for her. There's no line at the beverage shop, so he's in and out and is back at the restaurant within 15 minutes. Paula can immediately tell the difference—she winks at $Me through her amazingly black hair. At the end of the evening, Paula stops to chat with $Me a bit, and when she discovers that he's trying to break into cooking, she generously offers to set him up at one of her new restaurants in the city. $Me is promoted to Prep Cook!"
+          },
+          "a_bad": {
+            "money": -300,
+            "text": "Hoping to score a monster tip, $Me hands off his other tables to a fellow waiter and runs out into the night. The beverage shop is extremely busy, and he has to wait longer than he'd like for his purchase. As soon as he has the bags in-hand, he speeds off without double-checking the order—not realizing that he inadvertently asked for the wrong brand! Once at the restaurant, $Me decides to try and serve the wrong water rather than admit the error. Paula, however, can detect the difference easily, and is furious that $Me tried a bait-and-switch. She refuses to pay for the water or leave a tip, and $Me finds himself out 300 Simoleons.\r"
+          },
+          "b_good": {
+            "money": 500,
+            "text": "$Me's coworker offers him a bit of free advice in the kitchen: \"Vapour? I've had that stuff. Tastes just like tap water with a little apple juice, if you ask me.\" They look at each other, then run off to the pantry to return with a bottle of apple juice. $Me pours a few glasses straight from the tap and tops each off with a bit of juice before bringing it out to Paula. He holds his breath as Paula takes a sip - and wonder of wonders, she falls for it! She tosses her hair coquettishly and thanks $Me for making that special trip for her. Once the 30-person entourage leaves, $Me finds that Paula has left him an autographed napkin - and a positively astronomical tip of 500 Simoleons!\r"
+          },
+          "b_bad": {
+            "job_level": -5,
+            "text": "$Me has too many other things to worry about to pander to Paula's unreasonable demands. Once he's dealt with his other tables, he pours tap water into fancy glasses with a twist of lemon juice, and brings it out ceremoniously for the VIPs. Paula picks up her glass, takes a sip... and does a spit-take, drenching everyone at her table. Turning red, Paula sputters, \"Are there lemons in this water? I'm ALLERGIC to lemons!\" As Paula begins to wheeze, her entourage quickly departs to follow their leader to the hospital, leaving chaos and an unpaid bill in their wake. Mortified, $Me's boss fires him on the spot.\r"
+          }
+        },
+        "choice_a": "Play Fetch",
+        "choice_b": "Try Tap",
+        "prompt": "That gaggle of lovestruck men outside can only mean one thing—sexy screen siren Paula Plumbbob has arrived at $Me's restaurant! $Me has been granted the dubious honor of serving Paula, and she's sure keeping his hands full. She's currently demanding an expensive brand of water - \"Vapour\" -  that's only sold at one place in all of SimCity. Since the cooks are busy, it's up to $Me to retrieve it. Should he make the run and give up his tips at the other tables he's working, or should he secretly substitute tap water for Paula's fancy water?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACD4EEE6",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Prep Cook",
+      "description": "You've memorized everything on the menu and managed to work your way into a position as a Prep Cook. It's not glamorous, but it's real kitchen work—and you look stylin' in that big white hat! Get comfortable with the slicing, dicing, and julienne fries—you're not going to get any farther in this industry if you don't know your basic cooking inside and out.",
+      "pay": 469,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "cooking": 3,
+        "creativity": 2,
+        "logic": 3
+      },
+      "motives": {
+        "thirst": -168,
+        "comfort": -120,
+        "hygiene": -216,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 72,
+        "social_public": -24,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 2000,
+            "skills": {
+              "cooking": 1
+            },
+            "text": "Since he's only served his Italian Wedding soup at bar mitzvahs and graduation parties, $Me decides to correct this ironic state of affairs. When the wedding party arrives, $Me notices that the family is Italian, and briefly fears that his creation wasn't good enough for their tastes. He wrings his dishtowel as he peeks out from behind a pillar, waiting to see their reaction - and it's an absolute success. \"Buonissima!\" bellows the bride's father, and he insists upon meeting the chef responsible for the soup. $Me is greatly praised, and the patriarch informs him that he will insist upon $Me's services for all of his company's gatherings. Overjoyed at the new business, $Me's employers give him a tidy cut of the profits from the new bookings: he gains §2000 and 1 Cooking point for his scrumptious creation.\r"
+          },
+          "a_bad": {
+            "money": -1000,
+            "text": "Opting for the safer option, $Me decides that he'd rather go with the Italian Wedding soup. Creative, no, but it's tradition. He prepares the soup conscientiously, and is so proud of how it turns out that he insists on bringing it out personally to serve the guests. As he's bringing out the oversized, steaming pot, $Me sees the bride - and realizes that it is none other than his high school sweetheart! Distracted, $Me accidentally tips over the awkward pot - and the almost-boiling soup rushes over the dessert table next to him, instantly turning all 500 coconut swans into unappetizing white mush. Mortified and ashamed, $Me runs out of the hall. His boss doesn't fire him, but $Me agrees to pay §1000 in refunds to the clients for his carelessness.\r"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Italian Wedding is so. . .obvious! $Me would much rather surprise his boss with a little bit of creativity. He manages to procure some choice seafood and sets out to create a culinary symphony. Before he can begin, however, he is interrupted by a desperate wedding planner. \"Do any of you know how to make sushi? I totally goofed and my clients are furious!\" Now, $Me's been known to roll a mean Godzilla Roll in his day, so with a small amount of trepidation he agrees to give it a try. He grabs the seafood he gathered and sets up in the main hall, preparing sushi on request. $Me's services are a huge hit, and there's such a demand that he makes an impression on one of the guests, who also happens to be opening a Japanese fusion restaurant in the months ahead. The businessman offers $Me a promotion to Sous Chef at his new establishment, and he gladly accepts!\r"
+          },
+          "b_bad": {
+            "job_level": -6,
+            "skills": {
+              "cooking": -1
+            },
+            "text": "Cajun cooking holds a special place in $Me's heart, so he decides to favor his own taste and whip up a large batch of fresh Louisiana Gumbo. He throws in everything but the kitchen sink: there's more aquatic life in that soup than the average aquarium! But $Me is so busy with preparations that he doesn't remember the problems that local seafood restaurants in the area are having with sick patrons. When the gumbo is unveiled to the hungry throngs at the wedding, they greedily consume it - and it's only a short while before the groom gets sick on the bride's shoes during their first dance. It's a full-blown disaster, and several guests are sent to the hospital. $Me ends up taking the fall for his grievous gumbo, losing his job and a cooking point to boot.\r"
+          }
+        },
+        "choice_a": "Italian Wedding",
+        "choice_b": "Louisiana Gumbo",
+        "prompt": "A local society dame has contracted with $Me's restaurant to cater her daughter's wedding to a local wealthy businessman. This overly extravagant affair promptly causes headaches for the entire staff: the demands range from the silly (500 miniature swans made entirely of coconut paste) to the impossible (\"Can you get powder blue lettuce greens for the salads?\"). The sous chef is so busy taking care of these demands that he leaves the decision about the soup (\"surprise us!\") entirely up to $Me. Should he make Italian wedding soup or the less traditional Louisiana Gumbo? "
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CDB4D89",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Sous Chef",
+      "description": "It's ironic that the more accomplished you become, the less you actually touch the food. As Sous Chef you're spending most of your time as a manager and cheerleader for your kitchen staff. If you want to keep moving up, you'll have to prove you've got the eccentric creativity needed to create novel dishes. Bon appetit!",
+      "pay": 812,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "cooking": 4,
+        "creativity": 4,
+        "logic": 4
+      },
+      "motives": {
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -72,
+        "energy": -144,
+        "fun": 96,
+        "social_public": 72,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 10,
+            "text": "Refusing to \"sell out\" to the day's latest dieting crazes, $Me compiles a cookbook with some of his favorite Asian-inspired recipes, just hoping to break even writing about his passion. He pours his heart and soul into that book, weaving anecdotes and stories he's collected throughout the book to give it more character. Serendipitously, just a week before his book's release, scientific studies are published that show that Asian cooking can improve health and help Sims lose weight. The public buys up $Me's thoughtfully crafted tome in droves, and the work is a smashing success. $Me nets a cool 10,000 simoleons from his first royalty check."
+          },
+          "a_bad": {
+            "money": -5,
+            "job_level": -1,
+            "text": "$Me refuses to sink to the level of those \"diet\" cookbooks that make a travesty of REAL cooking. He uses his book as a sort of pulpit, where he preaches taste over calories, quality over quick preparation. And it would have been wildly successful, too—except for the fact that $Me accidentally disclosed several of his restaurant's \"secret\" recipes in the rush to get the book out. His employers sue him and win, forcing his publishers to remove the book from the shelves. Now seen as untrustworthy, $Me will have to rebuild trust before being placed in a position of power again. $Me loses §5000 in legal fees and is demoted to Prep Cook.\r"
+          },
+          "b_good": {
+            "money": 3,
+            "skills": {
+              "creativity": 2
+            },
+            "text": "$Me is too fond of his personal recipes to give them up, so he instead tries his hand at new recipes in the no-fuss no-fat category of cookbooks that sells so well nowadays. He ends up needing to take some time off to experiment, and has to dip into his savings to get by for awhile. During his time off, he discovers an inventive side to his cooking that never existed before. He works from dawn till dusk in his kitchen, and each day sleeps a satisfied and contented sleep. Excited and inspired, $Me completes a cookbook that displays a daring variety of tastes and cooking styles. The book is a modest success, but $Me's creative growth during his brief vacation has been substantial. $Me gains 3000 Simoleons and 2 Creativity points.\r"
+          },
+          "b_bad": {
+            "skills": {
+              "cooking": -1
+            },
+            "text": "Preferring an easier road to success—and lacking the time to think of a creative angle—$Me opts for the simple choice and begins to work on his magnum opus, \"No-Cal Cooking.\" Unfortunately, ramen noodles fail to excite the public no matter how they're portrayed. Meanwhile, a competing cookbook preaches a return to rich cooking and refined tastes, and it's selling like hotcakes. Who would have thought that Sims wanted things to taste good? Luckily, $Me breaks even on the endeavour financially. Unfortunately, all the time he spent promoting the book causes his cooking skills to atrophy, and he loses 1 Cooking point.\r"
+          }
+        },
+        "choice_a": "Eastern Eats",
+        "choice_b": "No-Cal Cooking",
+        "prompt": "As $Me grows more skilled in his work, he also begins to host dinner parties that gain him respect amongst his friends. One such friend, who dabbles in publishing, suggests that $Me publish a cookbook to get his name out there, going so far as to offer a nice contract. Now all that $Me has to decide is what type of recipes to feature. He could concentrate on Asian dishes, a particular passion of his, or he could try and shoot for the growing low-carb low-sodium low-substance cookbook market. Which book should he write?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CDB4D89",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Executive Chef",
+      "description": "Finally recognized for your creative gifts, you've been given control of your restaurant's menu in order to create completely new and exciting dishes. It's a dream come true—but you're already dreaming of more. Keep challenging yourself as you work towards a new prize: a franchise of your own!",
+      "pay": 1208,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "cooking": 5,
+        "creativity": 5,
+        "logic": 6
+      },
+      "motives": {
+        "thirst": -144,
+        "comfort": -48,
+        "hygiene": -96,
+        "bladder": -144,
+        "energy": -120,
+        "fun": 168,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 20,
+            "text": "$Me's had a soft spot for sporks ever since those cafeteria lunches in elementary school, so the choice for him is a no-brainer. He begins to have second thoughts during the taping of the infomercial—\"You mean I can eat soup AND meat with the SAME utensil? That's AMAZING!\"—but he crosses his fingers and hopes for the best. As it turns out, $Me's winning smile and soothing voice are all the public needs to get hooked on sporks. Sporks of Steel are replacing spoons and forks at a respectable pace! While the media may poke fun at his little empire, $Me is very happy to reign as King of Sporks, and he manages to amass §20,000 for his successful endorsement.\r"
+          },
+          "a_bad": {
+            "job_level": -8,
+            "text": "When $Me reads the Sporks of Steel prospectus, one can almost hear the gears spinning in his head. This product is sure to be a winner! Enthused and excited, $Me throws himself wholly behind his endorsement, skipping work to make media appearances and to recuperate from his grueling infomercial shooting schedule. But everything comes crashing down when Sim Consumer magazine runs an exposé on the Sporks of Steel, revealing their propensity for breaking in the dishwasher. $Me is lucky to break even after this endeavor, but he returns to work only to find that he's been unceremoniously replaced. $Me is fired!\r"
+          },
+          "b_good": {
+            "money": 50,
+            "text": "During his deliberations, $Me remembers that he once had a traumatic experience with a spork, and thus decides in favor of the revolutionary Blend 'n' Send. At first, sales are lukewarm . . . until $Me has a TRULY inspired idea. \"If you act now, we'll throw in a free cheese grater!\" This \"amazingly stupendous\" extra value excites the public, and suddenly the Blend 'n' Send is selling out nationwide! The product line soon expands to include such technological marvels as the \"CompuCooker\" and the \"TeleToaster.\"  The Blend 'n' Send product line nets $Me a surprisingly bountiful §50,000 in pure profit.\r"
+          },
+          "b_bad": {
+            "money": -20,
+            "skills": {
+              "logic": -2
+            },
+            "text": "$Me signs on the dotted line and stamps his name on the \"groundbreaking\" Blend 'n' Send. He's so sure of success that he even pledges 20,000 Simoleons to the cause.  Unfortunately, someone forgot to tell $Me that fax machines and food processors belong in two entirely separate rooms. The industry is baffled at this display of complete marketing ineptitude, and consumers are completely indifferent to the product. Dejected and embarrassed, $Me demands that the company remove his name from the product. $Me loses his §20,000 investment and two logic points for his lack of foresight.\r"
+          }
+        },
+        "choice_a": "Sporks of Steel",
+        "choice_b": "Blend 'n' Send",
+        "prompt": "$Me has become quite the talk of the town lately—his latest menu has been praised as \"a gift from the heavens\" and \"a miraculous delight.\" It's not long before entrepreneurial spirits begin to approach him with seemingly lucrative endorsement deals. Two of them stand out from the rest—one investor offers to put his name on a new brand of indestructible sporks, while another proposes a branded line of combination food processor/fax machines for the busy household. Which absurd kitchen implement will $Me endorse?\r"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x6CDB4D89",
+      "work_days": [
+        "mon",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Restauranteur",
+      "description": "Everyone's clamoring for a piece of the pie—YOUR pie, that is. Now that you've developed a distinctive culinary style, it's time to milk it for everything it's worth as a national brand. Keep everyone on their toes with your creative genius and you just might become a household name!",
+      "pay": 1330,
+      "start_hour": 14,
+      "hours_per_day": 8,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "cooking": 8,
+        "creativity": 7,
+        "logic": 7
+      },
+      "motives": {
+        "thirst": -144,
+        "comfort": -24,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 120,
+        "social_public": 192,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "Observing that families are willing to spare no expense while vacationing at themed resorts, $Me makes his move and signs a contract to install a dozen gourmet food outlets in theme parks and resorts around the country. The returns are almost astonishing—as it turns out, egg rolls on a stick were the next food fad waiting to happen! $Me's visibility skyrockets, and he's soon a household name. The profits have pleased the park execs so much that $Me soon receives a call from a company executive offering $Me his very own television cooking show! $Me is promoted to Celebrity Chef.\r"
+          },
+          "a_bad": {
+            "money": -30,
+            "text": "Remembering sweeter days of roller coasters and overpriced ice cream, $Me chooses to expand his empire into the theme park industry. To fund the venture, he ponies up §30,000 of his own savings. However, it turns out that most kids are too picky to eat dishes like \"Candied Calamari\", and most other vacationers would prefer a simple corn dog or ice cream cone to a full-course meal. $Me's fledgling restaurants close swiftly, and he loses his entire §30,000 investment in the depressing dénouement that follows. \r"
+          },
+          "b_good": {
+            "money": 55,
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me decides to capitalize on flight delays and the recent absence of in-flight meals, and he expands his restaurants to a dozen major airports. The trendy atmosphere and overpriced appetizers are a huge hit with the eternally black-clad road warriors, and $Me's bright idea to provide wireless internet access to patrons certainly didn't hurt either. Ironically, the airlines themselves begin paying to serve $Me's food on their flights, finding that the name recognition helps their sales too. The resourceful $Me nets §55,000 and one Logic point from his restaurant investment.\r"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "skills": {
+              "creativity": -1
+            },
+            "text": "A frequent traveler himself, $Me decides that he wants to see his face in every city, and he promptly expands his franchise to a number of important airports. For a few weeks, business is booming—that is, until the largest airline in the country goes bankrupt, throwing the industry into chaos. Airports shut down, flights are cancelled, and the public decides to stay away from the air until everything has cooled down. The recovery a few months later is too late for $Me—his restaurants close after losing enough money to bankrupt the entire chain. $Me loses his restaurants along with one Creativity point—and he is demoted to Executive Chef.\r"
+          }
+        },
+        "choice_a": "Theme Parks",
+        "choice_b": "Airports",
+        "prompt": "$Me's line of restaurants is doing fairly well - so well that they've saturated most of the major metropolitan areas. It's time to branch out in a creative direction if business is to be kept at a booming pace. After speaking with his financial advisors, $Me has narrowed his options down to two potential expansions - establishing a partnership with several major theme park chains, or expanding into airports across the country. Where should he put the dough?"
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "outfit_guid": "0x0DCC7C4D",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Celebrity Chef",
+      "description": "You've finally arrived, and your face is selling more cookbooks than your food does! It's been a long road, but you've now got a TV show seen by millions, a successful restaurant chain, and a name that commands respect. Bask in your victory as you flaunt your celebrity in televised competitions and enjoy your new life as a media mogul!",
+      "pay": 2170,
+      "start_hour": 15,
+      "hours_per_day": 5,
+      "family_friends": 7,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "cooking": 10,
+        "creativity": 10,
+        "logic": 8
+      },
+      "motives": {
+        "thirst": -168,
+        "comfort": 72,
+        "hygiene": -48,
+        "bladder": -96,
+        "energy": -96,
+        "fun": 216,
+        "social_public": 240,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "text": "$Me wouldn't be able to live with himself if his victory was tarnished by the knowledge that he cheated. He hangs up on the mysterious caller and instead devotes himself to studying Lefromage's background, strengths, and weaknesses. Suddenly, $Me realizes that this is the same chef that worked at the restaurant where he was a dishwasher so long ago! Armed with this knowledge, and his vivid memories about those congealed leftovers, $Me bravely enters the battle kitchens. The secret ingredient? Eel. As Lefromage tries desperately to get a hold of the slippery creatures, $Me steps up to the challenge and puts together a 5-course meal, complete with eel-flavored sorbet for dessert. He takes the championship and the lucrative cash prize of §25,000—as well as the satisfaction of beating his former boss. \r"
+          },
+          "a_bad": {
+            "money": -35,
+            "skills": {
+              "cooking": -2
+            },
+            "text": "$Me takes the high road and politely refuses the extra assistance. Imagine what might happen if someone found out! Yet as the competition approaches, $Me becomes so wrapped up in television interviews and other media appearances that he doesn't find any time to prepare himself for what comes next. He arrives in the battle kitchens with a great deal of trepidation, and anxiously awaits the unveiling of the secret ingredient . . . Red Snapper?!? In all of his work, in all of his cooking, he's never worked with snapper before! $Me makes a valiant effort, but he is blown away by Lefromage's superior skill and his remarkable composure. $Me suffers an embarrassing loss at Lefromage's hands, costing him two Cooking points—and the resulting drop in patronage at his restaurants costs him §35,000.\r"
+          },
+          "b_good": {
+            "money": 60,
+            "text": "All's fair in food and war—and $Me's not taking any prisoners. Once he has been assured of the secrecy of the exchange, $Me meets the shadowy figure in a run-down bar where he imparts in hushed tones the secret ingredient: \"Bananas.\" $Me thanks his informant and returns home, where he spends the next 72 hours devising the perfect banana-inspired menu. He appears on the show calm and collected, but all changes when the ingredient is revealed: \"Blowfish?!?!\" Indignant and anxious, $Me must rethink his entire strategy. Remarkably, his anger and his embarrassment at his predicament cause him to work more efficiently—he WILL win this battle, no matter what - and he manages to redeem himself with a trio of exquisite blowfish-themed dishes. $Me wins an honest victory [by a narrow margin] and takes home the §150,000 prize—although he only nets §60,000 due to his clandestine payout. \r"
+          },
+          "b_bad": {
+            "money": -25,
+            "job_level": -10,
+            "text": "In a moment of weakness and fear, $Me accepts the stranger's proposition, and trades §50,000 for the information he needs. The information his informant provided allows $Me to prepare a dazzling menu in advance, and when the competition draws to a close $Me emerges as the clear victor. But after a night of celebration and kudos, $Me reads the paper only to discover that he is front-page news! The informant has gone public, and $Me is exposed as a fraud. $Me is forced to return his winnings, and the public's interest in $Me drops off completely, despite his many contrite public apologies. $Me's culinary empire crumbles around him as he loses the §25,000 he paid to his turncoat informant—and his job as a Celebrity Chef.\r"
+          }
+        },
+        "choice_a": "Stay Honest",
+        "choice_b": "Pay the man!",
+        "prompt": "What do wealthy celebrity chefs do to ensure their continued place at the top? Why, they compete in overly complicated televised battle shows, of course! $Me is honored by an invitation from the #1 reality-cooking-competition show, \"Steel Cuisine.\" He's been pitted against one of the most renowned chefs in the industry, Pierre Lefromage. (That name sounds strangely familiar...) The week before the historic competition, $Me receives a mysterious phone call - someone will tell him the secret ingredient to be used for the sum of §50,000. Is $Me's victory worth the shame and risk of cheating? \r"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0xACCFB97C",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu"
+      ]
+    }
+  ]
+}

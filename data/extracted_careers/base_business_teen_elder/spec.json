@@ -1,0 +1,191 @@
+{
+  "name": "Business",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x4C1E0577",
+  "upgrades_to_guid": "0x45196555",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Gofer",
+      "description": "The obtainer of coffee—glamorous, no, but at least it gets you out of the office and into the \"fresh\" city air much of the time. Not to be  confused with the small furry semi-aquatic woodland creature, an office gofer is one who goes for things at the request of pretty much anyone who isn't a gofer themselves. Keep up the fetching and you might find yourself going for one of those openings in the mailroom.",
+      "pay": 52,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 100,
+            "text": "Mmm . . . mocha. $Me follows his nose and orders a couple of luxurious Double Mocha Latte Grandes from his favorite coffee shop, which is a well-kept secret in SimCity. The barista winks at $Me as she gives $Me's order the special treatment. After skillfully navigating the busy streets, $Me presents the coffees to his boss and the VIP, who are bowled over by the quality of their beverages. After the visit concludes, $Me gets a $100 bonus from his boss."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Unable to resist the thought of chocolate, $Me decides to visit his favorite coffee shop for a few Double Mocha Latte Grandes. While placing his order, $Me picks up a biscotti and an extra coffee for himself, and he happily munches on the way back to the office. Eventually, $Me arrives at work and serves the coffee to his boss and the VIP. To $Me's horror, the VIP begins choking almost instantly—a piece of $Me's biscotti made it into his drink! Sensing foul play, the VIP cuts off merger discussions with $Me's employer, and $Me is promptly fired."
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "Who doesn't like a good Caramel Venti Cinnamon Cappucino? $Me tries to grab a couple of these delectable coffee drinks at a ritzy corner shop, but the lines are completely out the door. Unfazed, $Me calmly walks behind the counter, winks at the barista, and makes his own Caramel Ventis! (Strangely, no one stops him.) $Me leaves more than enough money to cover his 2 cappucinos and a tip—and manages to impress the VIP with \"the best cup of coffee I've had in years.\" $Me gains 1 Charisma point for his amazing confidence and coffee skills."
+          },
+          "b_bad": {
+            "money": -100,
+            "text": "$Me decides to spare no expense, opting for the Caramel Venti Cinnamon Cappucino for this ultra-important guest. After a long wait in line, $Me realizes that perhaps these coffees are a little too extravagant—12 inches tall with those domed lids for the whipped cream, and they're scalding hot! He makes it all the way to the conference room - but out of breath and rushing, $Me trips on a laptop power cord and spills a Venti all over the VIP. $Me is charged §100 for the dry-cleaning bill."
+          }
+        },
+        "choice_a": "Latte",
+        "choice_b": "Cappuccino",
+        "prompt": "$Me is a coffee boy—glamorous, no, but at least it gets him out of the office and into the \"fresh\" city air. One day, $Me arrives at work to find his boss chatting with one of the most powerful Sims in the financial world! $Me's boss quickly dispatches him, but forgets to give him a coffee order for the VIP. $Me is stumped. Should he order the Double Mocha Latte Grande, or the Caramel Venti Cinnamon Cappucino?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Mailroom Technician",
+      "description": "Minimum wage, but you're on the ground floor of one of SimCity's mega-corps. Keep the copier and coffee machine in working order. Be organized, prompt, and friendly when you push that cart through the halls—maybe some sharp-eyed company officer will consider you for a kick upstairs.",
+      "pay": 76,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1000,
+            "text": "$Me buys 100 shares of Wrightway Toys for §100. Within the hour, news of the takeover hits the street, and the stock goes through the roof. $Me sells off his shares and earns § 1,000!"
+          },
+          "a_bad": {
+            "money": -200,
+            "text": "Before the acquisition goes through, SimCity’s Consumer Protection Group publishes their findings that Wrightway’s new robotic ant toys pose a choking hazard to toddlers. Wrightway orders an immediate recall, and Landgraab Enterprises decides not to purchase the toy company. The stock plummets and $Me loses §200."
+          },
+          "b_good": {
+            "job_level": 1,
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$Me's boss is impressed with his presentation and informs the CEO of $Me's investment plans. When news of the takeover spreads to the public, the investment in Wrightway Toys makes the company a small fortune. $Me receives 1 Charisma skill point and is promoted to Executive Assistant."
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "Convincing his boss to invest in Wrightway Toys proves to be far more difficult than $Me ever imagined. It takes him most of the day just to arrange the meeting. $Me's boss is not impressed with his stock purchase proposal, and before he is able to convince her, news of the takeover hits the street, tripling the stock's value. Disappointed and dejected, $Me loses one Charisma skill point and returns to his tiny under-lit cubicle."
+          }
+        },
+        "choice_a": "Invest",
+        "choice_b": "Tell Boss",
+        "prompt": "While sorting the mail, a letter falls out of an envelope and lands on the ground. It says that Landgraab Enterprises is about to buy Wrightway Toys. $Me could act quickly and take the investment opportunity himself, or arrange a meeting with his boss to pitch the stock purchase proposal to the company."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Executive Assistant",
+      "description": "Longer hours, but an opportunity to work the phones, increase people skills, and keep the Boss happy.  Start developing your speaking skills now: you might be able to impress the Boss with a creative new business proposal.",
+      "pay": 98,
+      "start_hour": 15,
+      "hours_per_day": 4,
+      "family_friends": 6,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 1,
+        "logic": 1
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 750,
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me walks across the street to London Charms and heads to the antique coin section. There he finds two small coins each bearing an insignia of a llama's head and tail. He purchases the coins and catches a trolley to the SimCity Museum of natural history. The coins turn out to be rare early currency dating back to the indigenous tribes that once populated SimCity. The Museum's curator offers to buy the coins, and when the deal's done, $Me nets §750 and 1 Logic skill point."
+          },
+          "a_bad": {
+            "money": -45,
+            "text": "$Me walks across the street to London Charms and heads to the antique coin section. A large coin intricately engraved with the profile of a Cheetah catches his eye, and he decides to buy the coin for §50. Thinking the coin is a rare piece of SimCity antiquity, $Me brings it to the curator of the Museum of Natural History who informs him that it is a reproduction, though a very good one, and offers to buy it for §5. Disappointed, $Me sells the coin and effectively loses §45."
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "After hearing $Me's proposal, his boss stops into London Charms and immediately recognizes why $Me has proposed a joint venture. She discusses $Me's plans with the owner who immediately recognizes the chance for increased capital, as well as revenue. The deal is signed that day, and $Me is awarded 1 Creativity skill point for his business sense."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "After nearly an hour of repeating himself; explaining to his boss that a business venture with London Charms would not only be a profitable relationship, but would serve as a positive face for the company's new public relations campaign, $Me's boss decides that she needs an assistant who will assist her, instead of one whose longwinded presentations do nothing more than encumber her and take up her lunch hour. $Me is demoted back to the mailroom."
+          }
+        },
+        "choice_a": "Shop",
+        "choice_b": "Tell Boss",
+        "prompt": "On his lunch break $Me notices a new antiques store called London Charms opening across the road from his office. It occurs to $Me that a joint business venture between his corporation and a smaller privately owned store might be just what his company's looking for, but he also notices some trinkets that might be far more valuable than they look. He could take his lunch hour to shop, or deliver a proposal to his boss."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

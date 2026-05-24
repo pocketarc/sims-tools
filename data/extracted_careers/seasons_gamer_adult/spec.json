@@ -1,0 +1,606 @@
+{
+  "name": "Gamer",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xF240C306",
+  "career_reward_guid": "0x4CFF8000",
+  "career_top_memory_guid": "0x525781B1",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Noob",
+      "description": "You've been accepted into one of the most elite gaming circles on the net. You'll need to think fast, be creative, and always up for a challenge if you intend to win.",
+      "pay": 123,
+      "start_hour": 10,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -120,
+        "thirst": -48,
+        "comfort": -120,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -120,
+        "fun": 48,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me steadies his hands and enters \"Let's go\" in the chat channel. Blue blocks begin filling the screen and $me clicks furiously to destroy them with other blue blocks. Things aren't looking too good, until $me completes a Super Blue combo, awarding him the Omega Blue Block. $me hurls the block at CrzyPzl3r's screen which causes an instant Game Over. CrzyPzl3r quickly logs off before she can be teased -- $me is promoted to Button Masher!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me is better at Red Circle Madness, but he is pretty sure he can beat CrzyPzl3r. The game begins with a furious avalanche of blocks. Neither player makes any mistakes and the outcome is in the air. Just before finishing a huge game winning combo, $me is distracted by the words \"Watch out!\" in the chat channel. One of CrzyPzl3r's lackey's, BluBl0k3r, is spamming the chat window and it distracts $me enough to give CrzyPzl3r enough time to win. CrzyPzl3r enters the words \"Game Over\" into the chat channel -- $me has been fired! "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me is honored that CrzyPzl3r would challenge him, but he isn't stupid. \"Maybe later, LOL!\" he enters into the chat channel. CrzyPzl3r does not like to be refused and she demands $me accept the challenge. $me agrees, but only if they can play a game of his choosing - Red Circle Madness. CrzyPzl3r agrees without remembering $me is the club's de facto Red Circle Madness guru. The match is no contest and CrzyPzl3r flees the server in shame. The rest of the club emails a flood of compliments to $me, but one message in particular is the best -- $me is promoted to Button Masher!"
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me is terrified of facing CrzyPzl3r, but luckily, emoticons can hide his fear. With a smiley face, he messages CrzyPzl3r that he has to log off for dinner - a lie. CrzyPzl3r is no fool -- she logs on with another screen name and asks $me to a game. $me, believing it is someone else, accepts. CrzyPzl3r then announces herself, her quarry caught. $me doesn't have an excuse and he is subsequently ejected from the Club -- $me has been fired!"
+          }
+        },
+        "choice_a": "Challenge CrzyPzl3r",
+        "choice_b": "More Practice ",
+        "prompt": "$me is the newest member of the Online Puzzle Gamers Club, the fastest growing casual gamer community. He is enjoying a game of Destroy Blue Blocks with More Blue Blocks! when CrzyPzl3r, the Club's chairwoman, challenges him. Challenge is the way of the club, as guideline #1 dictates \"Strength Decides Leadership\". Is $me ready to challenge the best, or should he spend more time in practice mode?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Button Masher",
+      "description": "The controller naturally fits in your hand and your fingers fly over the buttons, but you'll need to be a little more creative with your strategies if you plan to move up.",
+      "pay": 147,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -48,
+        "thirst": -120,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me always preferred the long reach of Bobby Kitaki's bamboo weapon and it seems to be paying off. Grigor Mason can't get close enough to pull off any of his devastating combos and the game is getting close - both players know desperation brings about brilliance and spontaneity. $me, hoping to pre-empt Grigor Mason, begins mashing buttons furiously, unleashing a stream of deadly combos he didn't even know existed. Grigor Mason throws his hands up in defeat just as the video game announcer says \"Unscathed Victory!\" $me feels something he has never felt before - the urge to talk trash! $me is promoted to Trash Talker!"
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me knows Grigor Mason can control his character to a finer degree than he could ever hope, so he opts for the long range superiority of Bobby Kitaki and his bamboo weapon. Unfortunately, Grigor Mason's onslaught is relentless and without mercy, his hand movements faster than all of $me's fingers mashing the keypad at once. Grigor Mason showcases every move possible, belittling $me's very existence. The end of the second round arrives with $me not landing a single hit. Grigor Mason begins talking trash, but it's the last phrase - you're fired - that stings the most. "
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "Johnny O'Shea has a few wickedly simple moves, most notably the Understudy Crunch and the Take Two Jab, so $me's decision is pretty simple. $me begins mashing furiously once the match begins and he lands so many combos that the game announces he is in Super Star mode. $me takes full advantage and begins spamming the simple two button combo that deals Grigor Mason  more Take Two Jabs than he can stand. The judge's panel is quite impressed with $me's simple elegance behind the keypad! $me earns a Creativity Skill Point."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "$me has never lost with Johnny O'Shea, plus, he has always liked the story that comes at the end of the game when you beat it with Johnny. Grigor Mason takes an early lead, but is quickly beaten back with a few of Johnny's classic moves, such as the Blockbuster Roundhouse and the Rodeo Chop. The final seconds are ticking down and Grigor Mason orders his character to perform a devastating uppercut. $me reacts, but his clumsy fingers accidentally mash the jump button instead of block and Johnny takes a fist to the face. It's all over, as is $me's short career as a Button Masher. He is demoted to Noob."
+          }
+        },
+        "choice_a": "Bobby Kitaki",
+        "choice_b": "Johnny O'Shea",
+        "prompt": "$me is about to enter the final round of the Martial Arts Fighting 2 Tournament and he is worried. His opponent, Grigor Mason, is a cold, calculating, combo mashing video game ninja, whereas $me worries he is merely a button masher. There are two fighter characters that suit $me's unique style of keypad flailing: Bobby Kitaki, the bamboo wielding sushi chef, or Johnny O'Shea, the charismatic musical theatre star turned fighter out for revenge. $me button mashes with both characters equally well - who should he bring into the fight?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Trash Talker",
+      "description": "You have a favorite server and everyone knows your name, probably because you let everyone know who's best. Keep winning at the game and you'll go far.",
+      "pay": 225,
+      "start_hour": 15,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 25,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -72,
+        "energy": -192,
+        "fun": 96,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me picks his lucky green laser suit and starts the round of Interstellar Cyborg Marine Tag. Dem0Gurl is definitely quick, but $me is far quicker. He tags Dem0nGurl then runs past the waterfall entrance to find the invisibility shield. Dem0nGurl never sees him again and he quickly racks up the tags, with the round culminating in the announcer yelling \"Obliterating!\" The server administrators are extremely impressed with $me's usage of the map's enhancements and upgrades. $me earns a Mechanical Skill Point. "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Interstellar Cyborg Marine Tag is the hottest game on the net right now and $me wants to be the best of the best. The match begins at a normal pace with $me and Dem0nGurl racking up a few tags each, but the real damage begins when Dem0nGurl gets the speed boost - a hidden suit enhancement only known to the most elite online players. She starts moving too quickly for even $me and she soon has more than enough tags to end the match. Dem0nGurl cuts $me off before he can ask for a rematch and everyone knows it's over - $me is demoted to Button Masher."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me likes the head to head competition of Interstellar Cyborg Marine Tag, but he truly excels when it comes to stomping aliens. Early in the match, $me runs to his favorite spawn point and squishes a few aliens instantly, knocking Dem0nGurl down to second place. Dem0nGurl starts to comfort herself by talking a little trash, but $me turns his trash talking on full and Dem0nGurl never recovers. The match ends with $me the clear victor and before the server closes down, the administrator asks $me to join his online guild -- $me has been promoted to Gold Farmer!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "Stomp the Alien seems like the obvious choice, as it's a crowd favorite and a mode $me is extremely good at. Things are going well and the two competitors are neck and neck, when suddenly $me's frame rate begins to drop -- drastically. With such terrible lag, $me is unable to stomp a single alien and Dem0nGurl quickly pulls ahead. When all is said and done, $me announces his new gamer tag is Loser, but the server administrator tells him to not even bother -- $me has been fired! "
+          }
+        },
+        "choice_a": "IC Marine Tag",
+        "choice_b": "Stomp the Alien",
+        "prompt": "$me puts down his headset after finishing another round of his favorite game, Interstellar Cyborg Marine - but not before talking trash to the defeated. One opponent, Dem0nGurl, isn't so quick to accept defeat and she issues a challenge: if $me can beat her 1 vs. 1, he can have server bragging rights for a month. If not, $me must change his gamer tag to \"Loser\". Should $me play Dem0ngurl in a round of the net's hottest game, IC Marine Tag, or Stomp the Alien - a game at which $me excels?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "wed",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Gold Farmer",
+      "description": "Having enough gold to buy the best equipment is the reason you play the game. However, it's one thing to have the best gear and another entirely to use it properly.",
+      "pay": 296,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "creativity": 1,
+        "logic": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -168,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -48,
+        "social_public": -24,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me is a Gold Farmer, not a raid leader, so he orders his group to stand down and retreat from the hill. The ogres immediately move up to taunt $me - which doesn't go over too well. $me orders half of his group to stand down and taunt them, while he and the rest of them move around the hill. With the ogres distracted, $me orders a charge and the ogres fall to a classic flanking maneuver. $me's guild leader happens to be online watching the chat and he is really impressed, enough so, that he promotes $me to Flag Capturer!"
+          },
+          "a_bad": {
+            "money": -650,
+            "text": "Guild reinforcements will be in the region before too long, so $me orders his party back and they retreat from the hill. The ogres begin dancing and taunting, but $me's party begins gathering gold and loot from their new spot. In fact, they are so busy ignoring the ogres that they fail to notice their own guild mates trying to retake the hill and therefore are unable to assist them in the attack. The ogres beat back the attack and the guild leader begins searching for a scapegoat. $me is forced by the guild leader to pay $650 Simoleons in monthly subscription fees."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me hates it when others profit from his favorite looting spots, so he orders his group to stand their ground. The heavy warriors begin moving to the front and the spellcasters move to the back. Then, they sit back and wait for the ogre charge. The ogres charge without any thought devoted to tactics and $me's group quickly beats them back, but not after taking all of the loot the ogres themselves carried. It's a brilliant victory for $me! $me earns a Logic Skill Point! "
+          },
+          "b_bad": {
+            "job_level": -4,
+            "text": "$me isn't quite sure his group can repel the attackers, but they have to try - it's their gold, not the ogres'! $me organizes his group so that the members with the best gear are in the front and the weaker ones in the back to act as a reserve. The ogres, anticipating $me's lack of experience, put their weaker members in the front to deceive him, giving the stronger ogres breathing room to do some real damage. The ogre plan works marvelously and $me is forced to retreat from the hill in shame. His guild leader just so happens to be watching the event, and he furiously informs $me that he has been fired!"
+          }
+        },
+        "choice_a": "Flee ",
+        "choice_b": "Stand and Fight",
+        "prompt": "$me and his group are gathering gold and ridiculously cool loot on one of their favorite hills when a group from the ogre faction shows up. The ogres begin taunting $me's group, because they outnumber his group and they simply aren't nice people. $me can order his group off the hill, or they can stand and fight for the loot they've rightfully earned. Should they run, or is it time to stand and fight?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Flag Capturer",
+      "description": "Whether it belongs to the red team or blue team, if it's a flag it'll be captured. Rocket jumping and circle strafing demand a great deal of mechanical skill and creativity -- stay focused!",
+      "pay": 325,
+      "start_hour": 13,
+      "hours_per_day": 6,
+      "family_friends": 2,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "creativity": 2,
+        "logic": 2
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -24,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me figures brute force always trumps finesse, especially when he has a few tricks up his sleeve. He quickly moves through the blue base, only to be stopped in the final flag room. To avoid the two blue players and guard bots, $me rocket jumps to the top of the room, then drops down behind them, captures the flag, then rocket jumps back out before they even figure out what hit them. With mere seconds left, $me returns the flag and wins the match. Even better, his high flying skills have earned him a promotion to Platform Jumper!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "There's little time for finesse or speed - what the reds need is a Rocket Launchito on their side! $me begins blasting his way into the blue base, but meets stiff resistance just before the flag room. The blues, expecting a massive rocket assault, fill the room with guard bots too fast for the Rocket Launchito to outrun. $me confidently bursts into the room, only to be stunned and taken out of the game instantly. The final seconds tick away and the blues win the match. Unimpressed, the red team leader kicks $me off her team and demotes him back to Gold Farmer! "
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "Speed has always been a friend of $me, so he suits up as a Reconnoiterer. With blazing speed, $me runs through the blue base, using sleeping darts on every blue team member he encounters. Before long, every member of the blue team is snoozing around the map and $me grabs the blue flag and returns it to base unopposed. The red team leader is beyond impressed at $me's map knowledge and gamer skill - a solid reputation is everything! $me earns a Mechanical Skill Point!"
+          },
+          "b_bad": {
+            "money": -950,
+            "text": "$me could blast his way into the blue base, but he much rather prefers taking the flag from right out under their noses. After suiting up as a Reconnoiterer, he bursts into the blue base and sprints for the blue flag as quickly as he can. Unfortunately, red teammate D4rgM0nster reaches the flag first using rocket jumping, stealing the glory from $me. The whole team rallies around D4rgM0nster after the victory, leaving $me with nothing more than the $950 Simoleon server fee.   "
+          }
+        },
+        "choice_a": "Rocket Launchito",
+        "choice_b": "Reconnoiterer",
+        "prompt": "The minutes are quickly counting down in one of the most intense Capture the Flag matches of $me's gaming career. His red team is playing a really solid game, but they are still 1 flag down from beating the blues. $me has only one more spawn before the time will be up, so he must pick the right class and pick it fast. Should he play as a Rocket Launchito and blast his way to the flag, or as a Reconnoiterer and run past everyone to capture the flag? The seconds are ticking down and $me must choose! "
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "thu",
+        "fri",
+        "sun"
+      ]
+    },
+    {
+      "title": "Platform Jumper",
+      "description": "Few can jump quite like you, but that is what comes with the dedication. Enjoy the pay raise and old-school gameplay, but keep those fingers nimble!",
+      "pay": 453,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "creativity": 2,
+        "logic": 3
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -144,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -144,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -96,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me likes squash, especially Platinum Squash that award him 5,000 points. He rushes up the hill, jumping from one floating platform to the next to reach the squash. Just before the Platinum Squash is reached, a mini-boss, the Platypus Emperor's Evil Step Cousin Twice Removed appears. Using lightning fast reflexes honed through hours of gaming, $me jumps on top of the mini-boss which propels him up to the Platinum Squash to earn the 5,000 points.  $me earns a Mechanical Skill Point!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "The hill to the Platinum Squash is pretty large, but jumping on 8 platypi leaves room for too many timing mistakes. $me makes his character run and jump like never before, carefully avoiding every hole, spike, and lava pit lining the hill. Just before the final pit, $me decides to check out a secret cave, only to find it is filled with water spitting platypi! The platypi quickly knock $me down the hill, leaving no time left to grab the Platinum Squash. The game screen says Game Over, which is exactly what $me's boss says - he is demoted! "
+          },
+          "b_good": {
+            "money": 2500,
+            "text": "If he gets the timing down just right, $me can squash 8 platypi just in time, netting him 5,000 points. His character slides down the hill and bops the first platypus, landing directly on a vine, then swinging to the second, third, fourth, fifth, sixth, and seventh platypi. The 8th platypus is walking down the hill and $me, with perfect timing, jumps off the elastic spider web, rockets himself into the air, and lands squarely on top of the 8th platypus to earn 5,000 points for the coveted perfect score. Sirens begin screaming in the arcade and employees rush forth with $me's award - he has won $2500 Simoleons!"
+          },
+          "b_bad": {
+            "money": -1235,
+            "text": "$me has been practicing the timing and he thinks he can hit the 8 platypi. $me starts running just as the first platypus crosses over the top of the hill and he nails the first jump. Unfortunately, 2-8 don't go nearly as well, as an unaccounted for ice spot throws off his rhythm and sends him into a spin. The last platypus crawls away as $me slowly jumps up off the ground. The people watching $me sigh and groan in disappointment and begin filing out of the arcade. $me's boss strolls up and explains that Simoleons are tight, and that $me will need to cover his own expenses for the day at a cost of $1235 Simoleons! "
+          }
+        },
+        "choice_a": "Collect the Platinum Squash",
+        "choice_b": "Jump on 8 Platypi",
+        "prompt": "The all time point record for Platypus Jumper is about to be broken by $me, who's just 5,000 points from the perfect game. There are only two ways left to get 5,000 points in the level: $me can collect the Platinum Squash by jumping to the top of the hill, or he can jump on 8 platypi before time runs out. How should $me gather 5,000 points?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Power Leveler",
+      "description": "An expert at mindless repetition, you can gain levels faster than anybody else, but you've got to keep your eyes on the prize and avoid distraction to stay in the game.",
+      "pay": 763,
+      "start_hour": 10,
+      "hours_per_day": 8,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 5,
+        "creativity": 3,
+        "logic": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -96,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 24,
+        "social_public": -96,
+        "social_family": -96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me prefers to stay inside studying plants. After a few dull hours studying chlorophyll and other basic plant things, $me realizes that the material is perfect for researching the upcoming new strategy game Plant Wars: The Mulch Campaign. He learns so much about plant battle tactics that the Plant Wars Competition team asks $me to join their squad - he has been promoted to Real Time Strategist!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "Studying plants seems like an easy enough way to pass time outside the game world, so $me dives right in to the pages of chlorophyll and roots.  $me becomes so interested in plants that he puts down the book to play the educational botany game, Plants are Fun! All is well until $me's boss enters the office to find his star Power Leveler learning about plants on company computers, long after the game administrators lifted $me's ban. $me's boss is furious and he demotes him to Platform Jumper!"
+          },
+          "b_good": {
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$me thinks it'll be good to go outside for some sun and kite watching, so he heads to the local park. Strangely enough, his biggest rival from the game world is in the park flying a kite. Sensing an opportunity, the rival challenges $me to a kite flying contest and he quickly accepts. The competition is fierce, especially with the fantastic wind, but ultimately $me rises to the top to beat his rival in the real world. Hand-eye coordination earned in the real world is great for video games! $me earns a Mechanical Skill Point!"
+          },
+          "b_bad": {
+            "money": -3,
+            "text": "$me knows it's probably best to give his wrists a break from video games, so he heads to the park to fly kites instead. The gentle motion of the kite floating in the wind is soothing for $me's sore muscles, but bad for $me's reputation - his online rival just so happens to be at the park and he's quick to head back online to spread $me's new nickname, Kite Geek. $me's company is too busy laughing at the Kite Geek moniker to offer any help, and he is forced to pay $3000 Simoleons to transfer his character to a different server. "
+          }
+        },
+        "choice_a": "Study Botany",
+        "choice_b": "Observe Kites",
+        "prompt": "$me has been grinding through the levels at an astounding rate at work lately. In fact, he has been leveling so quickly, the game administrators are forcing him to stay out of the game world for a few hours to allow the rest of the players to catch up. $me can spend his day studying botany in the office, or he can head to the park to observe the flight patterns of kites. What's it going to be?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Real Time Strategizer",
+      "description": "Huge digital armies are under your control, ready to mine for gold and capture cities at your command. Failure is not an option.",
+      "pay": 950,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 6,
+        "creativity": 4,
+        "logic": 6
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 144,
+        "social_public": 48,
+        "social_family": -24
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$me believes he has numerical superiority, but his fleet doesn't have as many capital ships as he would like, so stealth via asteroids it is. A few scout ships are lost in transit, but an overwhelming majority of his fleet emerges at the rear of the planet unscathed and his assault begins in earnest. His opponent never expected $me to be bold enough to sneak through the asteroids and her base is quickly overrun. $me took a calculated risk that impresses his supervisors greatly!  $me earns a Logic Skill Point! "
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "All great star fleet commanders are risk takers, so $me decides to up the ante by approaching the planet via the asteroid belt. Not all risks pan out according to plan as $me soon discovers, and before long his fleet is diminished to 50% fighting status and he is forced to halt his advance. Unfortunately, this leaves $me stuck in the middle of the asteroid belt, unable to advance, and he is forced to yield the battle. $me's online battle group hasn't been performing too well lately and they need to cut some members to bring in some fresh commanders -- $me is demoted to Power Leveler!"
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me hates deceitful assault tactics and instead orders his fleet directly into the maw of the planetary defenses. His lead ships take a pretty stout beating, but the determination of his assault repels the defenders' counter-attack and sets them on the run. Hailed as the greatest star fleet commander his online battle group has ever seen, $me is promoted to Guild Leader!"
+          },
+          "b_bad": {
+            "money": -11,
+            "text": "There's nothing like bursting through the atmosphere with pulse cannons blazing, so $me orders his fleet to approach the planet directly, with shields raised. His opponent offers light resistance at first, until she launches a massive group of fighters at $me's fleet. $me initially laughs at the hundreds of tiny, armored gnats approaching his great capital ships, but then realizes his fighter support pales in comparison and capital ships aren't very good at destroying fighters! The battle concludes swiftly with the defenders losing only a few strike fighters and $me forced to withdraw in shame, at a cost of $11000 Simoleons for tournament fees. "
+          }
+        },
+        "choice_a": "Through the Asteroids",
+        "choice_b": "Planetary Assault",
+        "prompt": "$me orders his digital star fleet to blockade his opponent's planet, Orgnath XI. Orgnath XI's unique planetary orbit allows $me two choices for his invasion: he can attempt the stealthy approach by navigating the treacherous asteroid belt, or the overt approach of classic planetary assault. $me has a large collection of resources and units and the time for action is now - how should he advance?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x526A0B4A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Guild Leader",
+      "description": "Lead your guild to glory by battling through the deepest dungeons in search of loot. You'll need to keep everybody happy while maintaining a firm hand to become the top guild on the server.",
+      "pay": 1250,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 7,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 7,
+        "creativity": 6,
+        "logic": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -24,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": 144,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me quickly decides to field a Laser Fiesta team, because even if they lose, the guild will have a lot of fun. Fortunately, the ideal situation occurs and the guild's Laser Fiesta team blasts their way into first place, earning the guild top honors amongst all gaming guilds for the year. $me is enjoying the festivities, when a company approaches him with a new job offer -- $me has been promoted to Game Designer!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "It's a tough decision, but ultimately games are about having fun -- $me would hate to be the guild leader that made decisions based purely on the chances of winning or losing. The guild's Laser Fiesta team crumbles under the pressure of actual competition and they approach $me, furious that he would hurt their love for their favorite game by making them play it in a competition. $me is completely taken aback and the guild agrees he should learn a bit more about morale and strategy as a Real Time Strategist."
+          },
+          "b_good": {
+            "money": 17,
+            "text": "The guild is out to win and $me knows it makes the most sense to go with their best competitive game, Knights with Swords. The first few teams they encounter provide no challenge, though later teams ultimately make the guild work a bit for their inevitable victory. After being crowned Gamer Champions, the guild splits a large reward check, $17000 Simoleons of that going directly to $me! "
+          },
+          "b_bad": {
+            "money": -12,
+            "text": "Even though $me stacked the odds in the team's favor by ordering the guild to play Knights with Swords, he couldn't predict the map the judges would use in the official tournament. The map named Stinky Swamp just so happens to be the guild's least favorite map, which shows in their tournament performance. After sitting comfortably in first place the entire year, the guild must accept the sub-optimal fourth place. Morale plummets and $me is forced to buy everyone a game of their choice, at the cost of $12000 Simoleons!"
+          }
+        },
+        "choice_a": "Laser Fiesta",
+        "choice_b": "Knights with Swords",
+        "prompt": "$me has amassed a great deal of popularity as the new Guild Leader, especially after his string of victories that place the guild at the top of the net's rankings. The year's biggest tournament, Super Gamecon, is fast approaching and the guild must pick a game in which to compete. Two games quickly come to mind: Laser Fiesta, the guild's favorite game, and Knights with Swords, the game the guild is undeniably best at. Should they play the game they love, or the one they are best at? "
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0x526A0B4A",
+      "work_days": [
+        "tue",
+        "wed",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Game Designer",
+      "description": "It is time for you to design the greatest game ever. Are you up to the task? It's crucial you surround yourself with the brightest and most creative people while honing your own creative juices!",
+      "pay": 1960,
+      "start_hour": 10,
+      "hours_per_day": 8,
+      "family_friends": 9,
+      "chance_card_frequency": 55,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 8,
+        "creativity": 7,
+        "logic": 10
+      },
+      "motives": {
+        "hunger": -192,
+        "thirst": -96,
+        "comfort": 72,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 192,
+        "social_public": 48,
+        "social_family": -192
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 65,
+            "text": "Alien abductions fascinate $me, plus they leave a suitably large gap for fans to guess \"what if\". He writes the abduction into the official neighborhood storyline and sends the game off to his publisher - they love it! The game is made and goes on to be one of the most popular games ever. For designing the game, $me is paid $65000 Simoleons! "
+          },
+          "a_bad": {
+            "money": -45,
+            "text": "$me thinks aliens will add a bit of mystery to the game, so he writes them in and sends the final design off to the publisher. The publisher likes it, but the fans don't, and $me is slammed on the community message boards. Conspiracy theories begin to pop up left and right, and all of them range from the positively absurd to a bit too realistic. The publisher isn't happy with the negative publicity and they order $me to pay $45000 Simoleons from his pocket to cover the cost of the public relations repair campaign. "
+          },
+          "b_good": {
+            "money": 53,
+            "text": "The appeal of aliens is huge, but $me thinks it's a little too easy to use aliens to explain the disappearance. Instead, $me merely sets the story and leaves it up to the players to decide the outcome. The publisher loves his creative direction and releases the game to mass appeal. Sure enough, theories begin filling the community message boards and the game does extremely well. Pleased beyond measure, the publisher rewards $me with $53000 Simoleons!"
+          },
+          "b_bad": {
+            "money": -47,
+            "text": "$me is tempted to just stick with aliens, but he worries that is too much of an easy escape, so he works to find another story ending. However, an obvious answer fails to appear, so he scribbles a random ending and sends it off to the publisher. Things go decently and the game sells well enough, but it never dominates the sales charts. The publisher, fed up with the sluggish sales, tells $me he must pay $47000 Simoleons to cover future advertising for the game."
+          }
+        },
+        "choice_a": "Aliens",
+        "choice_b": "Something Else",
+        "prompt": "$me has a brilliant idea for a video game about running the lives of people in their homes, but he is having a difficult time finishing up the storyline for one group of characters. One couple needs to be broken up, but $me doesn't know how to do so in a creative way. Should $me write the story so that aliens take the wife away while looking at the stars, or something else?"
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0x526A0B4A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    }
+  ]
+}

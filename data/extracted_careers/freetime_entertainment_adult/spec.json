@@ -1,0 +1,662 @@
+{
+  "name": "Entertainment",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xB3E09417",
+  "career_reward_guid": "0xE2E4E800",
+  "career_top_memory_guid": "0x14221C1B",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Stand up Comedian",
+      "description": "From open mic nights to low-paying gigs at coffeeshops and pubs, you're making the rounds and paying your dues. Stick with it and work on that ever-important charisma to move up the entertainment food chain.",
+      "pay": 240,
+      "start_hour": 15,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -96,
+        "bladder": -96,
+        "energy": -120,
+        "fun": 168,
+        "social_public": -120,
+        "social_family": -120
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$me picks up the corn and throws it back at the heckler, hitting him right in the forehead. The low-brow audience finds the mild violence beyond hilarious. $me decides it's time to take his career to the next level and begins work as a Birthday Party Mascot."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me picks up the corn and throws it back, but unfortunately ends up missing the heckler and barely misses the old woman behind him, who becomes so shocked that she faints. The owner of the comedy club is furious and fires $me on the spot!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me picks up the corn and makes a brilliant quip about corn, elephants, and a one-legged monkey with a surly disposition. The audience finds it hilarious, and even the heckler laughs so hard he turns red in the face. $me gains a Creativity skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me picks up the corn and delivers a one-liner about corn, motorcycles, and a blind chihuahua. The joke is followed by twenty seconds of really awkward silence, until people start standing up to leave. $me loses a Creativity skill point!"
+          }
+        },
+        "choice_a": "Throw It Back",
+        "choice_b": "Make A Joke",
+        "prompt": "$me is in the middle of a somewhat amusing joke about airplane food when a heckler from the audience hurls a half-eaten ear of corn onto the stage. Knowing that this could make or break the whole act, $me has to make a quick choice. Should he throw the corn back at the heckler or pick it up and make a \"corny\" joke?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x14213218",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Birthday Party Mascot",
+      "description": "To gain a little job stability, you have to give up a little dignity. Sure, you have to paint your face each day and perform lame magic tricks, but add a little creativity to your routine and you'll find room to grow.",
+      "pay": 265,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 40,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -72,
+        "bladder": -168,
+        "energy": -216,
+        "fun": -72,
+        "social_public": 168,
+        "social_family": 168
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me quickly explains that it's just a trick and that he still has both thumbs. The children are relieved. $me gains a Charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me explains that it's just a trick. The children are relieved that he still has his thumbs, but are now more upset by the realization that magic isn't real. $me loses a Charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me whips out a balloon and makes a pretty red kangaroo. The child quickly forgets about the magic trick, enamored with his new toy. $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me whips out a balloon and makes a lovely purple giraffe. As he's handing it to the child, the balloon pops. The children are not amused. $me loses a Charisma skill point!"
+          }
+        },
+        "choice_a": "Explain The Trick",
+        "choice_b": "Distract With Balloon Animal",
+        "prompt": "$me is performing a magic trick where he appears to remove his thumb when one of the children becomes frightened by the illusion and begins to cry. Should $me explain that magic isn't real or try to distract the child with a balloon animal?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xD4631857",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Mime",
+      "description": "Speaking is for those who cannot entertain in silence. With your whimsical pantomimes and wide array of facial expressions, your silence speaks volumes. Just don't do that being blown away by the wind thing too many times.",
+      "pay": 305,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -120,
+        "hygiene": -96,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 96,
+        "social_public": -240,
+        "social_family": -240
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me whips out an invisible broadsword. What ensues is an epic battle, invisible sword clashing against invisible sword, each sweeping strike bringing them closer to misfortune. Finally, $me gains the upper hand and forces the rival to forfeit. $me wins the day and gains a Body skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me whips out an invisible scimitar and the two circle around one another, clashing silently in an epic duel. Eventually, the rival manages to knock the scimitar away and $me is forced to forfeit the duel and the corner. $me loses a Body skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me mimes a dove of peace. The rival is so touched that he mimes a goose of kindness in response and the two come together in harmony. $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me mimes a dove of peace that flies in a friendly circle around the rival. The rival, unimpressed, brandishes his sword and the scared dove flies away. $me loses a Charisma skill point!"
+          }
+        },
+        "choice_a": "Fight Back",
+        "choice_b": "Offer Peace",
+        "prompt": "$me is miming on a street corner when a rival mime arrives with the intent of taking over the corner. The rival whips out an invisible ninja sword. Should $me produce a sword to fight back or mime a dove as a gesture of peace?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB423AD59",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Lounge Singer",
+      "description": "That voice of yours, while not perfect all the time, can certainly hold a room's attention. You've got the confidence to belt it out every night, and confidence will get you far in this business.",
+      "pay": 420,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 45,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 2,
+        "creativity": 2
+      },
+      "motives": {
+        "hunger": 96,
+        "thirst": 120,
+        "comfort": -72,
+        "hygiene": -48,
+        "bladder": -240,
+        "energy": -72,
+        "fun": 120,
+        "social_public": 72,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me nonchalantly repeats the words from the first verse, but sings them with more conviction this time around. The audience eats it up. $me earns a creativity skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me awkwardly repeats the words from the first verse, hoping that the audience won't notice. Unfortunately, it's painfully obvious and the audience seems bored. $me loses a creativity skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me quickly improvises a second first, coming up with some brilliantly rhyming commentary about unrequited love. $me earns a creativity skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me attempts to improvise a second verse, but stumbles when he can't think of a word that rhymes with \"orange.\" The audience becomes uninterested. $me loses a creativity skill point!"
+          }
+        },
+        "choice_a": "Repeat",
+        "choice_b": "Improvise",
+        "prompt": "$me is in the middle of a famous melody when he realizes that he's forgotten the words to the second verse. Should he repeat the first verse or try to make up his own words?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x94215101",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Ventriloquist",
+      "description": "You knew that old wooden dummy would come in handy one day. With him sitting on your knee and you speaking for two, some people might call you crazy, but you know the truth. Ventriloquism is a lost art and is ripe for a comeback.",
+      "pay": 505,
+      "start_hour": 14,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 3,
+        "creativity": 3
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -72,
+        "comfort": -120,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -120,
+        "fun": 144,
+        "social_public": 120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1,
+              "logic": 1
+            },
+            "text": "$me picks up the head and screws it back onto the body, going on with the act. The audience giggles when the dummy looks relieved to have its head back. $me earns a charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me reattaches the head, but the audience seems shaken up by having witnessed the decapitation. $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me tosses the dummy's body offstage, shouting \"you go a-HEAD! I'll catch up with you later!\" The audience loves it. $me gains a charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me tosses the dummy's body off to the side, saying \"that's using your head!\" The audience groans at the horrible pun. Several people walk out in disgust. $me loses a charisma skill point!"
+          }
+        },
+        "choice_a": "Pick It Up",
+        "choice_b": "Ditch the Dummy",
+        "prompt": "$me and his dummy are performing a bit about llamas and alpacas when the dummy's head falls right off. Should $me pick the head up, reattach it and go on with the bit or should he ditch the dummy and turn it into a solo act?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xF46C40B1",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Round Table Knight",
+      "description": "Entertaining would be wenches, whelps and knaves with wit and charm and keeping the King in an agreeable mood is the daily faire of the Round Table Knight.  Keep your wits and wooden blade sharp and you�ll end up on top!",
+      "pay": 690,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 5,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "body": 2,
+        "charisma": 4,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": 72,
+        "thirst": -120,
+        "comfort": -144,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 240,
+        "social_public": 168,
+        "social_family": 144
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me agrees that the table be changed.  The King laughs at the idea thinking it was meant to be in jest.  The table does not get changed, but $me earns favor with the King for making him laugh and gains a Charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me agrees with the wayward knight.  The King is enraged at the flagrant disregard of tradition and throws a tantrum!  In anger he trips over his robes and lands on the floor.  The audience is amused, but the King is humiliated.  $me loses a Charisma skill point!"
+          },
+          "b_good": {
+            "skills": {
+              "body": 1
+            },
+            "text": "$me challenges Sir Lostalot to a duel!  $me easily bests him in single combat and the King is moved by $me's devoutness to tradition.  $me gains a Body skill point!"
+          },
+          "b_bad": {
+            "money": -200,
+            "text": "$me challenges Sir Lostalot to a duel!  In the ensuing bout $me manages to beat him, but rips his tunic in the process. $me is charged $200 for a new tunic."
+          }
+        },
+        "choice_a": "Agree",
+        "choice_b": "Challenge",
+        "prompt": "Sir Lostalot, the only rival of $me for the role of the King (and most loved by the crowd) has suggested that the round table be converted into a square table to better find his seat.  Should $me agree with the preposterous idea or challenge the fallacious knight?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x74291547",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    },
+    {
+      "title": "Juggler",
+      "description": "Mastering the fine art of juggling isn�t an easy task, but you�re right on track.  Keep it up and even you will start to defy gravity!",
+      "pay": 820,
+      "start_hour": 14,
+      "hours_per_day": 6,
+      "family_friends": 6,
+      "chance_card_frequency": 65,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "body": 3,
+        "charisma": 5,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -96,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 192,
+        "social_public": 120,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 1,
+            "text": "$me adds the ice cream to the mix and pulls off the juggling routine with style!  The children and employees are amazed and $me gets a $1000 bonus!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me adds the ice cream to the routine and it quickly becomes a melted mess!  The children begin to cry and the employees laugh at $me's incompetence.  $me loses a Charisma skill Point!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "Knowing the trouble that melted ice cream can do to a routine, $me grabs a couple of popped corn balls off of a nearby table.  Taking a bite out of each one during the act, $me manages to entertain everyone.  $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "Deciding that melted ice cream would ruin the act, $me picks up some plastic-covered popped corn balls and begins to juggle.  On the way into the air they pass through a nearby candle flame.  $me continues juggling the balls of fire until the routine is over.  The crowd loves it but, due to slightly singed fingertips, $me loses a Body skill point!"
+          }
+        },
+        "choice_a": "Ice Cream",
+        "choice_b": "Something Else",
+        "prompt": "While juggling at the SimCorps Annual \"Kids at Work\" dinner, one of the children requests that his ice cream cone be added to the objects $me is already juggling.  While the number of objects isn't an issue, ice cream is a tricky task.  Should $me agree to the ice cream or suggest something else in its place?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0xB423AD59",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Master of Ceremonies",
+      "description": "Your voice and presence has made you an easily recognizable entity and now everyone wants to have you on their stage.  Announcing winners, would-be�s and has-been�s will soon make you a household name!",
+      "pay": 1120,
+      "start_hour": 16,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 80,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "body": 4,
+        "charisma": 6,
+        "creativity": 6
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -72,
+        "energy": -120,
+        "fun": 72,
+        "social_public": 96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 2,
+            "text": "$me knows that this type of situation is exactly what keeps people glued to their seats and lets the loser grab the award.  The winner rushes onstage and wrenches it from the losing wenches hand and a struggle ensues.  $me gains a $2000 bonus for bringing the ratings up!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me lets the loser grab the award.  The winner rushes onstage and attempts to take what is rightfully hers.  The loser uses the award to knock the winner unconscious!  The ceremony is postponed and $me loses a Charisma skill point for letting things get out of hand!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me signals for a commercial break and calmly explains to the loser that this isn't going to make matters better, just more embarrassing and that $me agrees that she should have won.  The loser walks back to her seat and the ceremony continues without further interruption.  For handling the situation so well, $me gains a Charisma skill point!"
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me attempts to hold the loser back and hand the winner the award.  The loser turns on $me and attempts to wrench the award from $me's hand, accidentally knocking over the podium which falls on $me and causes a broken leg.  $me is unable to continue the show and loses a Body skill point!"
+          }
+        },
+        "choice_a": "Loser",
+        "choice_b": "Winner",
+        "prompt": "Just after $me reads the name from the envelope for the winner of the \"Best Actress\" award at the 5th annual \"Sims Superstar Awards,\" one of the non-winning nominees rushes onto the stage attempting to steal the award!  $me hand off the Simmy Award to the sore loser or try to hold on to it for the real winner?"
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0xD4631C0C",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Headliner",
+      "description": "You're on top of the world! At least, that's what the tabloids keep saying. Your every move is now photographed and talked about and frankly, it's flattering. Your name comes before anything else and you wouldn't have it any other way.",
+      "pay": 2540,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 10,
+      "chance_card_frequency": 75,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "body": 6,
+        "charisma": 8,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -96,
+        "energy": -96,
+        "fun": 168,
+        "social_public": 192,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me decides that his fans are the reason he's gotten to where he has. He gets on stage and tries to ignore the pain. With screams of adulation rushing over him, $me is able to deliver a top-notch performance while hiding his discomfort. $me gains a charisma skill point!"
+          },
+          "a_bad": {
+            "skills": {
+              "charisma": -1
+            },
+            "text": "$me decides that his fans are the reason he's gotten to where he has. He gets on stage and tries to ignore the pain. With screams of adulation rushing over him, $me is unable to focus on his performance and soon feels a wave of nausea. He throws up near the first row of audience members and staggers backstage. $me loses a charisma skill point!"
+          },
+          "b_good": {
+            "money": 10,
+            "text": "$me appears on stage, apologizes to his fans, and states that he'll have to cancel this one show due to a sudden sickness. The crowd is disappointed but the arena works out a new contract with $me that has him performing two additional shows. $me enjoys a healthy bonus payout of $10000 and the crowds are appeased."
+          },
+          "b_bad": {
+            "skills": {
+              "body": -1
+            },
+            "text": "$me appears on stage, apologizes to his fans, and states that he'll have to cancel this one show due to a sudden sickness. The crowd is disappointed and begins to riot. The few security guards that $me hired for the event are insufficient and several Sims, along with $me, end up injured. $me loses a body skill point!"
+          }
+        },
+        "choice_a": "Perform",
+        "choice_b": "Cancel",
+        "prompt": "$me is headlining a show at Sim Square Arena when he suddenly feels a sharp pain in his stomach. Is it the Mexican food he had for dinner? Something more ominous? The tickets have already been sold and $me has to now decide whether to perform through the pain or cancel the show. Which should he do?"
+      },
+      "vehicle_guid": "0x6C6CDEC6",
+      "outfit_guid": "0xF46C3CDD",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Prestidigitator",
+      "description": "You've made the SimCity water tower disappear in front of thousands of people. You've made the apparition of Bella Goth appear as smoke. You've made doubters believe and awed entire cities. In their eyes, you are a modern wizard.",
+      "pay": 3105,
+      "start_hour": 15,
+      "hours_per_day": 7,
+      "family_friends": 12,
+      "chance_card_frequency": 30,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "body": 6,
+        "charisma": 10,
+        "creativity": 8
+      },
+      "motives": {
+        "hunger": -72,
+        "thirst": -120,
+        "comfort": -96,
+        "hygiene": -72,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 216,
+        "social_public": 168,
+        "social_family": 144
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 25,
+            "text": "In front of a large crowd, $me disappears himself. The illusion astounds everyone and when $me appears in a completely different location several hours later, he gets a huge round of applause. The mayor gives $me the key to the city and a huge bonus of $25000!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "In front of a large crowd, $me disappears himself. He is not prepared for the sheer number of people, though, and some of the audience see through his illusion from an unexpected angle. Disgraced in the prestidigitation community, $me is forced to step back down to being a Headliner."
+          },
+          "b_good": {
+            "money": 20,
+            "text": "A large crowd assembles to watch as $me attempts to copy himself. Through a complex system of levers and pulleys (behind the scenes, of course), the illusion goes off without a hitch and $me is able to even have a conversation with himself before he turns back into one Sim. The crowd goes wild and ticket sales for $me's next tour skyrocket, landing $me a large bonus of $20000!"
+          },
+          "b_bad": {
+            "money": -3,
+            "text": "A large crowd assembles to watch as $me attempts to copy himself. The complex system of levers and pulleys (behind the scenes, of course) malfunctions, creating four versions of $me, only two of which have torsos. The crowd laughs at the mistake and $me is forced to cancel his next tour. Slow ticket sales mean $me loses $3000!"
+          }
+        },
+        "choice_a": "Disappear",
+        "choice_b": "Make two",
+        "prompt": "Each of $me's new illusions have been bigger and better than the last. $me decides to create one final illusion so big that it will never be forgotten. Should $me make himself disappear or create two of himself?"
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0x5423ABB9",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

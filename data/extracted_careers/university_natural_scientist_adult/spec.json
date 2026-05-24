@@ -1,0 +1,594 @@
+{
+  "name": "Natural Scientist",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0xEE70001C",
+  "career_reward_guid": "0xCEA505BB",
+  "career_top_memory_guid": "0xAEB8B63E",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Rat Keeper",
+      "description": "Yes, you tend rats for a living. It's not the greatest job, but at least it gets you started with a career in the biological sciences. The bites don't go too deep and no redness or irritation has started, so chances are you might live to see a promotion if you work on your skills.",
+      "pay": 325,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -240,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "Although he's very surprised to see the delivery person, $Me decides to let Mrs. Nippers have the pizza, anyway.  Mrs. Nippers is so energized by all the cheese, that she runs through her research work at double speed. After much explaining the scientists congratulate $Me on his instincts and quick thinking, earning $Me $Local:0 $SkillName:1."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 1
+            },
+            "text": "$Me hits the panic button and hopes the scientists will arrive in time before Mrs. Nippers drives herself crazy from pizza deprivation.  The scientists eventually come racing in, just as the worst of the scene is over. Impressed with his fortitude, the technicians explain that the prized rat is more important than anything else, and that any attempt to intervene could have traumatized Mrs. Nippers beyond recovery. $Me is heralded for his calmness under pressure and earns $Local:0 $SkillName:1."
+          },
+          "a_bad": {
+            "text": "While Mrs. Nippers is happily eating, she begins to look faint, gasping for breath and staggering around.  Suddenly, $Me's boss and the other scientists rush into the room.  Mrs. Nippers falls to the floor; she has suffered a heart attack, and is taken to the rat infirmary. Even though $Me was only trying to keep the rat happy, the lead technician explains to $Me, calmly, and quite loudly, that the lab may have lost one of its prized research subjects.  Without much debate, $Me is asked to leave the building and his position at the lab.\n"
+          },
+          "b_bad": {
+            "text": "$Me decides to wait for the technicians and supervisors to arrive, knowing he was told not to interact with Mrs. Nippers in any way, shape, or form. The lead technician arrives and screams in horror as she surveys Mrs. Nippers, slumped in a pizza-induced food coma, and unable to participate in research. The lead technician. informs $Me that Mrs. Nippers' health is worth more than her momentary happiness.  When all is said and done, Mrs. Nippers needs to be moved into a bigger cage, and $Me's lost his job."
+          }
+        },
+        "choice_a": "Let Her Eat",
+        "choice_b": "Call and Wait",
+        "prompt": "$Me has been left in charge of Mrs. Nippers, the laboratory's award-winning and very intelligent rodent. Since Mrs. Nippers is highly intelligent and mischievous but is fighting an intense cheese addiction, $Me has express instructions to stop any crafty prank she might pull. Suddenly, a delivery person appears at the door with an order of four extra cheese pizzas, charged to $Me's supervisor's account. Should $Me let Mrs. Nippers eat the pizzas and pay for them himself, or call a supervisor, upsetting Mrs. Nippers, but saving himself money?\n"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "sat"
+      ]
+    },
+    {
+      "title": "Algae Hunter",
+      "description": "Who knows what wondrous treasures lurk in our rivers and streams? The Algae Hunter, that's who! Your job is sample collection, your focus is algae. You don't perform any of the official tests yourself, but at least you have a job that lets you enjoy the great (slimy) outdoors.",
+      "pay": 483,
+      "start_hour": 8,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 1,
+        "body": 1,
+        "cleaning": 1
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -192,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -72,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "not used",
+        "choice_b": "not used",
+        "prompt": "Nat Sci Level 2 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "Nat Sci Level 2 not used"
+          },
+          "a_bad": {
+            "text": "Nat Sci Level 2 not used"
+          },
+          "b_good": {
+            "text": "Nat Sci Level 2 not used"
+          },
+          "b_bad": {
+            "text": "Nat Sci Level 2 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Clam Wrangler",
+      "description": "Let's face it: Clams are slippery little bivalves. Sometimes keeping their natural habitats in check requires a little wrangling, and that's where you come in. Long regarded as a jumping ground for the more prestigious careers in Natural Science, Clam Wrangling requires a strong body and quick reflexes. Work those skills and prestige may not be far off.",
+      "pay": 672,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 3,
+        "cleaning": 2
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": -192,
+        "hygiene": -192,
+        "bladder": -192,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -96,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ],
+      "chance_card": {
+        "choice_a": "not used",
+        "choice_b": "not used",
+        "prompt": "Nat Sci Level 3 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "Nat Sci Level 3 not used"
+          },
+          "a_bad": {
+            "text": "Nat Sci Level 3 not used"
+          },
+          "b_good": {
+            "text": "Nat Sci Level 3 not used"
+          },
+          "b_bad": {
+            "text": "Nat Sci Level 3 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Scatmaster",
+      "description": "You are a Scatmaster—a freelance specialist in animal droppings. Your work comes in many forms - from tracking animals to determining their dietary habits. You're one of the best at what you do. Because, lets face it—this is a pretty niche field.",
+      "pay": 787,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 3,
+        "body": 4,
+        "cleaning": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": -96,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -192,
+        "fun": -120,
+        "social_public": -120,
+        "social_family": -72
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ],
+      "chance_card": {
+        "choice_a": "not used",
+        "choice_b": "not used",
+        "prompt": "Nat Sci Level 4 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "Nat Sci Level 4 not used"
+          },
+          "a_bad": {
+            "text": "Nat Sci Level 4 not used"
+          },
+          "b_good": {
+            "text": "Nat Sci Level 4 not used"
+          },
+          "b_bad": {
+            "text": "Nat Sci Level 4 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Soil Identifier",
+      "description": "As a freelance Soil Identifier, you will be at the beck and call of construction teams, farmers, and city officials. Is it a Mesic sandy clay loam, or a Xeric loamy clay sand? To everybody else, it's just dirt. To you, it's SCIENCE!",
+      "pay": 945,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 2,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 5,
+        "logic": 1,
+        "cleaning": 5
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -240,
+        "bladder": -192,
+        "energy": -144,
+        "fun": -144,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 15000,
+            "text": "$Me informs the SimCity Mesozoic Reenactment Society, much to their dismay, that the site doesn't appear to have ever been home to prehistoric creatures of any importance. The SCMRS hang their over-sized costume dinosaur heads low in defeat and head off to the local baseball park for a rousing game of dinoball. $Me heads back to his office and finds an anonymous thank-you note, along with $$Money:0:1."
+          },
+          "a_bad": {
+            "job_level": -5,
+            "text": "$Me allows the construction to commence without delay, figuring that there's no reason to bother checking with an archeologist, or anyone with any specific scientific knowledge on the subject. However, it's later determined that the site was one of the last nesting grounds of the saber-toothed llama. $Me is shunned by the scientific community for allowing such an important site to be destroyed and is forced to resign his position."
+          },
+          "b_good": {
+            "skills": {
+              "logic": 2
+            },
+            "text": "Taking a big risk by putting a multi-million dollar construction contract on hold, $Me takes some soil samples to the resident archaeologist at the university. It turns out that the tar pits themselves actually contain rare fossilized skeletons from the Mesozoic era. Who knew? $Me announces the findings to both parties, and the SimCity Mesozoic Reenactment Society makes him an honorary lifetime member. $Me gains $Local:0 $SkillName:1."
+          },
+          "b_bad": {
+            "job_level": -5,
+            "text": "$Me decides to play it extra safe and sends some samples off to the university's archeology department. It is later determined that the site is of little to no archeological importance. However, hundreds of low income housing units have now been held up in development, and the construction company sues $Me's firm for the cost of the delay. $Me is forced to resign as part of the settlement."
+          }
+        },
+        "choice_a": "Allow to Proceed",
+        "choice_b": "Test Further",
+        "prompt": "As the resident soil expert, $Me's been called out to a construction site by the SimCity Mesozoic Reenactment Society to resolve a dispute over the historical significance of the soon to be demolished LandGraab Tar Pits. Construction is set to begin today, and based on the soil samples he's examined so far there appears to be no trace of prehistoric significance. Does he delay the construction to do some further tests, or allow the construction to proceed unhindered?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Rogue Botanist",
+      "description": "No more freelancing for you! You've found yourself a University sponsor, allowing you to do some real research of your own. The organization has deemed you their \"Rogue Botanist\", a suspicious yet handsomely paying title.",
+      "pay": 1134,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 4,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 6,
+        "body": 5,
+        "logic": 3,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -48,
+        "hygiene": -120,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 15000,
+            "text": "$Me gathers the plants, takes them back to the lab, and using the ichor from their stems is able to synthesize a polymer more resilient and wrinkle free than the finest polyester. $Me sells the patent for the process to a gigantic chemical corporation for $$Money:0:1."
+          },
+          "a_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$Me picks a few plants and brings them back to his lab. While dissecting the roots of a small specimen, he observes something writhing inside one of the pod-like leaves. Within seconds the pod explodes and fires a spore which lodges itself in $Me's nose. Unknown to $Me, the spore is a symbiotic organism which feeds off of brain waves. $Me will still lead a happy and productive life, but loses $Local:0 $SkillName:1 due to the brain drain."
+          },
+          "b_good": {
+            "job_level": 4,
+            "text": "$Me calls in the research team which determines that the plants are actually seedlings from a spore being carried on the spacecraft. Further, if the plants had been allowed to propagate unchecked, they would have soon released a toxic pollen into the groundwater that could have killed the entire population of Strangetown, and possibly, eventually, the entire planet. $Me is heralded as a savior of Sim kind, and is thusly promoted to Ecological Guru."
+          },
+          "b_bad": {
+            "text": "$Me radios in to the university's chemical research team, who in turn, take over the site and discover the first undeniable proof of life beyond SimCity. The chemical research team wins the Nobel Prize and each member goes down in history as a pioneer of a new age in scientific technology."
+          }
+        },
+        "choice_a": "Harvest",
+        "choice_b": "Call for Help",
+        "prompt": "$Me, still unclear as to why the University chose to give him the title of \"rogue\" botanist, has decided to play the part and venture deep into the uncharted deserts of Strangetown (against the advice of his superiors). While there he discovers a crash site, still smoldering with the wreckage of what he can only assume is an alien spacecraft. All around the craft, small iridescent plants have begun to sprout up. Should $Me harvest some for examination, or call in a research team?"
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA130",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Animal Linguist",
+      "description": "More than just sitting and talking with a parrot all day, the position of Animal Linguist is a prestigious and important job. You are tasked with finding semantic patterns in the sounds of all kinds of critters, with the hopes of someday creating a universal language to unite all fauna!",
+      "pay": 1344,
+      "start_hour": 10,
+      "hours_per_day": 7,
+      "family_friends": 6,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 6,
+        "body": 5,
+        "logic": 6,
+        "cleaning": 6
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -24,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 96,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me decides to continue his research, and low and behold, one of his colleagues, a Dr. Actnothing, publishes a similar paper the very same day. The paper, however, makes huge unsubstantiated claims about not only the linguistic capabilities of parrots, but about their rhetorical skills as well. In a career-ending paragraph, the scientist even suggests that parrots may have an innate understanding of the devil's advocate. With the rival scientist's career over, $Me takes a prime position in the scientific community and is promoted within the hour."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me decides to wait and research his findings more thoroughly. Unfortunately within the hour one of his colleagues publishes her findings in a paper entitled \"Mockingbird: They May not Sing, but They Certainly Taunt\". $Me is devastated as all of his past research is now effectively pointless. He decides that plants are much easier to talk to and demotes himself to Botanist."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me puts the finishing touches on his paper and sends an electronic version out into the community. Though some of his claims are clearly unsubstantiated, the work is immediately recognized as groundbreaking. An hour later he receives a phone call from a Dr. Morrow, who asks $Me to join him at his research facility as a permanent staff member. $Me accepts the position and the promotion to Unnatural Crossbreeder."
+          },
+          "b_bad": {
+            "skills": {
+              "logic": -2
+            },
+            "text": "$Me gathers up his scattered research and puts the finishing footnotes into his paper, entitled, \"If I Could Talk to the Animals: Guess What? I Can!\" He sends it off to a respectable electronic scientific journal and within the hour is the laughing stock of the scientific community. $Me loses the respect of his peers and $Local:0 $SkillName:1."
+          }
+        },
+        "choice_a": "Wait",
+        "choice_b": "Publish",
+        "prompt": "$Me believes he's finally made a distinction between parroted speak, and the actual linguistic capabilities of the Red-Beaked Macaw. His research is certainly not airtight, but considering that he's heard some of his colleagues are close to a similar breakthrough, he needs to decide whether to publish his findings now, or risk waiting until he can prove his theories more definitively."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x8CCFA223",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Unnatural Crossbreeder",
+      "description": "An opening at a suspicious, privately owned offshore laboratory? Sounds good to you! The pay is great, the ethics are lax, and you've got access to pretty much any equipment you could possibly want. Just watch out for the Possumfish. It bites.",
+      "pay": 1554,
+      "start_hour": 9,
+      "hours_per_day": 7,
+      "family_friends": 8,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 5,
+        "logic": 8,
+        "cleaning": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": -72,
+        "hygiene": -168,
+        "bladder": -192,
+        "energy": -120,
+        "fun": 24,
+        "social_public": 144,
+        "social_family": -48
+      },
+      "vehicle_guid": "0xEC860630",
+      "outfit_guid": "0x8CCFA223",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ],
+      "chance_card": {
+        "choice_a": "not used",
+        "choice_b": "not used",
+        "prompt": "Nat Sci Level 8 not used",
+        "outcomes": {
+          "a_good": {
+            "text": "Nat Sci Level 8 not used"
+          },
+          "a_bad": {
+            "text": "Nat Sci Level 8 not used"
+          },
+          "b_good": {
+            "text": "Nat Sci Level 8 not used"
+          },
+          "b_bad": {
+            "text": "Nat Sci Level 8 not used"
+          }
+        }
+      }
+    },
+    {
+      "title": "Dinosaur Cloner",
+      "description": "I mean, come on—everybody knows how to make dinosaurs. Find a DNA sample, splice and create a cloning vector, integrate the DNA into bacterial cells to accelerate growth . . . You know, easy stuff. But the real fact of the matter is that nobody has had the guts or a large enough financial endowment before. You've got both.",
+      "pay": 2283,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 10,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 9,
+        "body": 6,
+        "logic": 10,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": 48,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -144,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "$Me raids the lab's vaults of the remaining amber, sets the reanimation matrix, calculates the viral growth patterns (given the amber's rate of decay in the standard 7g vortex), crosses his fingers and electrifies the petrified DNA. The ancient molecules whir to life, spinning and combining, following the pattern set forth for them first by nature and now by $Me himself. $Me finds himself staring down at a new horizon of a scientific age. The University agrees and gives $Me a grant for $$Money:0:1."
+          },
+          "a_bad": {
+            "money": -25,
+            "text": "$Me succeeds, and within hours has a very small but very strong Tyrannosaurus Rex. The baby Lizard King, however, is not only very angry but genetically unstable, and things quickly get out of hand. Before eventually disintegrating back to the pile of agar from which it came, the dinosaur destroys $Me's lab, and much of the research facility. $Me has wasted all of the University's supply of rare amber, for which he loses his grant, amounting to $$Money:0:1."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me decides it's probably best to leave the amber for further research. He spends the rest of the day preparing the synthetic sample, but the time waiting allows him to rethink the genetic matrix necessary for the collusion to hold form under pressure. $Me comes to the realization that a successful environment for his experiment is still years down the road, but that more importantly, the environment isn't ready to support wild dinosaur life. $Me decides to do something about it and becomes an Ecological Guru."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "text": "The matrix for the synthesis process turns out to not only be highly unstable, but also extremely flammable. A single electric spark from the Reanimation Reactor ignites the row of Petri dishes and within minutes the lab is engulfed in flames. The lab  burns to the ground and though not willing to lose $Me entirely, the facility demotes him to Crossbreeder."
+          }
+        },
+        "choice_a": "Use Amber",
+        "choice_b": "Synthesized Materials",
+        "prompt": "Deep in the bowels of the University's most top secret bio-mechanical research institute, $Me has unearthed a process through which the first total reconstruction of a Tyrannosaurus Rex, without the aid of cybernetics, may finally be possible. However, the process will require all the fossilized amber remaining in the lab's vault, or alternatively and more dangerously, a computer synthesized reanimation core. Should $Me resurrect the Lizard King using the raw amber, earmarked for research, or the unstable synthesized material?"
+      },
+      "vehicle_guid": "0xCC69FDA3",
+      "outfit_guid": "0x8CCFA223",
+      "work_days": [
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Ecological Guru",
+      "description": "Your breath is the wind, your body the earth. Your voice is the call of the wild. You are . . . the Ecological Guru. You tell people to change their environmental practices—and they listen. March yourself out on the world and make a difference—you're a veritable force of nature.\n",
+      "description_female": "Your breath is the wind, your body the earth. Your voice is the call of the wild. You are . . . the Ecological Guru. You tell people to change their environmental practices—and they listen. March yourself out on the world and make a difference—you're a veritable force of nature.",
+      "pay": 10497,
+      "start_hour": 12,
+      "hours_per_day": 21,
+      "family_friends": 12,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 10,
+        "body": 8,
+        "logic": 10,
+        "cleaning": 8
+      },
+      "motives": {
+        "hunger": 240,
+        "thirst": 240,
+        "comfort": 240,
+        "hygiene": -240,
+        "bladder": 240,
+        "energy": 240,
+        "fun": 240,
+        "social_public": 240,
+        "social_family": 240
+      },
+      "vehicle_guid": "0xAD0AB49C",
+      "outfit_guid": "0x8EBE06F7",
+      "work_days": [
+        "wed"
+      ],
+      "chance_card": {
+        "choice_a": "Not used",
+        "choice_b": "not used",
+        "prompt": "NatSci Level 10 not used.",
+        "outcomes": {
+          "a_good": {
+            "text": "NatSci Level 10 not used."
+          },
+          "a_bad": {
+            "text": "NatSci Level 10 not used."
+          },
+          "b_good": {
+            "text": "NatSci Level 10 not used."
+          },
+          "b_bad": {
+            "text": "NatSci Level 10 not used."
+          }
+        }
+      }
+    }
+  ]
+}

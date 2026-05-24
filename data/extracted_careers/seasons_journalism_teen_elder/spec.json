@@ -1,0 +1,196 @@
+{
+  "name": "Journalism",
+  "age_range": "TeenElder",
+  "handle": "EA",
+  "guid": "0x5240E212",
+  "upgrades_to_guid": "0x7240D944",
+  "motives_baseline": {
+    "hunger": -125,
+    "thirst": -30,
+    "comfort": -250,
+    "hygiene": -75,
+    "bladder": -200,
+    "energy": -250,
+    "fun": -100,
+    "social_public": 100,
+    "social_family": -75,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Yearbook Club Supervisor",
+      "description": "Pictures need to be in the right place and names properly aligned. It's a lot of busy work, but every journalist starts somewhere.",
+      "pay": 57,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -192,
+        "thirst": -168,
+        "comfort": -72,
+        "hygiene": -72,
+        "bladder": -168,
+        "energy": -96,
+        "fun": -48,
+        "social_public": 96,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 60,
+            "text": "$me isn't about to face the principal's wrath, so he picks up the phone and recalls the yearbook from the publisher. While waiting for the publisher to email the files over, $me looks over his versions of the yearbook and notices something odd - the principal's picture is normal, not replaced with the toilet. $me calls the publisher and they admit to swapping out the photos as a joke. $me brings the school district's legal advisors into the fray and within minutes the publisher agrees to pay for the entire yearbook printing, which leaves enough money in the school budget for the principal to award $me a bonus of $60 Simoleons!"
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$me places a call to the publisher and recalls the yearbook, then proceeds to phone the principal to ask for a bit more money from the school district's budget. After explaining the situation, the principal is livid - he doesn't care about the picture, because in his words he's \"not some silly child\". The money spent to recall and re-edit the yearbook will cost the district a bit too much and some jobs will need to be eliminated. $me is fired!"
+          },
+          "b_good": {
+            "skills": {
+              "charisma": 1
+            },
+            "text": "$me knows the school district cannot afford a yearbook recall, so he takes a chance and tells the publisher to move ahead with the printing. Knowing it's probably best not to leave things to chance, $me also calls the principal and tells him about the unfortunate error. The principal is a bit annoyed at first, but he ultimately comes around when $me makes a normally lame joke about toilets and flushing. Before the phone call ends, the principal thanks $me for making the difficult decision to save the school district money, even at the chance of losing his job. $me earns a Charisma Skill Point."
+          },
+          "b_bad": {
+            "money": -97,
+            "text": "$me assumes the principal would rather the school stay within budget than have his picture appear correctly in the yearbook, so he calls the publisher and tells them to proceed with the printing. The publisher, not eager to be blamed for the picture swap, calls the principal up as well and explains the situation from their perspective. The principal isn't pleased at all. He calls $me into his office and orders him to recall the yearbook at his own personal expense. $me pays $97 Simoleons for the yearbook reprint!"
+          }
+        },
+        "choice_a": "Recall the Yearbook",
+        "choice_b": "Leave it in",
+        "prompt": "$me is just about to sign off on this year's yearbook for final printing when one of the editors makes a startling discovery - somebody replaced the principal's picture with an image of a toilet. The joke could cost $me his job and all the students could face serious detention time. On the other hand, the yearbook is already over budget and the principal may find it funny, especially in light of the money that would be saved. Should $me recall the yearbook to edit the image, or let it remain and hope for the best?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Blog Writer",
+      "description": "The internet is a vast place just screaming for writers to come forth and write about everything on their minds. With a little creativity you can go far.",
+      "pay": 84,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 1,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -120,
+        "comfort": -48,
+        "hygiene": -192,
+        "bladder": -168,
+        "energy": -96,
+        "fun": 48,
+        "social_public": 168,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me isn't sure what to do, until one of his favorite companies - the Lazy Beans Bean Bag Company - sends him an email asking for ad space. $me has written numerous articles about the importance of a good bean bag, so he knows having ads for Lazy Beans is completely appropriate. Readers totally agree - the ads start bringing in a great deal of money and the message boards contain very few complaints. Banner ads are a big win! $me earns a Creativity Skill Point."
+          },
+          "a_bad": {
+            "job_level": -2,
+            "text": "$me figures banner ads will bring in the most money for the least effort, so he posts a link on the site asking for potential advertisers. No businesses email the Blog, but complaints from readers begin flooding in. In fact, readers are not only complaining, but they are offering alternatives, most notably t-shirt sales. The owners of the blogging service aren't too pleased with $me's controversial decision and the staff decides it would be best if he went elsewhere -- $me is fired!  "
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$me has a few great t-shirt ideas floating around in his head and he makes the decision to begin selling t-shirts. The readers react more than favorably and the initial number offered on the site sell out before $me can even order them from the manufacturer. In fact, $me believes t-shirt sales will continue so well, that he may be able to get his own website. A consortium of online writers agree and they ask $me to join them -- $me is promoted to Internet Movie Critic!"
+          },
+          "b_bad": {
+            "money": -220,
+            "text": "$me proposes t-shirt sales as a way to cover the cost of site maintenance, but the idea isn't too popular. Apparently, one of the other bloggers already sells t-shirts on her own website and she isn't too keen on the idea of a new competitor. Furthermore, the hassles of t-shirt sales go above and beyond the time $me was willing to spend. Until $me is able to come up with a better option, the blogging service firmly requests $me pay $220 Simoleons to cover the cost of the blog's hosting."
+          }
+        },
+        "choice_a": "Host Banner Ads",
+        "choice_b": "Sell T-Shirts",
+        "prompt": "$me's Blog is starting to get a decent amount of website traffic, which means site maintenance costs are going up. There are two ways to cover the costs: $me can begin using banner ads on the site, or he can begin selling t-shirts. Both options have proven to be successful, though banner ads may anger the readers, and t-shirt sales can be a bit of a hassle. What should $me do to cover the website costs?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Internet Movie Critic",
+      "description": "Perks like free movie passes and buttered popcorn make the business of reviewing films -- both good and bad ones -- a nice gig.",
+      "pay": 115,
+      "start_hour": 15,
+      "hours_per_day": 3,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "charisma": 1,
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": 48,
+        "thirst": 24,
+        "comfort": 72,
+        "hygiene": -96,
+        "bladder": -192,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -240,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$me loves free movie passes, but the continued success of the site, bolstered by honest reviews, is what he values most. As soon as the review is posted the advertising firm calls to demand the removal of the review from the website. $me refuses to back down and they threaten to stop sending movie passes. The advertising firm realizes $me is serious, and they rescind their threat - they need $me to keep writing reviews for his readers, even at the risk of the occasional bad one. It's a big win for $me! $me earns a Creativity Skill Point."
+          },
+          "a_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$me posts his negative review and, surprisingly enough, complaints begin filing in from the readers. Many of them saw the movie as well and they think $me is not only being entirely too harsh, but is probably just writing the negative review to be negative for once. Unable to persuade the readers otherwise on the message boards, $me is left with nothing to do but sit back and sulk at his desk. $me loses a Creativity Skill Point."
+          },
+          "b_good": {
+            "money": 275,
+            "text": "$me figures it's best to keep the advertising firm happy, and besides, it isn't like a positive review for a bad movie will end the world. Quite the opposite happens, in fact. The movie has record breaking day one sales - it's the bad movie turned blockbuster hit of the summer - and $me wrote one of the only positive reviews. Readers flock to his site to read the review and website traffic increases exponentially. The increase in site traffic causes ad revenue to increase as well and $me heads home with a bonus of $275 Simoleons!"
+          },
+          "b_bad": {
+            "job_level": -3,
+            "text": "$me posts the positive review of the movie and his worst fears come to life. 99% of film reviewers panned the film. To make matters worse, the advertising firm that gave $me the tickets publicly apologized for promoting the film, cancelled their television ads, and warned citizens not to watch the movie. Unfortunately, this leaves $me in a very, very small minority and he is discredited as a worthy film critic --- $me is fired!"
+          }
+        },
+        "choice_a": "Write an Honest Review",
+        "choice_b": "Write a Positive Review",
+        "prompt": "$me has just seen one of the worst films in years and it's time to write the review. Unfortunately, the advertising company that gives him the free press movie tickets doesn't look too favorably upon those who write scathing reviews. If $me writes an honest review, the tickets may stop coming. Then again, if he writes an extremely positive review, his readers may stop coming. What should $me do?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    }
+  ]
+}

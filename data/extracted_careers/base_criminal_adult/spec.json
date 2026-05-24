@@ -1,0 +1,620 @@
+{
+  "name": "Criminal",
+  "age_range": "Adult",
+  "handle": "EA",
+  "guid": "0x6C9EBD0E",
+  "career_reward_guid": "0xCC16D816",
+  "motives_baseline": {
+    "hunger": 0,
+    "thirst": 0,
+    "comfort": 0,
+    "hygiene": 0,
+    "bladder": 0,
+    "energy": 0,
+    "fun": 0,
+    "social_public": 0,
+    "social_family": 0,
+    "environment": 0,
+    "mental": 0
+  },
+  "levels": [
+    {
+      "title": "Pickpocket",
+      "description": "Entry-level two-bit thief—but you are your own boss. Dexterity and physical speed are obviously important. A certain amount of creativity is helpful, too, if you are going to distract those marks while you dip into their pockets.",
+      "pay": 196,
+      "start_hour": 11,
+      "hours_per_day": 6,
+      "family_friends": 0,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -240,
+        "thirst": -240,
+        "comfort": -120,
+        "hygiene": -240,
+        "energy": -192,
+        "fun": 120,
+        "social_public": -120,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 130,
+            "text": "$Me pulls the old \"bump and grab.\" Brushing up against the fat cat he deftly slips the broker's billfold out of his breast coat pocket before fading back into the faceless crowd. $Me picks up an extra §130 for the day, easy money as always."
+          },
+          "a_bad": {
+            "money": -196,
+            "text": "$Me pulls the old \"bump and grab.\" Brushing up against the fat cat he deftly slips the broker's billfold out of his breast coat pocket before fading back into the faceless crowd. Once alone $Me opens the wallet, only to find it empty, but even worse is that it appears as though the supposed \"broker\" pulled the same heist on him! Duped, $Me shuffles off to a local coffee shop, having lost a day's pay."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me slips in behind the designer clad woman, matching her stride. As they reach an intersection, the socialite instinctively turns her head to check for traffic, giving $Me all the time he needs to lift the woman's wallet and disappear amongst the masses. Alone in a dark alleyway $Me sorts through his take and finds a \"business\" card for an up-and-coming mobster. $Me gives the guy a call and talks his way into a promotion to Bagman."
+          },
+          "b_bad": {
+            "text": "$Me slips in behind the designer clad woman, matching her stride. As they reach an intersection, the socialite instinctively turns her head to check for traffic, giving $Me all the time he needs to lift the woman's wallet and disappear amongst the masses. Alone in a dark alleyway $Me sorts through his take, finding only lipsticks and compacts. The take is disappointing, but no harm done, and $Me heads back out to the streets."
+          }
+        },
+        "choice_a": "Stockbroker",
+        "choice_b": "Socialite",
+        "prompt": "$Me hits the crowded downtown streets and immerses himself in the steady flow of banker types and wealthy socialites, all ripe for the picking. He zeroes in on a couple of targets, and the only decision left is whether to go for the tall stockbroker in pinstripes, or the flashy woman with the designer handbag and oversized sunglasses."
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Bagman",
+      "description": "You're a foot soldier for a small-time mobster—making pickups and deliveries of dirty cash and \"sensitive merchandise.\" You'll need to be quick on your feet to avoid the heat and rival punks. Work on your body skill will definitely pay off.",
+      "pay": 280,
+      "start_hour": 17,
+      "hours_per_day": 8,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "motives": {
+        "hunger": -168,
+        "thirst": -120,
+        "comfort": -72,
+        "hygiene": -240,
+        "energy": -192,
+        "fun": 72,
+        "social_public": -48,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_bad": {
+            "money": -500,
+            "text": "$Me spends the next few hours coming up with a likely story, and planning on sticking with it, heads into his mobster boss' office. $Me claims that the recent repair work on his car must have damaged the exhaust system, and that it appears as though the canary expired due to carbon monoxide poisoning. The mobster isn't buying a word of it though. He charges $Me §500 to replace the bird and informs him that he's on thin ice and better not mess up again."
+          },
+          "b_good": {
+            "money": 1250,
+            "text": "$Me quickly finishes up his remaining deliveries, picks up an oversized length of netting, and heads out to the SimCity Wildlife Preserve. He traipses about in the forest for a while without seeing a single canary, but just as he's ready to throw in the towel, he spots one sitting peacefully on a low hanging branch of a nearby willow tree. A few minutes later and $Me is back on the road, canary in hand, heading to his drop off point. The collector recognizes immediately that the bird is not the same bird she arranged to purchase, but informs $Me that she actually likes his bird better. Relieved, $Me buries the expired canary and heads back into town with a §1,250 bonus."
+          },
+          "b_bad": {
+            "money": -750,
+            "text": "$Me quickly finishes up his remaining deliveries, picks up an oversized length of netting, and heads out to the SimCity Wildlife Preserve. He traipses about in the forest for a while without seeing a single canary, but just as he's ready to throw in the towel, he spots one sitting peacefully on a low hanging branch of a nearby willow tree. A few minutes later and $Me is back on the road, canary in hand, heading to his drop off point. The collector isn't fooled for a minute--the canary she agreed to purchase was a near identical match to a bird her grandmother had kept during her youth. She forces $Me to pay for the canary's funeral arrangements, and $Me is out §750."
+          },
+          "a_good": {
+            "text": "$Me spends the next few hours coming up with a likely story, and planning on sticking with it, heads into his mobster boss' office. $Me claims that the recent repair work on his car must have damaged the exhaust system, and that it appears as though the canary expired due to carbon monoxide poisoning. The mobster vows to get even with the repair shop, and $Me leaves her office, deciding that the fate of the implicated mechanic is out of sight and therefore out of mind."
+          }
+        },
+        "choice_a": "Lie",
+        "choice_b": "Replace",
+        "prompt": "$Me's \"employer\" has him delivering an endangered SimCity canary, notoriously difficult to catch in the wild, to a well known private \"collector\" of rare species. $Me's been given a long list of care instructions and some packets of canary food, as well as a dozen additional deliveries on top of his normal routes. Hours into his day, he realizes that he's been neglecting the canary, and when he goes to check on it in the trunk, discovers it lying motionless at the bottom of its cage. $Me's in trouble, and can't possibly admit the truth to the parties involved. Should he lie about the circumstances surrounding the bird's death, or head to the wilderness and try to catch a replacement?"
+      },
+      "vehicle_guid": "0x0C85AE14",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Bookie",
+      "description": "Make book on the dog track, horse races, and stadium games—where, one way or another, \"the house\" always wins. And this time \"the house\" is you. You never know when something may go wrong that requires some fast talking, so keep those creativity skills sharp.",
+      "pay": 385,
+      "start_hour": 11,
+      "hours_per_day": 7,
+      "family_friends": 0,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 1
+      },
+      "motives": {
+        "hunger": -144,
+        "thirst": -168,
+        "comfort": 120,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -192,
+        "fun": 120,
+        "social_public": 96,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 2000,
+            "text": "$Me figures what the family doesn't know won't hurt 'em. He writes up a fake ticket, as though he'd paid off the winnings the day before his regular met her untimely doom, hands in her paperwork as usual when the runner comes to pick it up, and goes about his business: 2,000 Simoleons richer."
+          },
+          "a_bad": {
+            "money": -1000,
+            "text": "$Me figures what the family doesn't know won't hurt 'em. He writes up a fake ticket, as though he'd paid off the winnings the day before his regular met her untimely doom, hands in her paperwork as usual when the runner comes to pick it up, and goes about his business. Unfortunately, \"what the family doesn't know\" could fit inside an empty shell casing. $Me's boss looks through his paperwork and knows immediately that he could have never paid out the winnings in time. $Me's dragged into the back room of the 444 Club. There he turns over the two grand plus a hefty 50 percent interest penalty and is shown to the door: 1,000 Simoleons in the red."
+          },
+          "b_good": {
+            "money": 2000,
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$Me counts out the winnings and heads to the 444 Club, the base of operations for the local family's \"business\". He greets the doormen and is escorted to the backroom, where he explains the situation to the boss and drops a roll of 1000 simoleons in front of her. She waves her hand and in a gruff voice informs $Me that she is pleased with his loyalty. She hands the cash back to $Me and dismisses him. $Me leaves the club with §2,000 and 1 Creativity point."
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -1
+            },
+            "text": "$Me counts out the winnings and heads to the 444 Club, the base of operations for the local family's \"business\". He greets the doormen and is escorted to the backroom, where he explains the situation to the boss and drops a roll of 1000 simoleons in front of her. She waves her hand and in a gruff voice informs $Me that the winnings really belong to her and the family. $Me has no choice but to turn over all the winnings and lose 1 Creativity skill point."
+          }
+        },
+        "choice_a": "Keep",
+        "choice_b": "Split",
+        "prompt": "A few days ago one of $Me's regulars picked a long shot nag to win and ended up winning herself a couple of grand, but before she could collect, she managed to get herself into some \"trouble\",  which led to the accidental explosion of her car. $Me has effectively inherited the money, and if he were to pocket the winnings himself no one would be the wiser, though he could also earn some street rep by splitting the winnings with his boss."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Con Artist",
+      "description": "Run schemes, scams, and swindles—anything to separate a naïve Sim from hard-earned cash. Profits increase, but this job needs inspired thinking and the power to persuade others.",
+      "pay": 490,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 1,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "creativity": 3
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -168,
+        "comfort": 144,
+        "hygiene": -24,
+        "bladder": -72,
+        "energy": -144,
+        "fun": 120,
+        "social_public": 240,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 8000,
+            "skills": {
+              "creativity": 1
+            },
+            "text": "$Me opens up shop, and within an hour already has his first pair of suckers. He sells them some forged time-share paperwork, some imaginary stock in their local shopping mall, and even ends up throwing in a non-existent speed boat. When all is said and done, $Me's conned them out of §8,000. Job well-done, he closes down the store front, pockets the cash, and earns 1 Creativity point, ready to scam another day."
+          },
+          "a_bad": {
+            "money": -5000,
+            "text": "$Me opens up shop, and within an hour already has his first pair of suckers. He sells them some forged time-share paperwork, some imaginary stock in their local shopping mall, and even ends up throwing in a non-existent speed boat. $Me thanks the elderly couple and shows them to the door, but the couple is cagier than $Me suspected. They immediately take the paperwork to a lawyer, and the cops arrive at $Me's \"office\" door before he's even had time to cash the check. $Me is caught red handed and has to hire a shyster attorney to beat the 13 counts of fraud the DA has filed against him. $Me is out §5,000."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "$Me sets his sights on the easy money of the insurance scam, and the nice thing about it is that $Me knows most insurance companies are bigger crooks than he could ever be, so he doesn't even have to feel guilty about it. Today $Me's chosen one of the more affluent areas, and has donned the guise of a fine art and antiquities appraiser, who happens to also sell expensive insurance policies. At the first door $Me approaches, he is met by a large woman in a silk robe wearing nearly a pound of heavy gold chains and rings. She sees through the scam right away, but tells $Me that her private driver has recently met an untimely end, so she's in the market for a new one. $Me accepts the position and is promoted to Getaway Driver."
+          },
+          "b_bad": {
+            "skills": {
+              "creativity": -2
+            },
+            "text": "Street after street, door after door, walking until he's no longer able to feel his feet, and $Me hasn't sold a single insurance policy, not a single simoleon conned. It looks like while $Me was busy refining the good old scams, the whole of SimCity got wise to them. $Me's lost his touch as well as 2 Creativity skill points."
+          }
+        },
+        "choice_a": "Time-Share",
+        "choice_b": "Insurance",
+        "prompt": "As of late, pickings have been thin in the con-artist racket. The Vice squad has been breathing down $Me's neck, and the consumer affairs committee has launched an aggressive television ad campaign warning would-be victims to the dangers of recent confidence schemes. $Me has a few tricks left up his sleeve though. A contact has offered him some office space that might work well as the pretext for a classic vacation time-share scam (a sure fire way to swindle the elderly out their retirement funds), or seeing as times are tough, $Me could go with the old door-to-door insurance policy scheme."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0x6CC1394A",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Getaway Driver",
+      "description": "From two-bit crook to three-bit crook. To succeed as a driver, you'll need some strong physical skills and a mechanic's knowledge. But you want to get in on the main action, right? Work on your skills to show the boss how indispensable you are.",
+      "pay": 595,
+      "start_hour": 22,
+      "hours_per_day": 8,
+      "family_friends": 2,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 2,
+        "body": 1,
+        "creativity": 4
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 192,
+        "hygiene": -192,
+        "bladder": -120,
+        "energy": -144,
+        "fun": 48,
+        "social_public": -72,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 5000,
+            "skills": {
+              "mechanical": 1
+            },
+            "text": "$Me hits the gas and guns it for the turnpike, only to find that there's a small police roadblock across the on-ramp. He buckles his five-point racing harness, pulls his leather racing gloves tight and drops the hammer. They break through, but soon have a contingent of highway patrol on their tail. With nothing to lose, $Me pushes the car to its limit, weaving in and out of traffic, crossing the median, dodging spike strips, and after an hour of dangerous pursuit the cops are forced to call off the chase. In the clear, $Me heads to the rendezvous point. The team gives him a double cut of the loot, and $Me walks away with §5,000 and 1 Mechanical skill point."
+          },
+          "a_bad": {
+            "job_level": -5,
+            "text": "$Me hits the gas and guns it for the turnpike, only to find that there's a small police roadblock across the on-ramp. He buckles his five-point racing harness, pulls his leather racing gloves tight and drops the hammer. They break through, but soon have a contingent of highway patrol on their tail. With nothing to lose, $Me pushes the car to its limit, weaving in and out of traffic, crossing the median, and dodging spike strips, but after a few hours of hot pursuit the engine sputters and dies, out of gas. $Me and the rest of the crew vanish over the guard rails and into the surrounding city, but are forced to abandon the merchandise and the car. $Me makes it out safely, but nobody wants to hire a getaway driver who can't get away. $Me has lost his job."
+          },
+          "b_good": {
+            "job_level": 1,
+            "text": "Already halfway through the intersection, $Me pulls the parking brake, skids through the turn, nearly hitting a baby carriage, goes through a stand of watermelons, and rumbles right over a fishmonger's wooden cart. He hits the windshield wipers to clear the watermelon rinds and fish carcasses, and checks his rearview mirror. The cops are nowhere to be seen. $Me and the team of bank robbers drive off towards the horizon and the rendezvous point. The crew is impressed, and seeing that they lost one of their members during the heist, they ask $Me if he'd like to try it for \"real\" next time. $Me accepts and is promoted to Bank Robber."
+          },
+          "b_bad": {
+            "job_level": -1,
+            "skills": {
+              "mechanical": -1
+            },
+            "text": "Already halfway through the intersection, $Me skids through the turn, nearly hitting a baby carriage, goes through a stand of watermelons, and rumbles right over a fishmonger's wooden cart. He hits the windshield wipers to clear the watermelon rinds and fish carcasses, but as he looks down an alleyway, a large garbage truck pulls out in front of him. Unable to stop in time, $Me pulls the parking brake and skids into the back of the truck. The three bank robbers are knocked unconscious. $Me frees himself from the wreckage and drags one of the robbers from the passenger seat into the driver's seat, before skirting the garbage truck and disappearing into the crowd. The cops converge and sort out the criminals from the rest of the garbage, but $Me loses 1 Mechanical skill point and is demoted back to Con Artist. "
+          }
+        },
+        "choice_a": "Turnpike",
+        "choice_b": "Surface Streets",
+        "prompt": "Speeding down inner-city streets, $Me's on the getaway and heading to the bank job team's rendezvous point. Something went wrong during the heist: $Me's car is occupied with only 3 of the 4 team members he'd dropped off before the job, and one of them is injured.  Also, they only managed to make it out with 20K in hard currency. Thinking that the cops might be on to them, and therefore onto their escape route, $Me decides to change the plan, but isn't sure whether to take the turnpike or head down the narrow section of cobblestone surface streets."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACCFBA59",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Bank Robber",
+      "description": "Instead of just driving the money away, now you're inside the SimCity First National Bank when it goes down—which cuts you in for a bigger slice. But you'd like to try your hand at some sneakier, more challenging crimes. Better brains, brawn and buddies will move you up.",
+      "pay": 742,
+      "start_hour": 15,
+      "hours_per_day": 8,
+      "family_friends": 3,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 0,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 2,
+        "creativity": 5
+      },
+      "motives": {
+        "hunger": -120,
+        "thirst": -72,
+        "comfort": -192,
+        "hygiene": -120,
+        "bladder": -120,
+        "energy": -96,
+        "fun": 72,
+        "social_public": -120,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "The heist appears to be going as planned, and with all the customers and staff obeying orders, $Me has some free time on his hands, so he decides to do a little browsing of the customers' own personal belongings. $Me suddenly comes to the realization that stealing from other Sims is much easier and far less dangerous than robbing banks. Once the job is done, and the group is in the clear, $Me announces to the other members his intentions to move on to bigger and better things, thusly promoting himself to Cat Burglar."
+          },
+          "a_bad": {
+            "money": -15000,
+            "text": "The heist appears to be going as planned, and with all the customers and staff obeying orders, $Me has some free time on his hands, so he decides to do a little browsing of the customers' own personal belongings. He pockets a few necklaces and a decent sized wad of cash, but while he's busy acting like a kid in a candy store, the bank manager has \"managed\" to hit the silent alarm, and the SWAT team has surrounded the building. Outnumbered, and facing superior fire power, $Me and his accomplices are forced to give themselves up. $Me loses §15,000 in bail and lawyers' fees."
+          },
+          "b_good": {
+            "money": 10000,
+            "text": "The team goes into motion. $Me and the demolitions expert move to the elevator and on down to the vault. All $Me has to do is set a few charges, keep track of a few wires, and then let the expert handle the rest. Once everything is set, they back up to a safe distance and blow the vault door. $Me steps inside and packs up the bearer bonds they came for, but also finds a nice stack of unmarked simoleons in one of the low security locker boxes. $Me decides that the unmarked bills should be their own little secret, hazard pay for having to work with explosives and all. They split the loot and $Me takes home an extra §10,000."
+          },
+          "b_bad": {
+            "job_level": -6,
+            "skills": {
+              "body": -2
+            },
+            "text": "The team goes into motion. The vault poses no problem, and in minutes they're in and have packed up the bearer bonds they'd come to steal. On the way out, $Me pockets a stack of simoleons, but keeps them to himself for a little extra \"hazard\" pay. Halfway to the rendezvous point the getaway car is suddenly surrounded by patrol cars, and the leader of the job knows something must be up. She grabs $Me's bag and finds the stack of marked bills, as well as the radio transmitter it contains. Before $Me knows what's hit him, the getaway car has swung into a dark alley, and $Me is thrown out of the moving car. $Me loses his job and 2 Body skill points."
+          }
+        },
+        "choice_a": "Look-out",
+        "choice_b": "Vault",
+        "prompt": "During the final set-up meeting for the upcoming heist, $Me is informed that a member of the team has been taken ill and won't be coming with them, but that the job will go down as planned. New roles are discussed, and some of the more experienced members of the team will be forced to pick up some of the slack, but it's left up to $Me whether he wants to be a lookout in charge of crowd control or if he'd rather help out the demolitions expert with cracking the bank vault."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACCFBA59",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Cat Burglar",
+      "description": "Higher scores, but more risk involved. Suddenly you're on the night shift. You cannot afford to let physical energy flag, or you'll botch a job. Mechanical skills are handy to keep your tools in good order and some creative problem solving will help you stay out of the slammer. Your friends are coming in very handy—more can only help.\r",
+      "description_female": "Higher scores, but more risk involved. Suddenly you're on the night shift. You cannot afford to let physical energy flag, or you'll botch a job. Mechanical skills are handy to keep your tools in good order and some creative problem solving will help you stay out of the slammer. Your friends are coming in very handy—more can only help.",
+      "pay": 896,
+      "start_hour": 21,
+      "hours_per_day": 6,
+      "family_friends": 3,
+      "chance_card_frequency": 15,
+      "pto": 15,
+      "life_score": 50,
+      "skill_reqs": {
+        "mechanical": 4,
+        "body": 5,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -24,
+        "comfort": -192,
+        "hygiene": -96,
+        "bladder": -24,
+        "energy": -120,
+        "fun": 144,
+        "social_public": -168,
+        "social_family": -48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 20,
+            "skills": {
+              "body": 1
+            },
+            "text": "Flipping and twisting through the conveniently criss-crossed laser beams, $Me executes a gold medal caliber floor routine. He also wonders briefly why laser security systems always seem to be set up with gaps in them, instead of just making an impenetrable wall with the beams, but he decides not to look a gift horse in the mouth. Having earned 1 Body skill point, $Me retrieves the diamond, makes a hasty retreat, and fences the ice for a cool §20,000."
+          },
+          "a_bad": {
+            "skills": {
+              "body": -2
+            },
+            "text": "$Me catapults himself into action, but midway through his floor routine he stumbles through a back half spring, triggering the museum's alarm and smashing into the glass display case. The security cage drops around the diamond, and $Me only nearly avoids being crushed beneath it. He has just enough time to smash through a window and leap the two stories down into the garden below. It's a long drop, and $Me doesn't stick the landing. He crashes into a manicured shrub in the shape of a llama, but manages to drag himself away under cover of darkness, keeping his freedom, but losing 2 Body skill points."
+          },
+          "b_good": {
+            "money": 20,
+            "skills": {
+              "mechanical": 2
+            },
+            "text": "$Me readies the suction cup crossbow and attaches its flexible retractable cable. He surveys the lattice of security beams, and wonders only briefly why the lasers around important artifacts aren't ever simply installed in an impenetrable row. $Me finds a decent path for the glass display case to pass through and takes aim with the crossbow. He scores a direct hit on the display case and with a quick flick of his wrist has the glass box, and the diamond, in hand. $Me earns 2 Mechanical skill points and makes a stealthy retreat. The ice sells for a cool 20,000 simoleons, and $Me sends a note to the Burglar's Union singing the praise of the suction cup crossbow."
+          },
+          "b_bad": {
+            "money": -5,
+            "job_level": -7,
+            "text": "$Me readies the suction cup crossbow and attaches its flexible retractable cable. He steadies himself, aims for the glass display case containing the diamond, and fires. The shot scores on the case, but as he yanks the case back through the latticework of security beams, he misses his mark and triggers the museum's alarm system. Steel grates descend from the ceiling covering every window and door. Trapped like a rat, $Me can only fondle the famous stone and wait for the fuzz to arrive. He's taken down to the station and charged with attempted burglary, a relatively minor rap. He gets off with a §5,000 fine, but makes the decision to retire from the life of crime, for the moment."
+          }
+        },
+        "choice_a": "Acrobatics",
+        "choice_b": "Cross-Bow",
+        "prompt": "Inside the SimCity Museum of Metropolitan Art, $Me is on the hunt for a world famous diamond currently on display, but he's hit a bit of a snag . . . laser beams, and close to a dozen of them. $Me hates laser beams, but is committed to acquiring the diamond, as he has a very eager buyer waiting in the wings. He could flex some muscle and go for an acrobatic approach, or he could try using the new suction-cup crossbow, recently voted \"the preferred tool of Cat Burglars everywhere\" by the SimCity local 709 Burglar's Union."
+      },
+      "vehicle_guid": "0x8C5A4D9E",
+      "outfit_guid": "0xACCFBA59",
+      "work_days": [
+        "mon",
+        "wed",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Counterfeiter",
+      "description": "You're getting more sophisticated. Why steal money when you and your gang can print your own? You're getting quite a reputation and people are seeking your advice. Better keep fit, you might need to do some overseas travelling soon.",
+      "pay": 1064,
+      "start_hour": 9,
+      "hours_per_day": 6,
+      "family_friends": 4,
+      "chance_card_frequency": 85,
+      "pto": 15,
+      "life_score": 60,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 6,
+        "creativity": 7
+      },
+      "motives": {
+        "hunger": -168,
+        "thirst": -144,
+        "comfort": 192,
+        "hygiene": -168,
+        "bladder": -144,
+        "energy": -120,
+        "fun": 72,
+        "social_public": -144,
+        "social_family": 48
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "job_level": 1,
+            "text": "$Me packs a briefcase, arranges some meetings with a few local politicians and lobbyists, and sets forth providing the grease that keeps the political (and criminal) gears turning. Almost immediately the cops and the District Attorney's office turn down the heat on much of the Llama Queen's \"business\" operations. $Me drops the Llama Queen a line and casually mentions his own recent exploits. The criminal mastermind is impressed and asks $Me if he'd be willing to take on some more important tasks, working directly for her. $Me agrees and is promoted to Smuggler."
+          },
+          "a_bad": {
+            "job_level": -1,
+            "text": "$Me packs a briefcase, arranges some meetings with a few local politicians and lobbyists, and sets forth providing the grease that keeps the political (and criminal) gears turning. Everything goes well, but while $Me's out on the town showing some civil servants and police a good time, the vice squad raids his base of operations and clears out all his equipment. $Me's played it smart and made sure that no part of the counterfeit ring could possibly be traced back to him, but without his elaborate equipment $Me has no choice but to go back to being a Cat Burglar. $Me has been demoted."
+          },
+          "b_good": {
+            "money": 50,
+            "text": "$Me packs his briefcase and heads down to the Laundromat. He washes and dries the cash along with a rack of poker chips and some dirt, making sure to set the industrial dryer to \"air fluff\", and when all's said and done, the two loads of \"unmentionables\" are undetectable as being anything but good old regular well-circulated simoleons. $Me packs the briefcase once again and heads back to his base of operations, 50,000 simoleons richer."
+          },
+          "b_bad": {
+            "money": -25,
+            "text": "$Me packs his briefcase and heads down to the Laundromat. He washes and dries the cash along with a rack of poker chips and some dirt, making sure to set the industrial dryer to 'air fluff', but midway through the 'delicate' cycle the counterfeit cash clogs up the vents of the industrial strength dryer. $Me goes for the power cord, but the dryer bursts into flames, and chaos ensues. The Laundromat owners begin screaming and hitting the dryer with brooms, which also catch fire, then the adjacent dryers burst into flames. Soon a fire truck is on the scene, and shortly thereafter so are the police detectives. All of $Me's counterfeit Simoleons have been destroyed, but unable to explain the charred currency and generally suspicious circumstances of the fire, $Me bites the bullet and pays off the cops, the firemen, and the Laundromat owners to the grand total of §25,000."
+          }
+        },
+        "choice_a": "Bribe",
+        "choice_b": "Launder",
+        "prompt": "$Me's just finished a run of counterfeit simoleons printed with a near perfect reproduction of the treasury's updated watermark, but truth be told, $Me's now got so much funny money he's not exactly sure what to do with it.  He could use the cash to grease a few political palms with the hopes of impressing SimCity's Criminal Mastermind, The Llama Queen, or he could pull out all the stops and try to launder the simoleons, and keep them all for himself."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "work_days": [
+        "mon",
+        "tue",
+        "wed",
+        "thu",
+        "fri"
+      ]
+    },
+    {
+      "title": "Smuggler",
+      "description": "Your business card says you're in the \"Import/Export\" business. Let's just say you supply everything people want that the law says they cannot have. You're bringing in and sending out goods by land, sea, and air, and earning the large profits all that implies. Your skills need to be fully honed to reach the apex of this illustrious career.",
+      "pay": 1575,
+      "start_hour": 2,
+      "hours_per_day": 6,
+      "family_friends": 5,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 70,
+      "skill_reqs": {
+        "mechanical": 7,
+        "body": 7,
+        "creativity": 9
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -72,
+        "comfort": 168,
+        "hygiene": -48,
+        "bladder": -192,
+        "energy": -240,
+        "fun": 72,
+        "social_public": 144,
+        "social_family": 72
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 50,
+            "text": "$Me breaks for the speedboat and dives behind a stack of crates. He knocks over a tower of oil drums on top of a few unsuspecting cops, doubles back for his briefcase, and discovers that his own briefcase and the briefcase full of cash have both been left behind. $Me takes both and jumps into the speedboat just as his right hand man is swinging the boat around. He throws down the throttle, and he and $Me make a clean getaway with their original merchandise AND the briefcase full of cash. $Me tosses his henchman a cut, but keeps §50,000 for himself."
+          },
+          "a_bad": {
+            "job_level": -9,
+            "skills": {
+              "body": -1
+            },
+            "text": "$Me grabs his merchandise and makes a break for the speedboat, but out of nowhere a forklift sends a towering stack of oil drums down on top of him, and he's knocked to the ground in the avalanche of tumbling Pleistocene cylinders. $Me loses 1 Body skill point, and upon being apprehended is forced to turn state's witness in order to keep himself from doing any hard time. $Me rats out his business associates, but in doing so effectively ends his own life of crime. $Me has lost his job."
+          },
+          "b_good": {
+            "money": 55,
+            "text": "$Me hits the deck and crawls towards a stack of shipping crates. He wrenches a stained black drop cloth out from under one of the boxes and covers himself with it. In all the smoke and confusion, not a single officer notices $Me, or rather, the quickly moving hump of cloth. He doubles back for his briefcase and discovers that his own briefcase AND the briefcase full of cash have both been left behind. $Me takes them both and sneaks out a side door still under the drop cloth. He slips down into the shallows beneath the docks 55,000 Simoleons richer."
+          },
+          "b_bad": {
+            "job_level": -9,
+            "text": "$Me hits the deck and crawls towards a stack of shipping crates. He wrenches a stained black drop cloth out from under one of the boxes and covers himself with it. In all the smoke and confusion, not a single officer notices $Me, or rather, the quickly moving hump of cloth. But as he makes it out the door, he realizes he hasn't thought quite far enough in advance, as the building is surrounded by SWAT vans and squad cars. $Me gives himself up willingly, and turns state's witness in order to keep himself from doing any time. He rats out his business associate, but in doing so has effectively ended his own life of crime. $Me has lost his job."
+          }
+        },
+        "choice_a": "Speedboat",
+        "choice_b": "Sneak out",
+        "prompt": "$Me's personally handling the sale of a large amount of imported \"merchandise\", and the deal is going down in a deserted warehouse down by the river. The purchasing party arrives and lays a briefcase down on a low stack of crates. $Me places his own steel briefcase next to it, but as he goes to open them the warehouse is racked by an explosion. The Vice squad has stormed the warehouse, and there is smoke and confusion everywhere. $Me could try to make his escape in the waiting speedboat, or hit the deck and sneak around to the front entrance under cover of darkness."
+      },
+      "vehicle_guid": "0x4CA1487C",
+      "work_days": [
+        "thu",
+        "fri",
+        "sat",
+        "sun"
+      ]
+    },
+    {
+      "title": "Criminal Mastermind",
+      "description": "In your endless pursuit to take over the world, you've learned three things: one, always dress the part, two, crime really does pay, and three, never stop to reveal your nefarious plans before you actually carry them out.",
+      "pay": 1925,
+      "start_hour": 17,
+      "hours_per_day": 6,
+      "family_friends": 7,
+      "chance_card_frequency": 50,
+      "pto": 15,
+      "life_score": 80,
+      "skill_reqs": {
+        "mechanical": 10,
+        "body": 8,
+        "creativity": 10
+      },
+      "motives": {
+        "hunger": -96,
+        "thirst": -144,
+        "comfort": 192,
+        "hygiene": -48,
+        "bladder": -120,
+        "energy": -96,
+        "fun": 144,
+        "social_public": -120,
+        "social_family": 96
+      },
+      "chance_card": {
+        "outcomes": {
+          "a_good": {
+            "money": 55,
+            "text": "$Me lures the misguided superhero with an animatronic cat stuck in a tree, equipped with a high density noxious gas emitter. The superhero falls for it hook, line, and sinker, and awakens hours later within $Me's secret lair. $Me places her in an elaborate hourglass contraption designed to look as though it was attached to a section of railroad, and in a confusing array of electrical and mechanical timers, it begins to count down the superhero's eventual doom. The hero pleads for mercy and breaks down in tears, explaining that her alter ego is a successful business mogul. She promises to give $Me anything he wants, and feeling merciful, $Me asks only for §55,000 and for the pathetic crime fighter to never show her face in SimCity again."
+          },
+          "a_bad": {
+            "money": -20,
+            "text": "$Me lures the misguided superhero with an animatronic cat stuck in a tree, equipped with a high density noxious gas emitter. The superhero falls for it hook, line, and sinker, and awakens hours later within $Me's secret lair. $Me places her in an elaborate hourglass contraption designed to look as though it was attached to a section of railroad, and in a confusing array of electrical and mechanical timers, it begins to count down the superhero's eventual doom. Confident in his mechanism, $Me leaves the sobbing superhero alone and goes about his business. But miraculously the crime fighter manages to free herself and wreak havoc throughout $Me's secret compound. She eventually fights her way free, but the damage is done, and the necessary repairs cost $Me §20,000."
+          },
+          "b_good": {
+            "money": 60,
+            "text": "$Me sends his top men to the SimCity nuclear power facility and sets them on draining the reactor core of all of its nuclear material, providing him with the power he needs to finish the doomsday device. He also unleashes his giant robot on the city, which succeeds in occupying the easily distracted superhero long enough for $Me to get his doomsday device up and running. $Me contacts the leaders of SimCity and outlines the capabilities of his Doomsday Device. He then demands the immediate payment of §60,000 and the release of certain political missionaries wrongly dubbed as criminals, and the politicians have no choice but to agree to his demands."
+          },
+          "b_bad": {
+            "money": -30,
+            "text": "$Me calls his top henchmen together and they head to the SimCity nuclear power facility with designs on draining the reactor core of all of its nuclear material, and providing the power $Me needs to finish his doomsday device. Unfortunately, the do-gooder crime fighter somehow gets wind of $Me's plans, and manages to show up and spoil the day. She takes out all of $Me's top henchmen, some of them getting knocked out together by a single punch, and $Me has no choice but to abandon the operation and leave his minions behind. $Me escapes safely back to his secret lair, but has to fork out §30,000 for a whole new set of minions."
+          }
+        },
+        "choice_a": "Capture",
+        "choice_b": "Doomsday",
+        "prompt": "There's a new superhero in town, and she's been giving $Me's henchmen a difficult time. $Me could attempt to capture the superhero and place her in an elaborate mechanism that when left to its own devices would invariably cause her slow and complex demise, or he could focus his attention on the \"Doomsday Device\" he's building, with the hopes of completing it and following through with his plans to hold SimCity for ransom."
+      },
+      "vehicle_guid": "0x6CA4110A",
+      "outfit_guid": "0xCCCF9FA7",
+      "work_days": [
+        "tue",
+        "thu",
+        "fri",
+        "sat"
+      ]
+    }
+  ]
+}
