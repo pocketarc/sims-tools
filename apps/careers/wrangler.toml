@@ -1,0 +1,17 @@
+name = "sims-career-builder"
+compatibility_date = "2026-05-01"
+compatibility_flags = ["nodejs_compat"]
+send_metrics = false
+workers_dev = false
+
+# Custom domain binding. The hostname must already exist on Cloudflare DNS
+# under pocketarc.com (CNAME or proxied A record).
+routes = [
+    { pattern = "sims-career-builder.pocketarc.com", custom_domain = true },
+]
+
+# `next build` with `output: "export"` produces a static export in `out/`.
+# Cloudflare's static-assets binding serves it as-is from the worker.
+[assets]
+directory = "out"
+not_found_handling = "404-page"

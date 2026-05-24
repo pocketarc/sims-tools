@@ -8,7 +8,9 @@
         "prebuild": "bun run scripts/bundle-sims2-data.ts",
         "build": "next build",
         "start": "next start -p 3050",
-        "lint": "tsc --noEmit && biome check --write"
+        "lint": "tsc --noEmit && biome check --write",
+        "preview": "bun run build && wrangler dev",
+        "deploy": "bun run build && wrangler deploy"
     },
     "dependencies": {
         "@google/model-viewer": "^4.2.0",
@@ -31,6 +33,7 @@
         "@types/react": "^19.2.7",
         "@types/react-dom": "^19.2.3",
         "tailwindcss": "^4.1.17",
-        "typescript": "^6"
+        "typescript": "^6",
+        "wrangler": "^4"
     }
 }
