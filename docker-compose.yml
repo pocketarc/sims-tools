@@ -1,0 +1,11 @@
+services:
+  backend:
+    build:
+      context: ./apps/backend
+    image: sims2-backend
+    ports:
+      - "3001:3001"
+    environment:
+      CLAUDE_CODE_OAUTH_TOKEN: ${CLAUDE_CODE_OAUTH_TOKEN}
+      PORT: "3001"
+    restart: unless-stopped

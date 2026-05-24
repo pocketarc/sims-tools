@@ -1,0 +1,39 @@
+# SQLite WAL artifacts (transient, regenerated on open)
+*.db-shm
+*.db-wal
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Virtual environments
+.venv/
+venv/
+
+# Editor files
+*.swp
+*~
+.vscode/
+.idea/
+
+# Node / Bun
+node_modules/
+.env
+.env.local
+
+# Backend workdir
+/tmp/sims2-work/
+
+# Sims 2 game install — copyrighted, 12GB, not ours to ship
+/The Sims 2 Legacy Collection/
+
+# Halloween reference mod — third-party, not ours
+/HalloweenStoreClerk-TeenElderCareer-InLovewithRed.package
+/data/halloween_career/
+
+# Regenerable build artifacts
+/data/package_index.bin
