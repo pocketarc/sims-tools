@@ -1,0 +1,203 @@
+[
+  {
+    "db_id": 247,
+    "db_pack": 3,
+    "db_name": "Modart Noudeco Mirror (3-panel)",
+    "db_cost": 660,
+    "candidates": [
+      {
+        "name": "Modart Noudeco Mirror",
+        "price": 660,
+        "ratio": 0.808,
+        "price_match": true,
+        "desc_preview": "A reflection of beauty, sophistication, and decadence all in a simple yet stunni"
+      },
+      {
+        "name": "Modart Noudeco Mirror",
+        "price": 660,
+        "ratio": 0.808,
+        "price_match": true,
+        "desc_preview": "A reflection of beauty, sophistication, and decadence all in a simple yet stunni"
+      }
+    ]
+  },
+  {
+    "db_id": 362,
+    "db_pack": 16,
+    "db_name": "Toaster to Toaster Oven",
+    "db_cost": 140,
+    "candidates": []
+  },
+  {
+    "db_id": 386,
+    "db_pack": 16,
+    "db_name": "Tree Rugs",
+    "db_cost": 430,
+    "candidates": []
+  },
+  {
+    "db_id": 388,
+    "db_pack": 16,
+    "db_name": "Pots Descending from Ceiling",
+    "db_cost": 160,
+    "candidates": []
+  },
+  {
+    "db_id": 389,
+    "db_pack": 16,
+    "db_name": "Flavorful Neccessities",
+    "db_cost": 190,
+    "candidates": []
+  },
+  {
+    "db_id": 709,
+    "db_pack": 13,
+    "db_name": "Simokyo",
+    "db_cost": 615,
+    "candidates": []
+  },
+  {
+    "db_id": 719,
+    "db_pack": 13,
+    "db_name": "End Table",
+    "db_cost": 170,
+    "candidates": [
+      {
+        "name": "Loft End Table",
+        "price": 0,
+        "ratio": 0.783,
+        "price_match": false,
+        "desc_preview": "needs description"
+      },
+      {
+        "name": "Loft End Table",
+        "price": 0,
+        "ratio": 0.783,
+        "price_match": false,
+        "desc_preview": "needs description"
+      }
+    ]
+  },
+  {
+    "db_id": 732,
+    "db_pack": 13,
+    "db_name": "\"Lost\"",
+    "db_cost": 55,
+    "candidates": []
+  },
+  {
+    "db_id": 733,
+    "db_pack": 13,
+    "db_name": "\"At Rest\"",
+    "db_cost": 125,
+    "candidates": []
+  },
+  {
+    "db_id": 753,
+    "db_pack": 13,
+    "db_name": "Almost There",
+    "db_cost": 725,
+    "candidates": []
+  },
+  {
+    "db_id": 756,
+    "db_pack": 13,
+    "db_name": "This Olde Cabin",
+    "db_cost": 1050,
+    "candidates": []
+  },
+  {
+    "db_id": 760,
+    "db_pack": 13,
+    "db_name": "\"Lie Like a Bear\" Rug",
+    "db_cost": 550,
+    "candidates": []
+  },
+  {
+    "db_id": 761,
+    "db_pack": 13,
+    "db_name": "Throwdown",
+    "db_cost": 925,
+    "candidates": []
+  },
+  {
+    "db_id": 772,
+    "db_pack": 13,
+    "db_name": "Aspiring Spire",
+    "db_cost": 1100,
+    "candidates": []
+  },
+  {
+    "db_id": 785,
+    "db_pack": 13,
+    "db_name": "Lodging Lamp",
+    "db_cost": 180,
+    "candidates": []
+  },
+  {
+    "db_id": 925,
+    "db_pack": 2,
+    "db_name": "Way Coolinary Island",
+    "db_cost": 810,
+    "candidates": [
+      {
+        "name": "Way Coolinary Kitchen Island",
+        "price": 420,
+        "ratio": 0.833,
+        "price_match": false,
+        "desc_preview": "An island of smooth cool goodness to power your funky flour as you cook the nigh"
+      }
+    ]
+  },
+  {
+    "db_id": 1350,
+    "db_pack": 15,
+    "db_name": "Basic Barre",
+    "db_cost": 500,
+    "candidates": []
+  },
+  {
+    "db_id": 1409,
+    "db_pack": 8,
+    "db_name": "The Stodgy Badger Family Portrait (Male)",
+    "db_cost": 130,
+    "candidates": [
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "ratio": 0.904,
+        "price_match": true,
+        "desc_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, he is a badger, after a"
+      },
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "ratio": 0.904,
+        "price_match": true,
+        "desc_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, she is a badger, after "
+      }
+    ]
+  },
+  {
+    "db_id": 1410,
+    "db_pack": 8,
+    "db_name": "The Stodgy Badger Family Portrait (Female)",
+    "db_cost": 130,
+    "candidates": [
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "ratio": 0.88,
+        "price_match": true,
+        "desc_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, he is a badger, after a"
+      },
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "ratio": 0.88,
+        "price_match": true,
+        "desc_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, she is a badger, after "
+      }
+    ]
+  }
+]

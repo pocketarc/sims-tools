@@ -1,0 +1,991 @@
+[
+  {
+    "db_id": 247,
+    "db_pack": 3,
+    "db_name": "Modart Noudeco Mirror (3-panel)",
+    "db_cost": 660,
+    "suggestions": [
+      {
+        "name": "Modart Noudeco Mirror",
+        "price": 660,
+        "description_preview": "A reflection of beauty, sophistication, and decadence all in a simple yet stunni"
+      },
+      {
+        "name": "Modart Noudeco Mirror",
+        "price": 660,
+        "description_preview": "A reflection of beauty, sophistication, and decadence all in a simple yet stunni"
+      }
+    ]
+  },
+  {
+    "db_id": 263,
+    "db_pack": 3,
+    "db_name": "VovoPhonicSim Karaoke Machine",
+    "db_cost": 1800,
+    "suggestions": [
+      {
+        "name": "VocoPhonicSim Karaoke Machine",
+        "price": 1800,
+        "description_preview": "Everything you need for singing your heart out is built into the VocoPhonicSim K"
+      }
+    ]
+  },
+  {
+    "db_id": 265,
+    "db_pack": 3,
+    "db_name": "Romantic Romance by Elle and Eye",
+    "db_cost": 100,
+    "suggestions": [
+      {
+        "name": "Romantic Romance by Elle and Eey",
+        "price": 100,
+        "description_preview": "Elle and Eey Ltd. researchers have discovered the two items essential to every r"
+      }
+    ]
+  },
+  {
+    "db_id": 266,
+    "db_pack": 3,
+    "db_name": "\"Squintimacy\" Votive table lamp by Dimview and Co.",
+    "db_cost": 110,
+    "suggestions": [
+      {
+        "name": "\"Squintimacy\" Votive table lamp by Dimview & Co.",
+        "price": 110,
+        "description_preview": "Every meal is enhanced by good lighting, and yours will be no exception when usi"
+      }
+    ]
+  },
+  {
+    "db_id": 291,
+    "db_pack": 3,
+    "db_name": "\"Sit 'n'Grin\" Photo Booth from iBurn Commercial Imagery",
+    "db_cost": 1300,
+    "suggestions": [
+      {
+        "name": "\"Sit 'n'Grin\" Photo Booth from iBurn Commerical Imagery",
+        "price": 1300,
+        "description_preview": "Nearly everyone loves to have their pictures taken, and with the Sit'n'Grin Phot"
+      }
+    ]
+  },
+  {
+    "db_id": 362,
+    "db_pack": 16,
+    "db_name": "Toaster to Toaster Oven",
+    "db_cost": 140,
+    "suggestions": [
+      {
+        "name": "TechTonic Touch Toaster Oven",
+        "price": 100,
+        "description_preview": "For simple-minded cooking, get the TechTonic Touch toaster oven. Just push a sin"
+      },
+      {
+        "name": "Timeless Toaster Oven",
+        "price": 120,
+        "description_preview": "Afraid that your microwave may be broiling your neurons, but having a hard time "
+      },
+      {
+        "name": "Toaster Pastries",
+        "price": 0,
+        "description_preview": "This is a delicious Toaster Pastry. Looks tasty!"
+      }
+    ]
+  },
+  {
+    "db_id": 386,
+    "db_pack": 16,
+    "db_name": "Tree Rugs",
+    "db_cost": 430,
+    "suggestions": [
+      {
+        "name": "Three 3s",
+        "price": 210,
+        "description_preview": "Symme B. Trois had a dream one night.  A dream of a world where the number 3 rei"
+      },
+      {
+        "name": "*Template Rug",
+        "price": 1,
+        "description_preview": "*Rug Description Here"
+      }
+    ]
+  },
+  {
+    "db_id": 388,
+    "db_pack": 16,
+    "db_name": "Pots Descending from Ceiling",
+    "db_cost": 160,
+    "suggestions": []
+  },
+  {
+    "db_id": 389,
+    "db_pack": 16,
+    "db_name": "Flavorful Neccessities",
+    "db_cost": 190,
+    "suggestions": []
+  },
+  {
+    "db_id": 413,
+    "db_pack": 1,
+    "db_name": "Simply Structure End Table",
+    "db_cost": 60,
+    "suggestions": [
+      {
+        "name": "Simple Structure End Table",
+        "price": 60,
+        "description_preview": "A simple structure that supports itself is all a Sim really needs in a table. Th"
+      },
+      {
+        "name": "Simple Structure Staircase",
+        "price": 900,
+        "description_preview": "The best way to get from one floor to another is with this affordable and easy-t"
+      },
+      {
+        "name": "Home-Style End Table",
+        "price": 150,
+        "description_preview": "To get the home-style \"just right\" for the Home-Style End Table,  we gathered on"
+      }
+    ]
+  },
+  {
+    "db_id": 420,
+    "db_pack": 1,
+    "db_name": "Club Distress Avigon Rectangular Coffee Table",
+    "db_cost": 240,
+    "suggestions": [
+      {
+        "name": "Club Distress Avignon Rectangular Coffee Table",
+        "price": 0,
+        "description_preview": "The luster of 100% wood shimmers and dances from every corner of this marvelous "
+      },
+      {
+        "name": "Club Distress Square Coffee Table",
+        "price": 0,
+        "description_preview": "An elegant yet understated masterpiece. Classic lines, hand-carved from the fine"
+      }
+    ]
+  },
+  {
+    "db_id": 421,
+    "db_pack": 1,
+    "db_name": "Chabadil Chabudinky",
+    "db_cost": 265,
+    "suggestions": [
+      {
+        "name": "Chabadii Chabudinky",
+        "price": 0,
+        "description_preview": "\"End table\" is such a depressing term. Shouldn't furniture be the START of somet"
+      }
+    ]
+  },
+  {
+    "db_id": 422,
+    "db_pack": 1,
+    "db_name": "Chabadil \"Yet Another\" Coffee Table",
+    "db_cost": 290,
+    "suggestions": [
+      {
+        "name": "Chabadii \"Yet Another\" Coffee Table",
+        "price": 0,
+        "description_preview": "Here at Chabadii Home Furnishings, we believe in options. Too many homeowners ar"
+      },
+      {
+        "name": "Centerpieces Coffee Table",
+        "price": 0,
+        "description_preview": "A coffee table should be the centerpiece in any room, and for maximum effect tha"
+      },
+      {
+        "name": "Queen Anne Coffee Table",
+        "price": 0,
+        "description_preview": "Queen Anne was not a particularly well-liked monarch, but at least she managed t"
+      }
+    ]
+  },
+  {
+    "db_id": 430,
+    "db_pack": 1,
+    "db_name": "Elegant Chef FlameBay Gas Stove",
+    "db_cost": 900,
+    "suggestions": [
+      {
+        "name": "Elegant Chef FlameBay Gas Range",
+        "price": 900,
+        "description_preview": "Do your Sims' guests bring their own takeout food when they come over to the hou"
+      }
+    ]
+  },
+  {
+    "db_id": 431,
+    "db_pack": 1,
+    "db_name": "Shiny Things, Inc. Grandoise Grill",
+    "db_cost": 1100,
+    "suggestions": [
+      {
+        "name": "Shiny Things, Inc. Grandiose Grill",
+        "price": 1100,
+        "description_preview": "Whether or not you believe in the spirituality of outdoor cooking, the Grandiose"
+      },
+      {
+        "name": "Shiny Things Inc. Whisp-Aire Dishwasher",
+        "price": 950,
+        "description_preview": "Tired of losing sleep from loud automatic dishwashers? The Whisp-Aire dishwasher"
+      }
+    ]
+  },
+  {
+    "db_id": 471,
+    "db_pack": 1,
+    "db_name": "Bon Appetit Dining Chair",
+    "db_cost": 1100,
+    "suggestions": [
+      {
+        "name": "Bon Appétit Dining Chair",
+        "price": 1100,
+        "description_preview": "The Bon Appétit Dining Chair is sure to spruce up dinnertime. In fact, Sims won'"
+      },
+      {
+        "name": "Dynasty Dining Chair",
+        "price": 415,
+        "description_preview": "Resplendent with intricate details, resulting in simple, stately lines, this cha"
+      },
+      {
+        "name": "Moderniste Dining Chair",
+        "price": 720,
+        "description_preview": "Free form organics and linear design have finally compromised in the creation of"
+      }
+    ]
+  },
+  {
+    "db_id": 483,
+    "db_pack": 1,
+    "db_name": "Contempo Adirondack End Table",
+    "db_cost": 90,
+    "suggestions": [
+      {
+        "name": "Contempto Adirondack End Table",
+        "price": 90,
+        "description_preview": "Contempto has promised to donate 10% of 1% of all profits from the early sales o"
+      },
+      {
+        "name": "Contempto Adirondack Chair",
+        "price": 400,
+        "description_preview": "Go \"country\" right in your living room with this almost genuine Adirondack chair"
+      },
+      {
+        "name": "Contempto Adirondack Loveseat",
+        "price": 450,
+        "description_preview": "Simplicity, honest-to-goodness wood, and a place to rest your rear. What else do"
+      }
+    ]
+  },
+  {
+    "db_id": 491,
+    "db_pack": 1,
+    "db_name": "Curvaceious Colonial End Table",
+    "db_cost": 430,
+    "suggestions": [
+      {
+        "name": "Curvaceous Colonial End Table",
+        "price": 430,
+        "description_preview": "Curves, curves and more curves. This colonial end table has more rounded edges t"
+      },
+      {
+        "name": "Cozy Colonial End Table",
+        "price": 400,
+        "description_preview": "The Cozy Colonial End Table is the perfect place to rest a cup of tea while enjo"
+      },
+      {
+        "name": "Curvaceous Love",
+        "price": 1230,
+        "description_preview": "A loveseat is all about love and nothing embodies love like delicate curves. Thi"
+      }
+    ]
+  },
+  {
+    "db_id": 544,
+    "db_pack": 1,
+    "db_name": "Blazin’ Buckaroo Lantern",
+    "db_cost": 50,
+    "suggestions": [
+      {
+        "name": "Blazin' Buckaroos Lantern",
+        "price": 50,
+        "description_preview": "Whee, doggies! Put a little hitch in yer giddyup with these authentic Wild West "
+      }
+    ]
+  },
+  {
+    "db_id": 575,
+    "db_pack": 1,
+    "db_name": "Kosy Kitsch Gnome",
+    "db_cost": 68,
+    "suggestions": [
+      {
+        "name": "Kozy Kitsch Gnome",
+        "price": 68,
+        "description_preview": "Nothing says home like a gnome of your own! This wee wooden wonder with lifelike"
+      },
+      {
+        "name": "Country Kitsch Column",
+        "price": 95,
+        "description_preview": "If you'd like to embue your Sims' home with a little small-town whimsy, the Coun"
+      }
+    ]
+  },
+  {
+    "db_id": 583,
+    "db_pack": 1,
+    "db_name": "12th Century Dynasty Sculpted Vase",
+    "db_cost": 4000,
+    "suggestions": [
+      {
+        "name": "12th Century Song Dynasty Sculpted Vase",
+        "price": 4000,
+        "description_preview": "A masterpiece of sculpted porcelain from the dynasty that invented the art form,"
+      }
+    ]
+  },
+  {
+    "db_id": 592,
+    "db_pack": 1,
+    "db_name": "Colonial ComboClean by Imperial Plumbing Works",
+    "db_cost": 2200,
+    "suggestions": [
+      {
+        "name": "Colonial ComboCleen by Imperial Plumbing Works",
+        "price": 2200,
+        "description_preview": "The Colonial ComboCleen combines the smooth, rolled rim of a quality porcelain b"
+      },
+      {
+        "name": "Colonial Bathtub by Imperial Plumbing Works",
+        "price": 1800,
+        "description_preview": "The first bathtub of the colonial period was a hog trough coated with enamel and"
+      },
+      {
+        "name": "Filigree Facebowl by Imperial Plumbing Works",
+        "price": 610,
+        "description_preview": "This reproduction makes hand-washing a pleasure. The sink itself is made of imit"
+      }
+    ]
+  },
+  {
+    "db_id": 593,
+    "db_pack": 1,
+    "db_name": "Superiative Sink by “The Greatest Designer Alive”",
+    "db_cost": 250,
+    "suggestions": [
+      {
+        "name": "Superlative Sink by \"The Greatest Designer Alive\"",
+        "price": 250,
+        "description_preview": "With meticulous attention to detail evident in every facet of this beautiful bas"
+      }
+    ]
+  },
+  {
+    "db_id": 667,
+    "db_pack": 1,
+    "db_name": "Engineered Angst Full-Colour Poster",
+    "db_cost": 40,
+    "suggestions": [
+      {
+        "name": "\"Engineered Angst\" Full-Color Poster",
+        "price": 40,
+        "description_preview": "Even if real-life pop stars manage to avoid the pitfalls of wardrobe waffling, e"
+      },
+      {
+        "name": "\"Engineered Angst\" Poster in Red",
+        "price": 40,
+        "description_preview": "Idolsoft has created an entire line of virtual images designed to weather the ma"
+      }
+    ]
+  },
+  {
+    "db_id": 676,
+    "db_pack": 1,
+    "db_name": "Spherical Splendour",
+    "db_cost": 225,
+    "suggestions": [
+      {
+        "name": "Spherical Splendor",
+        "price": 225,
+        "description_preview": "Such sophisticated shapes!  Simply sumptuous spheres suddenly stopped spinning—s"
+      }
+    ]
+  },
+  {
+    "db_id": 686,
+    "db_pack": 1,
+    "db_name": "Bangpae Yeon by Simporters. Ltd",
+    "db_cost": 700,
+    "suggestions": [
+      {
+        "name": "Bangpae Yeon from Simporters, Ltd.",
+        "price": 700,
+        "description_preview": "Simporters, Ltd. is pleased to present this authentic Korean kite! In Korea, the"
+      },
+      {
+        "name": "Tablablanca from Simporters, Ltd.",
+        "price": 0,
+        "description_preview": "An authentic replica of a dining table salvaged from a small overseas café. With"
+      }
+    ]
+  },
+  {
+    "db_id": 687,
+    "db_pack": 1,
+    "db_name": "Transcendance by Joan Schnitzel",
+    "db_cost": 800,
+    "suggestions": [
+      {
+        "name": "\"Transcendence\" by Joan Schnitzel",
+        "price": 800,
+        "description_preview": "\"Subtle dynamism\" barely covers the brilliance of this still life from Joan Schn"
+      }
+    ]
+  },
+  {
+    "db_id": 709,
+    "db_pack": 13,
+    "db_name": "Simokyo",
+    "db_cost": 615,
+    "suggestions": [
+      {
+        "name": "Stinky",
+        "price": 13107200,
+        "description_preview": "CatTemplate"
+      }
+    ]
+  },
+  {
+    "db_id": 712,
+    "db_pack": 13,
+    "db_name": "Hellacious Headboard Double Bed",
+    "db_cost": 1750,
+    "suggestions": [
+      {
+        "name": "Hellacious Headboard Double Bed by Sir Sleepalot Industries",
+        "price": 1750,
+        "description_preview": "Has it ever bothered you why headboards are so elaborately put together? What's "
+      }
+    ]
+  },
+  {
+    "db_id": 719,
+    "db_pack": 13,
+    "db_name": "End Table",
+    "db_cost": 170,
+    "suggestions": [
+      {
+        "name": "Loft End Table",
+        "price": 0,
+        "description_preview": "needs description"
+      },
+      {
+        "name": "Loft End Table",
+        "price": 0,
+        "description_preview": "needs description"
+      },
+      {
+        "name": "Merokkan End Table",
+        "price": 210,
+        "description_preview": "The Merokkan End Table gives an otherwise dreary living area a unique splash of "
+      },
+      {
+        "name": "End Table Template",
+        "price": 0,
+        "description_preview": "End Table Template - Description"
+      }
+    ]
+  },
+  {
+    "db_id": 732,
+    "db_pack": 13,
+    "db_name": "\"Lost\"",
+    "db_cost": 55,
+    "suggestions": []
+  },
+  {
+    "db_id": 733,
+    "db_pack": 13,
+    "db_name": "\"At Rest\"",
+    "db_cost": 125,
+    "suggestions": []
+  },
+  {
+    "db_id": 739,
+    "db_pack": 13,
+    "db_name": "Unknown Ancient Leader",
+    "db_cost": 505,
+    "suggestions": [
+      {
+        "name": "Unknown Ancient Leader by Tropicool Inc.",
+        "price": 505,
+        "description_preview": "The brave explorers who unearthed this mysterious and ancient artifact insist th"
+      }
+    ]
+  },
+  {
+    "db_id": 749,
+    "db_pack": 13,
+    "db_name": "Collectible Poster",
+    "db_cost": 149,
+    "suggestions": [
+      {
+        "name": "Collectible Poster by TravelKeeper",
+        "price": 149,
+        "description_preview": "When timeless photos, tacky souvenirs and exotic foods aren't enough to capture "
+      },
+      {
+        "name": "\"Collectible\" Franky Bear",
+        "price": 250,
+        "description_preview": "This adorable plush bear just begs to be cuddled, but resist the urge! Franky lo"
+      }
+    ]
+  },
+  {
+    "db_id": 750,
+    "db_pack": 13,
+    "db_name": "Under the Horizon",
+    "db_cost": 290,
+    "suggestions": [
+      {
+        "name": "Under the Horizon by Sam Stewart",
+        "price": 290,
+        "description_preview": "This print of Stewart’s most popular piece comes exquisitely framed in bamboo an"
+      }
+    ]
+  },
+  {
+    "db_id": 753,
+    "db_pack": 13,
+    "db_name": "Almost There",
+    "db_cost": 725,
+    "suggestions": [
+      {
+        "name": "Almost There by Artis Cool",
+        "price": 725,
+        "description_preview": "A tropical oasis is just a daydream away.  Take a seat and admire the latest mas"
+      },
+      {
+        "name": "Lobster Thermidor",
+        "price": 0,
+        "description_preview": "This is a delicious plate of Lobster Thermidor. Looks tasty!"
+      }
+    ]
+  },
+  {
+    "db_id": 754,
+    "db_pack": 13,
+    "db_name": "Tokonoma Series",
+    "db_cost": 775,
+    "suggestions": [
+      {
+        "name": "Tokonoma Series by Jermone Inc",
+        "price": 775,
+        "description_preview": "No words can adequately describe this series of paintings as it brings both peac"
+      }
+    ]
+  },
+  {
+    "db_id": 756,
+    "db_pack": 13,
+    "db_name": "This Olde Cabin",
+    "db_cost": 1050,
+    "suggestions": []
+  },
+  {
+    "db_id": 760,
+    "db_pack": 13,
+    "db_name": "\"Lie Like a Bear\" Rug",
+    "db_cost": 550,
+    "suggestions": []
+  },
+  {
+    "db_id": 761,
+    "db_pack": 13,
+    "db_name": "Throwdown",
+    "db_cost": 925,
+    "suggestions": []
+  },
+  {
+    "db_id": 772,
+    "db_pack": 13,
+    "db_name": "Aspiring Spire",
+    "db_cost": 1100,
+    "suggestions": []
+  },
+  {
+    "db_id": 779,
+    "db_pack": 13,
+    "db_name": "Stationary Concierge",
+    "db_cost": 1200,
+    "suggestions": [
+      {
+        "name": "Stationary Concierge by Splendid Scenes",
+        "price": 1200,
+        "description_preview": "Entertainment for your guests is both easy and elegant with the Stationary Conci"
+      }
+    ]
+  },
+  {
+    "db_id": 780,
+    "db_pack": 13,
+    "db_name": "Neukum Systems \"Ethnomusica\" World Music Wall Speaker",
+    "db_cost": 400,
+    "suggestions": [
+      {
+        "name": "Neukum Systems \"Ethnomusico\" World Music Wall Speaker",
+        "price": 400,
+        "description_preview": "These compact, two-way speakers provide the room-rumbling sound that can only co"
+      },
+      {
+        "name": "Neukum Systems \"The Cold Train\" R&B Wall Speaker",
+        "price": 400,
+        "description_preview": "Dig it, Daddio! These compact, two-way speakers provide the room-rumbling sound "
+      },
+      {
+        "name": "Neukum Systems \"Hep Cat\" 50s Rock Wall Speaker",
+        "price": 400,
+        "description_preview": "These compact, two-way speakers can really provide the shake, rattle and roll th"
+      }
+    ]
+  },
+  {
+    "db_id": 785,
+    "db_pack": 13,
+    "db_name": "Lodging Lamp",
+    "db_cost": 180,
+    "suggestions": [
+      {
+        "name": "The Bloomington Lamp",
+        "price": 195,
+        "description_preview": "Pieces of tractors, pitch forks, and old fashioned skillets have been whittled a"
+      },
+      {
+        "name": "Softwind Ceiling Lamp",
+        "price": 195,
+        "description_preview": "Your living space will shine with the warm glow of the evening sun setting over "
+      },
+      {
+        "name": "Found Magical Lamp",
+        "price": 0,
+        "description_preview": "I've discovered an interesting lamp that seems to be brimming with magical prope"
+      }
+    ]
+  },
+  {
+    "db_id": 821,
+    "db_pack": 5,
+    "db_name": "The More Impossible Mission Counter",
+    "db_cost": 740,
+    "suggestions": [
+      {
+        "name": "The Impossible Mission Counter",
+        "price": 740,
+        "description_preview": "Your counter, if you choose to accept it, is made of the finest woods and inlaid"
+      },
+      {
+        "name": "The Impossible Mission Island Counter",
+        "price": 750,
+        "description_preview": "There are fewer missions on an Island, but that does not make your counter less "
+      },
+      {
+        "name": "The Impossible Mission Island Bar",
+        "price": 1900,
+        "description_preview": "Positioned strategically in a home base or reputable venue, the Impossible Missi"
+      }
+    ]
+  },
+  {
+    "db_id": 823,
+    "db_pack": 5,
+    "db_name": "Terrible Modern Counter",
+    "db_cost": 650,
+    "suggestions": [
+      {
+        "name": "Terribly Modern Counter",
+        "price": 650,
+        "description_preview": "\"That's so terribly modern,\" she said, staring at the counter in his apartment. "
+      },
+      {
+        "name": "The Impossible Mission Counter",
+        "price": 740,
+        "description_preview": "Your counter, if you choose to accept it, is made of the finest woods and inlaid"
+      },
+      {
+        "name": "Blue Ribbon Countertop",
+        "price": 365,
+        "description_preview": "Though officially denied the blue ribbon in the closing rounds of the County Cab"
+      }
+    ]
+  },
+  {
+    "db_id": 830,
+    "db_pack": 5,
+    "db_name": "The Tragic Stock-n-Stack Cube from UpDuggery n'Stuff",
+    "db_cost": 150,
+    "suggestions": [
+      {
+        "name": "The Tragic Stock-n-Stack Cube from UpDuggery 'n Stuff",
+        "price": 150,
+        "description_preview": "Display your merchandise with a modern modular motif -- a mighty cubic block, wh"
+      }
+    ]
+  },
+  {
+    "db_id": 864,
+    "db_pack": 5,
+    "db_name": "Super Signguy Retail Sign... on a stick",
+    "db_cost": 150,
+    "suggestions": [
+      {
+        "name": "Super Signguy Retail Sign...on a Stick",
+        "price": 150,
+        "description_preview": "Is there anything in life that isn't better on a stick? No! Marshmallows, hot do"
+      },
+      {
+        "name": "Super Signguy Retail Sign",
+        "price": 175,
+        "description_preview": "Extend your reach with a retail sign by Super Signguy!  Super Signguy signs can "
+      }
+    ]
+  },
+  {
+    "db_id": 874,
+    "db_pack": 5,
+    "db_name": "Podium of Bonappitizon",
+    "db_cost": 200,
+    "suggestions": [
+      {
+        "name": "Podium of Bonnappitizon",
+        "price": 200,
+        "description_preview": "Podiums were invented in Ancient Rome to counteract the randomly wandering resta"
+      }
+    ]
+  },
+  {
+    "db_id": 882,
+    "db_pack": 5,
+    "db_name": "Enablature Brightener Wall Sconce",
+    "db_cost": 285,
+    "suggestions": [
+      {
+        "name": "Entablature Brightener Wall Sconce",
+        "price": 285,
+        "description_preview": "No lighting system can be considered complete without sufficient illumination of"
+      },
+      {
+        "name": "Almost Deco Wall Sconce",
+        "price": 184,
+        "description_preview": "The Almost Deco brings a touch of class to any environment, indoors or out, with"
+      }
+    ]
+  },
+  {
+    "db_id": 903,
+    "db_pack": 5,
+    "db_name": "Trash Trapper 901i",
+    "db_cost": 40,
+    "suggestions": [
+      {
+        "name": "Trash Trapper 910i",
+        "price": 40,
+        "description_preview": "Look, it's a new and improved receptacle for your indoor refuse! You'll never go"
+      }
+    ]
+  },
+  {
+    "db_id": 904,
+    "db_pack": 2,
+    "db_name": "AOD Dining Chair",
+    "db_cost": 320,
+    "suggestions": [
+      {
+        "name": "AOD Disco Dining Chair",
+        "price": 320,
+        "description_preview": "This groovy disco-themed chair, especially when matched up with either of AOD's "
+      },
+      {
+        "name": "Vrooom! Dining Chair",
+        "price": 160,
+        "description_preview": "This thing has a wicked suspension and all the right upgrades, so settling into "
+      },
+      {
+        "name": "Dynasty Dining Chair",
+        "price": 415,
+        "description_preview": "Resplendent with intricate details, resulting in simple, stately lines, this cha"
+      }
+    ]
+  },
+  {
+    "db_id": 925,
+    "db_pack": 2,
+    "db_name": "Way Coolinary Island",
+    "db_cost": 810,
+    "suggestions": [
+      {
+        "name": "Way Coolinary Kitchen Island",
+        "price": 420,
+        "description_preview": "An island of smooth cool goodness to power your funky flour as you cook the nigh"
+      },
+      {
+        "name": "Way Coolinary Countertop",
+        "price": 410,
+        "description_preview": "Engineered from solid-state polyester and injected with a core of pure funk, the"
+      },
+      {
+        "name": "Way Fluid Island Bar",
+        "price": 1850,
+        "description_preview": "Neato, Daddy-O! Your Sims will be \"Outta Sight!\" as they \"Hang Loose\" around thi"
+      }
+    ]
+  },
+  {
+    "db_id": 959,
+    "db_pack": 2,
+    "db_name": "Deceptico Piano Glass",
+    "db_cost": 580,
+    "suggestions": [
+      {
+        "name": "Deceptico Plano Glass",
+        "price": 580,
+        "description_preview": "Rooms look bigger and brighter! Sims appear lean and buff in the Deceptico Plano"
+      }
+    ]
+  },
+  {
+    "db_id": 973,
+    "db_pack": 2,
+    "db_name": "Superflux Uber UV Guitar",
+    "db_cost": 2500,
+    "suggestions": [
+      {
+        "name": "Superflux Über UV Guitar",
+        "price": 2500,
+        "description_preview": "If your Sims have always wanted a hollow body guitar, but they're afraid of the "
+      }
+    ]
+  },
+  {
+    "db_id": 992,
+    "db_pack": 2,
+    "db_name": "Way Coolinary Fluid Island Bar",
+    "db_cost": 1850,
+    "suggestions": [
+      {
+        "name": "Way Fluid Island Bar",
+        "price": 1850,
+        "description_preview": "Neato, Daddy-O! Your Sims will be \"Outta Sight!\" as they \"Hang Loose\" around thi"
+      },
+      {
+        "name": "Way Coolinary Kitchen Island",
+        "price": 420,
+        "description_preview": "An island of smooth cool goodness to power your funky flour as you cook the nigh"
+      },
+      {
+        "name": "Way Coolinary Countertop",
+        "price": 410,
+        "description_preview": "Engineered from solid-state polyester and injected with a core of pure funk, the"
+      }
+    ]
+  },
+  {
+    "db_id": 1350,
+    "db_pack": 15,
+    "db_name": "Basic Barre",
+    "db_cost": 500,
+    "suggestions": []
+  },
+  {
+    "db_id": 1372,
+    "db_pack": 8,
+    "db_name": "Nuclear Family Dining Chair by Nuclar Novelties",
+    "db_cost": 450,
+    "suggestions": [
+      {
+        "name": "Nuclear Family Dining Chair by Nucular Novelties",
+        "price": 450,
+        "description_preview": "Your dining room isn't complete without the Nuclear Family Dining Chair.  Each c"
+      },
+      {
+        "name": "Atom Bench by Nucular Novelties",
+        "price": 600,
+        "description_preview": "By splitting the atom and an assortment of other \"minor\" particles, the radioact"
+      },
+      {
+        "name": "Atomicles Loveseat by Nucular Novelties",
+        "price": 1000,
+        "description_preview": "Determined to make loveseats more than just stuffed cushions, the lab technician"
+      }
+    ]
+  },
+  {
+    "db_id": 1374,
+    "db_pack": 8,
+    "db_name": "Lounge-O-Rama by Nuclar Novelties",
+    "db_cost": 850,
+    "suggestions": [
+      {
+        "name": "Lounge-O-Rama by Nucular Novelties",
+        "price": 850,
+        "description_preview": "Shaped in a vat of nuclear materials and coated with the softest lead, the Loung"
+      },
+      {
+        "name": "Atom Bench by Nucular Novelties",
+        "price": 600,
+        "description_preview": "By splitting the atom and an assortment of other \"minor\" particles, the radioact"
+      },
+      {
+        "name": "Atomicles Loveseat by Nucular Novelties",
+        "price": 1000,
+        "description_preview": "Determined to make loveseats more than just stuffed cushions, the lab technician"
+      }
+    ]
+  },
+  {
+    "db_id": 1409,
+    "db_pack": 8,
+    "db_name": "The Stodgy Badger Family Portrait (Male)",
+    "db_cost": 130,
+    "suggestions": [
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "description_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, he is a badger, after a"
+      },
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "description_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, she is a badger, after "
+      },
+      {
+        "name": "The Family Portrait Collection",
+        "price": 75,
+        "description_preview": "Do you remember that trip you took with your uncle Jesse, who wouldn't stop talk"
+      }
+    ]
+  },
+  {
+    "db_id": 1410,
+    "db_pack": 8,
+    "db_name": "The Stodgy Badger Family Portrait (Female)",
+    "db_cost": 130,
+    "suggestions": [
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "description_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, he is a badger, after a"
+      },
+      {
+        "name": "The Stodgy Badger Family Portrait",
+        "price": 130,
+        "description_preview": "Ah yes, the Badger. Perhaps a bit dull, yes, but really, she is a badger, after "
+      },
+      {
+        "name": "The Family Portrait Collection",
+        "price": 75,
+        "description_preview": "Do you remember that trip you took with your uncle Jesse, who wouldn't stop talk"
+      }
+    ]
+  }
+]
