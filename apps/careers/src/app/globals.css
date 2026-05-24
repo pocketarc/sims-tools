@@ -1,0 +1,176 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Sims 2 tokens — pixel-sampled from the in-game reference dialog.
+   Strictly solid colors: no gradients anywhere. Chrome reads as
+   stroke + drop shadow on flat fills. */
+@theme {
+    /* Navy — strokes & text. Sampled from outer stroke (~#1A1F60)
+       and text strokes (~#000A5C). */
+    --color-s2-navy-900: #000a5c;
+    --color-s2-navy-800: #1a1f60;
+    --color-s2-navy-700: #3a447a;
+
+    /* Lilac scale — all solid fills, sampled from the reference panel.
+       700 = outer rim / page background. 400 = inner panel face.
+       200 = input field interior. */
+    --color-s2-lilac-700: #5a72ba;
+    --color-s2-lilac-500: #7e91cf;
+    --color-s2-lilac-400: #98a5d9;
+    --color-s2-lilac-300: #b8c2e8;
+    --color-s2-lilac-200: #ced6fb;
+    --color-s2-lilac-100: #e8ecff;
+
+    /* Speech-bubble beige (notification body). */
+    --color-s2-tan-bg: #eedfb8;
+    --color-s2-tan-border: #9b8752;
+    --color-s2-tan-text: #5b4a28;
+
+    /* Plumbob green — active state, success, focus ring. */
+    --color-s2-plumbob: #2bc944;
+    --color-s2-green-dark: #12792f;
+    --color-s2-green-deep: #085927;
+
+    /* Status accents. */
+    --color-s2-cyan: #39dfe6;
+    --color-s2-yellow: #fffc7c;
+    --color-s2-red: #fa5050;
+    --color-s2-red-dark: #974a4a;
+
+    /* Type — Benguiat Gothic. */
+    --font-sans: var(--font-benguiat), sans-serif;
+
+    /* Everything reads at 16px minimum. text-xs / text-sm / text-base all
+       collapse to 1rem (16px); use text-lg / text-xl for visual hierarchy. */
+    --text-xs: 1rem;
+    --text-xs--line-height: 1.5rem;
+    --text-sm: 1rem;
+    --text-sm--line-height: 1.5rem;
+}
+
+/* shadcn semantic tokens → Sims 2 palette. */
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --color-card: var(--card);
+    --color-card-foreground: var(--card-foreground);
+    --color-popover: var(--popover);
+    --color-popover-foreground: var(--popover-foreground);
+    --color-primary: var(--primary);
+    --color-primary-foreground: var(--primary-foreground);
+    --color-secondary: var(--secondary);
+    --color-secondary-foreground: var(--secondary-foreground);
+    --color-muted: var(--muted);
+    --color-muted-foreground: var(--muted-foreground);
+    --color-accent: var(--accent);
+    --color-accent-foreground: var(--accent-foreground);
+    --color-destructive: var(--destructive);
+    --color-destructive-foreground: var(--destructive-foreground);
+    --color-border: var(--border);
+    --color-input: var(--input);
+    --color-ring: var(--ring);
+    --radius-sm: calc(var(--radius) - 4px);
+    --radius-md: calc(var(--radius) - 2px);
+    --radius-lg: var(--radius);
+    --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+    /* Page bg = outer-rim lilac (the colour visible around the dialog in the
+       reference). Cards sit on top in the lighter inner-panel lilac. */
+    --background: var(--color-s2-lilac-700);
+    --foreground: var(--color-s2-navy-900);
+    --card: var(--color-s2-lilac-400);
+    --card-foreground: var(--color-s2-navy-900);
+    --popover: var(--color-s2-lilac-400);
+    --popover-foreground: var(--color-s2-navy-900);
+    --primary: var(--color-s2-navy-800);
+    --primary-foreground: var(--color-s2-lilac-200);
+    --secondary: var(--color-s2-lilac-200);
+    --secondary-foreground: var(--color-s2-navy-900);
+    --muted: var(--color-s2-lilac-200);
+    --muted-foreground: var(--color-s2-navy-800);
+    --accent: var(--color-s2-lilac-300);
+    --accent-foreground: var(--color-s2-navy-900);
+    --destructive: var(--color-s2-red);
+    --destructive-foreground: var(--color-s2-lilac-100);
+    --border: var(--color-s2-navy-800);
+    --input: var(--color-s2-lilac-200);
+    --ring: var(--color-s2-plumbob);
+    --radius: 0.875rem;
+}
+
+body {
+    /* The lilac is the fallback colour while background.jpg loads / if it fails. */
+    background-color: var(--color-s2-lilac-700);
+    color: var(--color-s2-navy-900);
+    font-family: var(--font-sans);
+    /* Benguiat Gothic Regular is the body default; labels and headings
+       opt into 600 (Medium) or 700 (Heavy) explicitly. */
+    font-weight: 500;
+    position: relative;
+    isolation: isolate;
+}
+
+/* Blurred background image — lives on a pseudo-element so the blur only
+   affects the image, not the page content. `transform: scale` hides the soft
+   edges blur produces; `z-index: -1` parks it behind everything. */
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background-image: url("/background.jpg");
+    background-size: cover;
+    background-position: center top;
+    background-repeat: no-repeat;
+    filter: blur(12px) saturate(1.05);
+    transform: scale(1.08);
+    z-index: -1;
+}
+
+/* Tailwind 4 dropped the implicit `cursor: pointer` on buttons.
+   Put it back so anything clickable feels clickable. */
+@layer base {
+    button:not(:disabled),
+    [role="button"]:not([aria-disabled="true"]):not(:disabled),
+    [role="combobox"]:not([aria-disabled="true"]):not(:disabled),
+    [role="option"]:not([aria-disabled="true"]),
+    [role="menuitem"]:not([aria-disabled="true"]),
+    [role="radio"]:not([aria-disabled="true"]),
+    [role="checkbox"]:not([aria-disabled="true"]),
+    summary {
+        cursor: pointer;
+    }
+    button:disabled,
+    [aria-disabled="true"] {
+        cursor: not-allowed;
+    }
+}
+
+/* s2-chrome — solid inner-panel fill + thick navy stroke + soft drop shadow.
+   No gradients. Match the reference dialog's inner panel exactly. */
+@utility s2-chrome {
+    background-color: var(--color-s2-lilac-400);
+    border: 3px solid var(--color-s2-navy-800);
+    box-shadow: 0 6px 16px rgba(0, 10, 92, 0.35);
+}
+
+/* s2-outer-chrome — for the rare case we want a darker outer panel
+   wrapping inner s2-chrome content (matches the reference's nested
+   panel structure). */
+@utility s2-outer-chrome {
+    background-color: var(--color-s2-lilac-700);
+    border: 3px solid var(--color-s2-navy-800);
+    box-shadow: 0 10px 28px rgba(0, 10, 92, 0.45);
+}
+
+/* Speech-bubble — for Sonner toasts and the chance-card preview. */
+@utility s2-bubble {
+    background-color: var(--color-s2-tan-bg);
+    border: 2px solid var(--color-s2-tan-border);
+    color: var(--color-s2-tan-text);
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(91, 74, 40, 0.25);
+}
