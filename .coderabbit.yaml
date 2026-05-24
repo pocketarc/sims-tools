@@ -1,0 +1,70 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: "en-US"
+early_access: false
+reviews:
+    profile: "assertive"
+    request_changes_workflow: false
+    high_level_summary: true
+    poem: false
+    review_status: true
+    review_details: true
+    collapse_walkthrough: true
+    sequence_diagrams: true
+    auto_review:
+        enabled: true
+        drafts: false
+    path_filters:
+        # Lock files
+        - "!**/bun.lock"
+        - "!**/package-lock.json"
+        # Binary assets and generated artifacts
+        - "!data/outfits/*.glb"
+        - "!data/outfits/*.webp"
+        - "!data/extracted_careers/**/*.png"
+        - "!data/custom_careers/**/*.png"
+        - "!data/templates/*.package*"
+        - "!apps/careers/public/sims2/**"
+        - "!apps/careers/public/*.jpg"
+        - "!apps/backend/assets/*.png"
+        - "!sims2.db"
+        - "!sims2.html"
+        - "!sims2.xml"
+    path_instructions:
+        - path: "sims2_*.py"
+          instructions: >
+              Pure-Python (stdlib + pygltflib/Pillow/numpy) toolkit for Sims 2's
+              DBPF binary format. The chain matters: outfit OBJDs → 3IDR → GZPS
+              → 3IDR → CRES/SHPE/TXMT → GMND → GMDC + TXTR. Resource type IDs are
+              cross-referenced with chieltbest/dbpf (GPL-3, used as a spec, not
+              linked). Prefer runtime guards over casts. Mac/Linux only — no
+              SimPE / .NET dependencies.
+        - path: "apps/careers/src/**"
+          instructions: >
+              Next.js 15 + React 19 + Tailwind 4 + radix-ui careers builder.
+              Static export, served from CDN — assume no SSR. The app reads
+              extracted EA career specs from public/sims2/ and lets users author
+              custom careers built into .package files in-browser via a Web
+              Worker. The OutfitPreview modal dynamic-imports @google/model-viewer
+              to keep the initial bundle light.
+        - path: "apps/backend/src/**"
+          instructions: >
+              Bun + Hono backend service for AI-driven SVG icon generation
+              (career icons at 14×14 and 24-36px). Calls Claude via the Anthropic
+              SDK; rasterises via ImageMagick (`magick`) and vtracer. Routes are
+              under src/routes/, library code under src/lib/.
+    tools:
+        gitleaks:
+            enabled: true
+        trufflehog:
+            enabled: true
+        shellcheck:
+            enabled: true
+        yamllint:
+            enabled: true
+        markdownlint:
+            enabled: true
+knowledge_base:
+    code_guidelines:
+        enabled: true
+chat:
+    auto_reply: true
