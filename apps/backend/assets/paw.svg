@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <!-- 4 toe pads across the top -->
+  <ellipse cx="18" cy="30" rx="11" ry="14" fill="#050671"/>
+  <ellipse cx="40" cy="14" rx="11" ry="14" fill="#050671"/>
+  <ellipse cx="62" cy="14" rx="11" ry="14" fill="#050671"/>
+  <ellipse cx="84" cy="30" rx="11" ry="14" fill="#050671"/>
+  <!-- main pad -->
+  <ellipse cx="51" cy="72" rx="32" ry="26" fill="#050671"/>
+</svg>
