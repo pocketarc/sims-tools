@@ -48,7 +48,7 @@ function IconPreview({ source }: { source: IconSource | undefined }): React.Reac
     }
     return (
         <div className="size-12 grid place-items-center rounded-md border-2 border-s2-navy-800 bg-checker overflow-hidden">
-            {/* biome-ignore lint/performance/noImgElement: object URLs / arbitrary asset URLs can't go through next/image. */}
+            {/* eslint-disable-next-line @next/next/no-img-element -- object URLs / arbitrary asset URLs can't go through next/image. */}
             <img src={url} alt="" className="max-w-full max-h-full" />
         </div>
     );

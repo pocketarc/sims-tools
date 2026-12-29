@@ -44,9 +44,9 @@ import {
     findResource,
     indexOfBytes,
     type Package,
-    type Resource,
     readPackage,
     replaceResource,
+    type Resource,
     writePackage,
 } from "./dbpf";
 import { parseGuid, pickGuid } from "./guid";

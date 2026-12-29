@@ -58,7 +58,7 @@ function IconImage({ source }: { source: IconSource | undefined }): React.ReactE
     return (
         <div className="size-16 grid place-items-center rounded-md border-2 border-s2-navy-800 bg-s2-lilac-200 overflow-hidden shrink-0">
             {url ? (
-                /* biome-ignore lint/performance/noImgElement: dynamic blob/asset URLs. */
+                /* eslint-disable-next-line @next/next/no-img-element -- dynamic blob/asset URLs. */
                 <img src={url} alt="" className="max-w-full max-h-full pixelated" />
             ) : (
                 <span className="text-[10px] text-s2-navy-700">no icon</span>
@@ -123,7 +123,7 @@ export function CareerPreview({ spec, icons, activeLevelIndex }: Props): React.R
                         const active = i === activeLevelIndex;
                         return (
                             <li
-                                // biome-ignore lint/suspicious/noArrayIndexKey: positional list.
+                                // eslint-disable-next-line react/no-array-index-key -- positional list.
                                 key={i}
                                 className={`flex items-center gap-2 rounded-md px-2 py-1 border ${
                                     active
@@ -162,7 +162,7 @@ export function CareerPreview({ spec, icons, activeLevelIndex }: Props): React.R
                     </div>
                     {deferred.levels.map((lvl, i) => (
                         <div
-                            // biome-ignore lint/suspicious/noArrayIndexKey: positional list.
+                            // eslint-disable-next-line react/no-array-index-key -- positional list.
                             key={i}
                             className={`grid grid-cols-[2rem_1fr_1fr_1fr] px-2 py-1 text-xs tabular-nums text-s2-navy-900 ${
                                 i % 2 === 0 ? "bg-s2-lilac-100" : "bg-s2-lilac-200"

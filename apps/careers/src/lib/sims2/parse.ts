@@ -34,7 +34,7 @@ import {
     TYPE_STR,
     UPGRADE_JOB_GUID_OFFSET_BY_FORMAT,
 } from "./constants";
-import { type Package, type Resource, readPackage } from "./dbpf";
+import { type Package, readPackage, type Resource } from "./dbpf";
 import type { AgeRange, CareerSpec, ChanceCard, ChanceCardOutcome, DayName, IconRole, Level, OutcomeKey } from "./spec";
 import { ICON_ROLES } from "./spec";
 import { englishStrings, parseCtss } from "./strings";
@@ -319,12 +319,12 @@ function extractLevels(pkg: Package, nLevels: number, isPet: boolean): Level[] {
         if (card?.outcomes) {
             for (const block of Object.values(card.outcomes)) {
                 if (block?.skills && typeof block.skills === "object") {
-                    block.skills = normaliseSkills(block.skills as Record<string, number>);
+                    block.skills = normaliseSkills(block.skills);
                 }
             }
         }
 
-        levels.push(lvl as Level);
+        levels.push(lvl);
     }
 
     return levels;

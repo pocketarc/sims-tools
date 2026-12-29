@@ -35,7 +35,7 @@ export function LevelList({ spec, dispatch }: Props): React.ReactElement {
             <Accordion type="multiple" className="space-y-3" defaultValue={["level-0"]}>
                 {spec.levels.map((lvl, i) => (
                     <LevelCard
-                        // biome-ignore lint/suspicious/noArrayIndexKey: levels are positional; using object identity would break Accordion's value-by-index pattern.
+                        // eslint-disable-next-line react/no-array-index-key -- levels are positional; using object identity would break Accordion's value-by-index pattern.
                         key={i}
                         index={i}
                         level={lvl}

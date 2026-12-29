@@ -15,7 +15,7 @@ import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTr
 import { useCareerSpec } from "@/hooks/useCareerSpec";
 import { type IconsState, usePackageBuilder } from "@/hooks/usePackageBuilder";
 
-// biome-ignore lint/style/noDefaultExport: required by Next.js pages.
+// eslint-disable-next-line import/no-default-export -- required by Next.js pages.
 export default function Page(): React.ReactElement {
     const [spec, dispatch] = useCareerSpec();
     const [icons, setIcons] = useState<IconsState>({});

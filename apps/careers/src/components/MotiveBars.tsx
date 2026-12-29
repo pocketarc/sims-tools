@@ -47,11 +47,11 @@ export function MotiveSegmentBar({ value, onSetValue, "aria-labelledby": ariaLab
               : "bg-s2-cyan shadow-[inset_0_-2px_0_rgba(0,10,92,0.25)] hover:bg-s2-cyan/80";
 
     return (
-        // biome-ignore lint/a11y/useSemanticElements: fieldset would add default chrome we'd just have to reset; keeping div with role.
+        // eslint-disable-next-line jsx-a11y/prefer-tag-over-role -- fieldset would add default chrome we'd just have to reset; keeping div with role.
         <div className="flex items-center gap-[3px]" role="group" aria-labelledby={ariaLabelledBy}>
             {Array.from({ length: SEGMENTS }).map((_, i) => (
                 <button
-                    // biome-ignore lint/suspicious/noArrayIndexKey: positional segments.
+                    // eslint-disable-next-line react/no-array-index-key -- positional segments.
                     key={i}
                     type="button"
                     onClick={() => clickSegment(i)}
