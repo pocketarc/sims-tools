@@ -1,5 +1,5 @@
 /// <reference lib="webworker" />
-import { type BuildInput, buildCareer } from "@/lib/sims2/career";
+import { buildCareer, type BuildInput } from "@/lib/sims2/career";
 
 interface BuildResponse {
     type: "result";

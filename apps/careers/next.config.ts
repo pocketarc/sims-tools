@@ -10,5 +10,5 @@ const nextConfig: NextConfig = {
     basePath,
 };
 
-// biome-ignore lint/style/noDefaultExport: required by Next.js config.
+// eslint-disable-next-line import/no-default-export -- required by Next.js config.
 export default nextConfig;

@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     description: "Author Sims 2 career mods (.package files) in your browser. Fork an EA career and customise.",
 };
 
-// biome-ignore lint/style/noDefaultExport: required by Next.js root layout.
+// eslint-disable-next-line import/no-default-export -- required by Next.js root layout.
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
     return (
         <html lang="en" className={benguiat.variable}>
